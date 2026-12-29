@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>365 दिन English Challenge</title>
-<meta name="claude:search" content="A 365-day English course for Nepali speakers, from beginner to advanced (A1 to C1), drawn as a climb from Lukla to the top of Everest. It opens with everyday verbs (240, in 40 short lessons), used in commands and requests such as asking someone to come or to bring water. Each day after that is a guided lesson in four steps: a rule, five words, sentences with audio and tap-to-answer practice (typing is optional); there are weekly exams, readings, a level test, timed say-it-aloud repetition, a word list and an AI tutor. Similar to Duolingo.">
+<meta name="claude:search" content="A 365-day English course for Nepali speakers, from beginner to advanced (A1 to C1), drawn as a climb from Lukla to the top of Everest. It opens with everyday talk from waking up to bedtime, each lesson ending in a spoken conversation, then 240 verbs, used in commands and requests such as asking someone to come or to bring water. Each day after that is a guided lesson in four steps: a rule, five words, sentences with audio and tap-to-answer practice (typing is optional); there are weekly exams, readings, a level test, timed say-it-aloud repetition, a word list and an AI tutor. Similar to Duolingo.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@500;700;800&family=Mukta:wght@400;600;700&display=swap">
 <style>
@@ -35,7 +35,7 @@ textarea{resize:vertical;min-height:170px;display:block}
 <style>
 claude-header{display:flex;align-items:center;gap:14px;min-height:44px;padding:4px max(16px,env(safe-area-inset-left,0px));font-size:15px;--claude-color:var(--ink)}
 claude-header b{padding-top:4px;font:700 18px/1.3 var(--disp);margin-right:auto;white-space:nowrap}
-claude-header span{white-space:nowrap;color:var(--mute)}claude-header span strong{color:var(--ink)}
+#lg{color:var(--sky);font-weight:700;text-decoration:none;border:2px solid var(--line);border-radius:12px;padding:5px 12px;white-space:nowrap}claude-header span{white-space:nowrap;color:var(--mute)}claude-header span strong{color:var(--ink)}
 nav{position:fixed;inset:auto 0 0;z-index:9;display:grid;grid-template-columns:repeat(4,1fr);background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
 nav button{display:grid;justify-items:center;gap:1px;padding:8px 2px 6px;font-size:15px;line-height:1.3;color:var(--mute);position:relative}
 nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
@@ -43,9 +43,9 @@ nav [aria-current=page]{color:var(--redink);font-weight:700}
 nav i{position:absolute;top:5px;left:calc(50% + 7px);background:var(--red);color:#fff;font:700 13px/18px Mukta,sans-serif;min-width:18px;padding:0 4px;border-radius:9px}
 @media(min-width:760px){body{padding-bottom:0}nav{position:sticky;top:0;inset-inline:0;bottom:auto;display:flex;gap:6px;border:0;border-bottom:1px solid var(--line);padding:0 12px}
 nav button{display:flex;align-items:center;gap:8px;padding:8px 12px;font-size:16px}nav i{position:static}nav [aria-current=page]{box-shadow:inset 0 -3px var(--red)}}
-.foc nav{display:none}.foc{padding-bottom:env(safe-area-inset-bottom,0px)}
+.foc nav,.foc #lg{display:none}.foc{padding-bottom:env(safe-area-inset-bottom,0px)}
 </style>
-<claude-header><b>365 दिन English</b><span id="hs"></span><span id="hx"></span></claude-header>
+<claude-header><b>365 दिन English</b><span id="hs"></span><span id="hx"></span><a id="lg" hidden></a></claude-header>
 <nav aria-label="मुख्य">
 <button data-a="tab" data-p="today"><svg viewBox="0 0 24 24"><path d="M2 20 9 7l4 7 3-5 6 11z"/></svg>आज</button>
 <button data-a="tab" data-p="path"><svg viewBox="0 0 24 24"><path d="M5 20c0-5 12-3 12-8S7 8 9 3M5 20h.01M9 3h5v4H9"/></svg>पाठ</button>
@@ -141,6 +141,7 @@ details.wk{border-bottom:1px solid var(--line)}.wk summary{cursor:pointer;paddin
 details.lv>summary{list-style:none;cursor:pointer;margin:14px 0 4px}details.lv>summary::-webkit-details-marker{display:none}details.lv[open]{padding-bottom:16px}details.lv>summary{position:relative;padding-right:90px}details.lv>summary::after{content:"खोल्ने";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-weight:700}details.lv[open]>summary::after{content:"लुकाउने"}
 .hub{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}@media(min-width:700px){.hub{grid-template-columns:repeat(3,1fr)}}.tile{text-align:left;background:var(--tint);border-radius:18px;padding:18px 16px;line-height:1.35;display:flex;flex-direction:column}.tile svg{width:36px;height:36px;fill:none;stroke:var(--redink);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:12px}.tile b{font-size:19px}.tile span{color:var(--mute);font-size:15px;margin-top:4px}
 .ai small{display:block;font-size:15px;color:var(--mute);margin-top:4px}.ideas{display:grid;gap:8px;justify-items:end}.ideas .alt{text-align:left;background:none;border:2px solid var(--line)}
+.cv{display:grid;gap:12px;margin:18px 0}.cb{position:relative;justify-self:start;max-width:90%;padding:12px 66px 12px 16px;border-radius:18px;border-bottom-left-radius:4px;background:var(--tint);line-height:1.4}.cb b{display:block;font-size:20px}.cb span{color:var(--mute)}.cb .ic{position:absolute;right:10px;top:50%;transform:translateY(-50%);background:var(--bg)}.cb.cm{justify-self:end;background:var(--sky);color:var(--bg);border-radius:18px 18px 4px}.cb.cm span{color:inherit}.cb.cm .ic{color:var(--ink)}.cb.hid{background:none;color:var(--ink);border:3px dashed var(--sky);padding-right:16px}.cb.now{outline:3px solid var(--red);outline-offset:2px}
 .dots::after{content:"";animation:d 1.2s steps(4) infinite}@keyframes d{0%{content:""}25%{content:"."}50%{content:".."}75%{content:"..."}}
 </style>
 <main class="wrap" id="v"></main>

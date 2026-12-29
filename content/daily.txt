@@ -1,0 +1,359 @@
+# बिहान उठ्दा
+p: What time do you + क्रिया?
+e: "कति बजे?" भनेर सोध्न What time do you … ? भन्ने। जवाफमा at राख्ने: I get up at six.
+get up=(ओछ्यानबाट) उठ्नु | I get up at six. | म छ बजे उठ्छु। | What time do you *get up*? | तपाईं कति बजे उठ्नुहुन्छ? | I get up at five. | म पाँच बजे उठ्छु। | I get up late. | म ढिलो उठ्छु।
+brush my teeth=दाँत माझ्नु | I brush my teeth. | म दाँत माझ्छु। | What time do you *brush your teeth*? | तपाईं कति बजे दाँत माझ्नुहुन्छ? | I brush my hair. | म कपाल कोर्छु। | I brush my teeth twice a day. | म दिनको दुई पटक दाँत माझ्छु।
+wash my face=मुख धुनु | I wash my face. | म मुख धुन्छु। | What time do you *wash your face*? | तपाईं कति बजे मुख धुनुहुन्छ? | I wash my hands. | म हात धुन्छु। | I wash my face with cold water. | म चिसो पानीले मुख धुन्छु।
+take a shower=नुहाउनु | I take a shower in the morning. | म बिहान नुहाउँछु। | What time do you *take a shower*? | तपाईं कति बजे नुहाउनुहुन्छ? | I take a shower at night. | म राति नुहाउँछु। | I take a hot shower. | म तातो पानीले नुहाउँछु।
+get dressed=लुगा लगाएर तयार हुनु | I get dressed quickly. | म छिटो लुगा लगाउँछु। | What time do you *get dressed*? | तपाईं कति बजे लुगा लगाउनुहुन्छ? | I get dressed slowly. | म बिस्तारै लुगा लगाउँछु। | I get dressed for work. | म कामका लागि लुगा लगाउँछु।
+make the bed=ओछ्यान मिलाउनु | I make the bed every day. | म हरेक दिन ओछ्यान मिलाउँछु। | What time do you *make the bed*? | तपाईं कति बजे ओछ्यान मिलाउनुहुन्छ? | I make the bed first. | म पहिले ओछ्यान मिलाउँछु। | My sister makes the bed. | मेरी बहिनीले ओछ्यान मिलाउँछिन्।
+q: साथीले सोध्यो: बिहान कति बजे उठ्छौ?|I get up at six.|I take a shower in the morning.|I make the bed every day.
+q: साथी बिहान कति बजे नुहाउँछ, जान्न मन लाग्यो।|What time do you take a shower?|What time do you get up?|What time do you get dressed?
+d: Good morning! Did you sleep well? | शुभ प्रभात! राम्रोसँग सुत्नुभयो?
+d: Yes, I slept very well. | हो, म एकदम राम्रोसँग सुतेँ।
+d: What time do you get up? | तपाईं कति बजे उठ्नुहुन्छ?
+d: I get up at six every day. | म हरेक दिन छ बजे उठ्छु।
+d: That's early! What do you do first? | कति चाँडो! पहिले के गर्नुहुन्छ?
+d: I brush my teeth and wash my face. | म दाँत माझ्छु र मुख धुन्छु।
+
+# चिया र खाजा
+p: Do you want to + क्रिया?
+e: "गर्ने हो?" वा "गर्न मन छ?" भनेर सोध्न Do you want to … ? भन्ने। जवाफ: Yes, please. वा No, thank you.
+make tea=चिया बनाउनु | I make tea every morning. | म हरेक बिहान चिया बनाउँछु। | Do you want to *make tea*? | चिया बनाउन मन छ? | I make coffee. | म coffee बनाउँछु। | My mother makes tea. | मेरी आमाले चिया बनाउनुहुन्छ।
+drink tea=चिया पिउनु | I drink tea with milk. | म दूध हालेको चिया पिउँछु। | Do you want to *drink tea*? | चिया पिउने हो? | I drink black tea. | म कालो चिया पिउँछु। | I drink tea with my friends. | म साथीहरूसँग चिया पिउँछु।
+have breakfast=बिहानको खाजा खानु | I have breakfast at seven. | म सात बजे खाजा खान्छु। | Do you want to *have breakfast*? | खाजा खाने हो? | I have breakfast at home. | म घरमै खाजा खान्छु। | I don't have breakfast. | म बिहान खाजा खान्नँ।
+add sugar=चिनी थप्नु | I add sugar to my tea. | म चियामा चिनी थप्छु। | Do you want to *add sugar*? | चिनी थप्ने हो? | I add salt to the soup. | म soup मा नुन थप्छु। | Please add a little sugar. | अलिकति चिनी थपिदिनुहोस्।
+eat bread=रोटी खानु | We eat bread and eggs. | हामी रोटी र अण्डा खान्छौं। | Do you want to *eat bread*? | रोटी खाने हो? | We eat rice and lentils. | हामी दाल र भात खान्छौं। | I eat bread with butter. | म butter लगाएर रोटी खान्छु।
+try this=यो चाख्नु | Please try this. | यो चाख्नुहोस् न। | Do you want to *try this*? | यो चाखेर हेर्ने हो? | Please try the soup. | soup चाख्नुहोस् न। | I want to try this. | म यो चाख्न चाहन्छु।
+q: पाहुना घरमा आउनुभयो, चिया दिन मन छ।|Do you want to drink tea?|Do you want to add sugar?|Do you want to eat bread?
+q: साथीले सोध्यो: बिहानको खाजा कति बजे खान्छौ?|I have breakfast at seven.|I add sugar to my tea.|I make tea every morning.
+d: Do you want tea or coffee? | चिया खाने कि coffee?
+d: Tea, please. | चिया दिनुहोस् न।
+d: Do you want sugar? | चिनी हाल्ने?
+d: Yes, just a little. | हजुर, अलिकति मात्र।
+d: Would you like some bread too? | रोटी पनि लिनुहुन्छ?
+d: No, thank you. I had breakfast at home. | पर्दैन, धन्यवाद। मैले घरमै खाजा खाएँ।
+
+# घरबाट निस्कँदा
+p: Don't forget to + क्रिया
+e: "गर्न नबिर्स" भन्न Don't forget to … भन्ने। घरबाट निस्कने बेला सबैभन्दा धेरै चाहिन्छ।
+get ready=तयार हुनु | I get ready for work. | म कामका लागि तयार हुन्छु। | Don't forget to *get ready* early. | चाँडै तयार हुन नबिर्स। | I get ready for school. | म school का लागि तयार हुन्छु। | I get ready in ten minutes. | म दस मिनेटमा तयार हुन्छु।
+take my bag=झोला लिनु | I take my bag and phone. | म झोला र phone लिन्छु। | Don't forget to *take your bag*. | आफ्नो झोला लिन नबिर्स। | I take my umbrella. | म छाता लिन्छु। | I take my lunch with me. | म खाना सँगै लैजान्छु।
+turn off the fan=पङ्खा बन्द गर्नु | I turn off the fan. | म पङ्खा बन्द गर्छु। | Don't forget to *turn off the fan*. | पङ्खा बन्द गर्न नबिर्स। | I turn off the gas. | म gas बन्द गर्छु। | I turn off the lights. | म बत्ती निभाउँछु।
+lock the door=ढोकामा ताल्चा लगाउनु | I lock the door. | म ढोकामा ताल्चा लगाउँछु। | Don't forget to *lock the door*. | ढोकामा ताल्चा लगाउन नबिर्स। | I lock the gate. | म गेटमा ताल्चा लगाउँछु। | I always lock the door. | म सधैं ढोकामा ताल्चा लगाउँछु।
+leave home=घरबाट निस्कनु | I leave home at eight. | म आठ बजे घरबाट निस्कन्छु। | Don't forget to *leave home* on time. | समयमै घरबाट निस्कन नबिर्स। | I leave home early. | म चाँडै घरबाट निस्कन्छु। | I leave the office at five. | म पाँच बजे office बाट निस्कन्छु।
+say goodbye=बिदा माग्नु | I say goodbye to my family. | म परिवारसँग बिदा माग्छु। | Don't forget to *say goodbye*. | बिदा माग्न नबिर्स। | I say hello to my neighbour. | म छिमेकीलाई नमस्ते भन्छु। | I say goodbye to my mother. | म आमासँग बिदा माग्छु।
+q: भाइ हतारमा निस्कँदैछ, झोला टेबलमै छ।|Don't forget to take your bag.|Don't forget to say goodbye.|Don't forget to turn off the fan.
+q: साथीले सोध्यो: घरबाट कति बजे निस्कन्छौ?|I leave home at eight.|I lock the door.|I take my bag and phone.
+d: Are you ready? We are late! | तयार भयौ? हामी ढिलो भयौं!
+d: Almost ready. Give me two minutes. | लगभग तयार। दुई मिनेट देऊ।
+d: Did you take your phone? | phone लियौ?
+d: Yes, it is in my bag. | लिएँ, मेरो झोलामा छ।
+d: Don't forget to lock the door. | ढोकामा ताल्चा लगाउन नबिर्स।
+d: Okay, I will lock it now. | हुन्छ, म अहिले लगाउँछु।
+
+# बस चढ्दा
+p: Where can I + क्रिया?
+e: "कहाँ गर्न मिल्छ?" भनेर सोध्न Where can I … ? भन्ने। नयाँ ठाउँमा यो एउटै ढाँचाले धेरै काम चल्छ।
+wait for the bus=बस पर्खनु | I wait for the bus here. | म यहाँ बस पर्खन्छु। | Where can I *wait for the bus*? | बस कहाँ पर्खन मिल्छ? | I wait for my friend. | म साथीलाई पर्खन्छु। | We wait for the train. | हामी रेल पर्खन्छौं।
+get on the bus=बस चढ्नु | I get on the bus. | म बस चढ्छु। | Where can I *get on the bus*? | बस कहाँबाट चढ्न मिल्छ? | I get on the train. | म रेल चढ्छु। | Please get on the bus quickly. | छिटो बस चढ्नुहोस्।
+buy a ticket=टिकट किन्नु | I buy a ticket first. | म पहिले टिकट किन्छु। | Where can I *buy a ticket*? | टिकट कहाँ किन्न मिल्छ? | I buy two tickets. | म दुईवटा टिकट किन्छु। | I buy a ticket online. | म online टिकट किन्छु।
+find a seat=सिट भेट्नु | I can't find a seat. | मैले सिट भेटिनँ। | Where can I *find a seat*? | सिट कहाँ भेटिन्छ? | I can't find my ticket. | मैले मेरो टिकट भेटिनँ। | I found a seat at the back. | मैले पछाडि सिट भेटेँ।
+get off=(बसबाट) ओर्लनु | I get off at the next stop. | म अर्को stop मा ओर्लन्छु। | Where can I *get off*? | कहाँ ओर्लन मिल्छ? | I get off at the hospital. | म hospital मा ओर्लन्छु। | Get off here. | यहाँ ओर्ल।
+change buses=बस फेर्नु | I change buses at the big market. | म ठूलो बजारमा बस फेर्छु। | Where can I *change buses*? | बस कहाँ फेर्न मिल्छ? | I change trains at the big station. | म ठूलो station मा रेल फेर्छु। | I have to change buses twice. | मैले दुई पटक बस फेर्नुपर्छ।
+q: Conductor लाई भन्ने: मेरो ठाउँ आउन लाग्यो।|I get off at the next stop.|I buy a ticket first.|I wait for the bus here.
+q: टिकट कहाँ पाइन्छ थाहा छैन।|Where can I buy a ticket?|Where can I get off?|Where can I find a seat?
+d: Hello! Where are you going? | Hello! कहाँ जाने?
+d: I am going to the airport. | म airport जाँदैछु।
+d: This bus goes there. Please get on. | यो बस त्यहीँ जान्छ। चढ्नुहोस्।
+d: How much is the ticket? | टिकट कति हो?
+d: It is fifty rupees. | पचास रुपैयाँ हो।
+d: Here you are. Please tell me where to get off. | लिनुहोस्। कहाँ ओर्लने मलाई भनिदिनुहोस् न।
+
+# बाटो सोध्दा
+p: You need to + क्रिया
+e: "तपाईंले यसो गर्नुपर्छ" भनेर बाटो वा तरिका बताउन You need to … भन्ने।
+go straight=सीधा जानु | Go straight for five minutes. | पाँच मिनेट सीधा जानुहोस्। | You need to *go straight*. | तपाईंले सीधा जानुपर्छ। | Go straight to the bank. | सीधा bank सम्म जानुहोस्। | Don't go straight. | सीधा नजानुहोस्।
+turn left=बायाँ मोडिनु | Turn left at the school. | school मा बायाँ मोडिनुहोस्। | You need to *turn left* here. | तपाईंले यहाँ बायाँ मोडिनुपर्छ। | Turn right at the school. | school मा दायाँ मोडिनुहोस्। | Turn left after the bridge. | पुलपछि बायाँ मोडिनुहोस्।
+cross the road=बाटो काट्नु | Cross the road carefully. | होसियारीसाथ बाटो काट्नुहोस्। | You need to *cross the road*. | तपाईंले बाटो काट्नुपर्छ। | Cross the bridge. | पुल तर्नुहोस्। | Don't cross the road here. | यहाँ बाटो नकाट्नुहोस्।
+look for=खोज्नु | Look for a big tree. | ठूलो रूख खोज्नुहोस्। | You need to *look for* a blue gate. | तपाईंले निलो गेट खोज्नुपर्छ। | Look for a red sign. | रातो चिन्ह खोज्नुहोस्। | I am looking for a bank. | म bank खोज्दैछु।
+take a taxi=taxi मा जानु | Let's take a taxi. | taxi मा जाऔं। | You need to *take a taxi*. | तपाईं taxi मा जानुपर्छ। | Let's take a bus. | बसमा जाऔं। | Take a taxi from the station. | station बाट taxi मा जानुहोस्।
+ask someone=कसैलाई सोध्नु | Ask someone on the road. | बाटोमा कसैलाई सोध्नुहोस्। | You need to *ask someone*. | तपाईंले कसैलाई सोध्नुपर्छ। | Ask the driver. | driver लाई सोध्नुहोस्। | Ask a police officer. | प्रहरीलाई सोध्नुहोस्।
+q: कसैले बाटो सोध्यो, school मा पुगेर बायाँ जाने हो।|Turn left at the school.|Go straight for five minutes.|Cross the road carefully.
+q: ठाउँ टाढा छ, हिँडेर पुगिँदैन। पाहुनालाई भन्ने।|You need to take a taxi.|You need to cross the road.|You need to turn left here.
+d: Excuse me, are you lost? | सुन्नुहोस् न, बाटो हराउनुभयो?
+d: Yes, I am looking for the hospital. | हो, म hospital खोज्दैछु।
+d: Go straight and turn left at the bank. | सीधा जानुहोस् र bank मा बायाँ मोडिनुहोस्।
+d: Is it far from here? | यहाँबाट टाढा छ?
+d: No, it is only five minutes. | छैन, पाँच मिनेट मात्र हो।
+d: Thank you so much for your help. | सहयोगका लागि धेरै धन्यवाद।
+
+# काममा पुग्दा
+p: I always + क्रिया
+e: सधैं गर्ने कुरा भन्न I पछि always राख्ने। कहिलेकाहीँ भए sometimes, कहिल्यै नभए never राख्ने।
+start work=काम सुरु गर्नु | I start work at nine. | म नौ बजे काम सुरु गर्छु। | I always *start work* early. | म सधैं चाँडै काम सुरु गर्छु। | I start work at seven. | म सात बजे काम सुरु गर्छु। | We start work together. | हामी सँगै काम सुरु गर्छौं।
+wear my uniform=uniform लगाउनु | I wear my uniform at work. | म काममा uniform लगाउँछु। | I always *wear my uniform*. | म सधैं uniform लगाउँछु। | I wear my helmet at work. | म काममा helmet लगाउँछु। | I wear gloves. | म पन्जा लगाउँछु।
+come on time=समयमै आउनु | Please come on time. | समयमै आउनुहोस् न। | I always *come on time*. | म सधैं समयमै आउँछु। | Please come early tomorrow. | भोलि चाँडै आउनुहोस् न। | He never comes on time. | ऊ कहिल्यै समयमै आउँदैन।
+sign my name=सही गर्नु | I sign my name here. | म यहाँ सही गर्छु। | I always *sign my name* first. | म सधैं पहिले सही गर्छु। | Please sign your name here. | यहाँ सही गर्नुहोस् न। | I sign the paper. | म कागजमा सही गर्छु।
+greet my boss=boss लाई अभिवादन गर्नु | I greet my boss with a smile. | म मुस्कुराएर boss लाई अभिवादन गर्छु। | I always *greet my boss*. | म सधैं boss लाई अभिवादन गर्छु। | I greet the customers. | म ग्राहकलाई अभिवादन गर्छु। | I greet everyone. | म सबैलाई अभिवादन गर्छु।
+check my work=आफ्नो काम जाँच्नु | I check my work twice. | म आफ्नो काम दुई पटक जाँच्छु। | I always *check my work*. | म सधैं आफ्नो काम जाँच्छु। | I check the list. | म list जाँच्छु। | My boss checks my work. | मेरो boss ले मेरो काम जाँच्नुहुन्छ।
+q: Interview मा सोधियो: तपाईं काममा ढिलो त आउनुहुन्न?|I always come on time.|I always sign my name first.|I always wear my uniform.
+q: साथीले सोध्यो: काम कति बजे सुरु हुन्छ?|I start work at nine.|I check my work twice.|I sign my name here.
+d: Good morning! How are you today? | शुभ प्रभात! आज कस्तो छ?
+d: I'm fine, sir. How are you? | ठीक छु, sir। हजुरलाई कस्तो छ?
+d: Good. You are early today. | ठीक छ। आज चाँडै आउनुभयो।
+d: Yes, the bus came on time. | हजुर, बस समयमै आयो।
+d: Great. We have a lot of work today. | राम्रो। आज धेरै काम छ।
+d: No problem. What should I do first? | हुन्छ। पहिले म के गरौं?
+
+# काम गर्दा
+p: I am + क्रिया-ing
+e: अहिले गर्दै गरेको काम भन्न I am पछि ing भएको क्रिया राख्ने: help → helping, take → taking।
+answer the phone=phone उठाउनु | I answer the phone at work. | म काममा phone उठाउँछु। | I am *answering the phone*. | म phone उठाउँदैछु। | I answer the emails. | म email को जवाफ दिन्छु। | Please answer the phone. | phone उठाउनुहोस् न।
+help a customer=ग्राहकलाई सहयोग गर्नु | I help a customer. | म ग्राहकलाई सहयोग गर्छु। | I am *helping a customer*. | म ग्राहकलाई सहयोग गर्दैछु। | I help my friend. | म साथीलाई सहयोग गर्छु। | Can you help a customer? | एक जना ग्राहकलाई सहयोग गर्न सक्छौ?
+take a break=छोटो आराम लिनु | I take a break at eleven. | म एघार बजे छोटो आराम लिन्छु। | I am *taking a break* now. | म अहिले आराम लिँदैछु। | I take a short break. | म छोटो आराम लिन्छु। | Let's take a break. | एकछिन आराम लिऔं।
+ask my boss=boss लाई सोध्नु | I ask my boss first. | म पहिले boss लाई सोध्छु। | I am *asking my boss*. | म boss लाई सोध्दैछु। | I ask my teacher. | म शिक्षकलाई सोध्छु। | Ask your boss tomorrow. | भोलि आफ्नो boss लाई सोध।
+finish this work=यो काम सक्नु | I can finish this work today. | म यो काम आज सक्न सक्छु। | I am *finishing this work*. | म यो काम सक्दैछु। | I can finish it in one hour. | म यो एक घण्टामा सक्न सक्छु। | I can't finish this work today. | म यो काम आज सक्न सक्दिनँ।
+make a list=list बनाउनु | I make a list every day. | म हरेक दिन list बनाउँछु। | I am *making a list*. | म list बनाउँदैछु। | I make a plan every day. | म हरेक दिन योजना बनाउँछु। | Make a list of the things. | सामानको list बनाऊ।
+q: साथीले बोलायो, तर तपाईं ग्राहकसँग हुनुहुन्छ।|I am helping a customer.|I am taking a break now.|I am making a list.
+q: Boss ले सोध्यो: यो आज सकिन्छ?|I can finish this work today.|I ask my boss first.|I answer the phone at work.
+d: Are you busy right now? | अहिले व्यस्त छौ?
+d: Yes, I am helping a customer. | हो, म ग्राहकलाई सहयोग गर्दैछु।
+d: Okay. Can you help me after that? | ठीक छ। त्यसपछि मलाई सहयोग गर्न सक्छौ?
+d: Sure. Give me five minutes. | हुन्छ। पाँच मिनेट दिनुहोस्।
+d: We need to finish this work today. | हामीले यो काम आज सक्नुपर्छ।
+d: Don't worry. We can finish it together. | चिन्ता नगर्नुहोस्। हामी सँगै सक्न सक्छौं।
+
+# दिउँसो खाना खाँदा
+p: Let's + क्रिया
+e: "गरौं" भनेर साथीलाई सँगै गर्न बोलाउँदा Let's … भन्ने। जवाफ: Good idea! वा Not now.
+have lunch=दिउँसोको खाना खानु | I have lunch at one. | म एक बजे खाना खान्छु। | Let's *have lunch* together. | सँगै खाना खाऔं। | I have lunch at work. | म काममै खाना खान्छु। | I have a late lunch. | म ढिलो खाना खान्छु।
+order food=खाना order गर्नु | We order food by phone. | हामी phone बाट खाना order गर्छौं। | Let's *order food* now. | अब खाना order गरौं। | We order two teas. | हामी दुईवटा चिया order गर्छौं। | I want to order food. | म खाना order गर्न चाहन्छु।
+eat outside=बाहिर खानु | We eat outside on Fridays. | हामी शुक्रबार बाहिर खान्छौं। | Let's *eat outside* today. | आज बाहिर खाऔं। | We eat at home on Fridays. | हामी शुक्रबार घरमै खान्छौं। | I don't like to eat outside. | मलाई बाहिर खान मन पर्दैन।
+share the food=खाना बाँडेर खानु | We share the food. | हामी खाना बाँडेर खान्छौं। | Let's *share the food*. | खाना बाँडेर खाऔं। | We share the bill. | हामी bill बाँडेर तिर्छौं। | I share my lunch with him. | म ऊसँग खाना बाँडेर खान्छु।
+wash our hands=हात धुनु | We wash our hands first. | हामी पहिले हात धुन्छौं। | Let's *wash our hands*. | हात धोऔं। | I wash my hands with soap. | म साबुनले हात धुन्छु। | Wash your hands before lunch. | खानाअघि हात धोऊ।
+pay the bill=bill तिर्नु | I will pay the bill. | bill म तिर्छु। | Let's *pay the bill*. | bill तिरौं। | I will pay for the tea. | चियाको पैसा म तिर्छु। | Who will pay the bill? | bill कसले तिर्ने?
+q: एक बज्यो, साथी एक्लै बसेको छ।|Let's have lunch together.|Let's pay the bill.|Let's wash our hands.
+q: साथीसँग खाइसक्नुभयो, पैसा आफैं दिन मन छ।|I will pay the bill.|We order food by phone.|We share the food.
+d: I'm hungry. Did you have lunch? | मलाई भोक लाग्यो। तिमीले खाना खायौ?
+d: Not yet. Let's eat together. | खाएको छैन। सँगै खाऔं।
+d: Good idea! What do you want to eat? | राम्रो कुरा! के खान मन छ?
+d: I want rice and chicken. | मलाई भात र कुखुराको मासु खान मन छ।
+d: Is it too spicy for you? | तिमीलाई धेरै पिरो भयो?
+d: No, it's very tasty. | भएन, एकदम मिठो छ।
+
+# बस्दा र आराम गर्दा
+p: Can I + क्रिया?
+e: "गर्न मिल्छ?" भनेर अनुमति माग्न Can I … ? भन्ने। अझै विनम्र हुन पछाडि please थप्ने।
+sit here=यहाँ बस्नु | You can sit here. | तपाईं यहाँ बस्न सक्नुहुन्छ। | Can I *sit here*? | म यहाँ बस्न सक्छु? | You can sit there. | तपाईं त्यहाँ बस्न सक्नुहुन्छ। | Please don't sit here. | यहाँ नबस्नुहोस् है।
+take a rest=आराम गर्नु | I take a rest after lunch. | म खानापछि आराम गर्छु। | Can I *take a rest*? | म आराम गर्न सक्छु? | I take a rest for ten minutes. | म दस मिनेट आराम गर्छु। | You should take a rest. | तपाईंले आराम गर्नुपर्छ।
+open the window=झ्याल खोल्नु | Please open the window. | झ्याल खोल्नुहोस् न। | Can I *open the window*? | म झ्याल खोल्न सक्छु? | Please close the window. | झ्याल बन्द गर्नुहोस् न। | Please open the door. | ढोका खोल्नुहोस् न।
+use the toilet=toilet जानु | I need to use the toilet. | मलाई toilet जानु छ। | Can I *use the toilet*? | म toilet जान सक्छु? | I need to use the phone. | मलाई phone चलाउनु छ। | Where can I use the toilet? | toilet कता छ?
+have some water=पानी खानु | I have some water every hour. | म हरेक घण्टा पानी खान्छु। | Can I *have some water*? | मलाई पानी दिनुहुन्छ? | I have some tea every hour. | म हरेक घण्टा चिया खान्छु। | Please have some water. | पानी खानुहोस् न।
+go outside=बाहिर जानु | I go outside for fresh air. | म ताजा हावाका लागि बाहिर जान्छु। | Can I *go outside*? | म बाहिर जान सक्छु? | I go outside with my friend. | म साथीसँग बाहिर जान्छु। | Don't go outside now. | अहिले बाहिर नजाऊ।
+q: बसमा खाली सिट छ, छेउमा अर्को मान्छे बसेको छ।|Can I sit here?|Can I go outside?|Can I open the window?
+q: कोठामा एकदम गर्मी छ, साथीलाई भन्ने।|Please open the window.|You can sit here.|I take a rest after lunch.
+d: Come in and sit down, please. | भित्र आउनुहोस्, बस्नुहोस्।
+d: Thank you. Can I sit here? | धन्यवाद। म यहाँ बसौं?
+d: Of course. You look tired. | किन नहुनु। तपाईं थाकेजस्तो देखिनुहुन्छ।
+d: Yes, I walked a lot today. | हो, आज धेरै हिँडेँ।
+d: Do you want some water? | पानी खानुहुन्छ?
+d: Yes, please. It is very hot today. | हजुर, दिनुहोस् न। आज एकदम गर्मी छ।
+
+# साथीसँग गफ गर्दा
+p: Did you + क्रिया?
+e: "गर्‍यौ?" भनेर बितेको कुरा सोध्न Did you … ? भन्ने। did पछि क्रिया सादा रहन्छ। जवाफ: Yes, I did. वा No, I didn't.
+talk to him=ऊसँग कुरा गर्नु | I talk to him every day. | म ऊसँग हरेक दिन कुरा गर्छु। | Did you *talk to him*? | ऊसँग कुरा गर्‍यौ? | I talk to her every day. | म उनीसँग हरेक दिन कुरा गर्छु। | Don't talk to him now. | अहिले ऊसँग कुरा नगर।
+hear the news=खबर सुन्नु | I want to hear the news. | म खबर सुन्न चाहन्छु। | Did you *hear the news*? | खबर सुन्यौ? | I want to hear the story. | म कथा सुन्न चाहन्छु। | We hear the news on the radio. | हामी radio मा खबर सुन्छौं।
+have fun=रमाइलो गर्नु | We have fun together. | हामी सँगै रमाइलो गर्छौं। | Did you *have fun*? | रमाइलो गर्‍यौ? | We have dinner together. | हामी सँगै बेलुकाको खाना खान्छौं। | Have fun at the party. | party मा रमाइलो गर।
+enjoy the film=film मा रमाउनु | I enjoy the film very much. | मलाई film एकदम रमाइलो लाग्छ। | Did you *enjoy the film*? | film रमाइलो लाग्यो? | I enjoy the music very much. | मलाई गीत एकदम रमाइलो लाग्छ। | I didn't enjoy the film. | मलाई film रमाइलो लागेन।
+meet her=उनलाई भेट्नु | I meet her at the tea shop. | म उनलाई चियापसलमा भेट्छु। | Did you *meet her* yesterday? | हिजो उनलाई भेट्यौ? | I meet him at the tea shop. | म उसलाई चियापसलमा भेट्छु। | I will meet her tomorrow. | म उनलाई भोलि भेट्छु।
+understand me=मेरो कुरा बुझ्नु | You understand me well. | तिमी मेरो कुरा राम्ररी बुझ्छौ। | Did you *understand me*? | मेरो कुरा बुझ्यौ? | You understand English well. | तिमी English राम्ररी बुझ्छौ। | He doesn't understand me. | ऊ मेरो कुरा बुझ्दैन।
+q: साथी हिजो film हेर्न गएको थियो।|Did you enjoy the film?|Did you talk to him?|Did you understand me?
+q: एउटा ठूलो खबर छ, साथीलाई थाहा छ कि छैन सोध्ने।|Did you hear the news?|Did you meet her yesterday?|Did you have fun?
+d: Hi! Long time no see! | Hi! धेरै दिनपछि भेट भयो!
+d: Yes! How have you been? | हो! के छ हालखबर?
+d: I'm good. What did you do yesterday? | ठीक छु। हिजो के गर्‍यौ?
+d: I met my old friend and we watched a film. | पुरानो साथीलाई भेटेँ, अनि हामीले film हेर्‍यौं।
+d: Really? Did you enjoy it? | साँच्चै? रमाइलो भयो?
+d: Yes, it was very funny. Let's go together next time. | एकदम हाँसो उठ्ने थियो। अर्को पटक सँगै जाऔं।
+
+# Phone मा कुरा गर्दा
+p: I will + क्रिया
+e: पछि गर्ने कुरा भन्न I will … भन्ने। बोल्दा छोटो हुन्छ: I'll call you.
+make a call=phone गर्नु | I need to make a call. | मलाई एउटा phone गर्नु छ। | I will *make a call* now. | म अहिले phone गर्छु। | I need to make a plan. | मलाई एउटा योजना बनाउनु छ। | Can I make a call? | म एउटा phone गर्न सक्छु?
+send a message=message पठाउनु | Please send a message. | message पठाउनुहोस् न। | I will *send a message*. | म message पठाउँछु। | Please send a photo. | photo पठाउनुहोस् न। | Send a message to your friend. | आफ्नो साथीलाई message पठाऊ।
+call you back=फेरि phone गर्नु | I can call you back later. | म पछि फेरि phone गर्न सक्छु। | I will *call you back*. | म फेरि phone गर्छु। | I can call you back tomorrow. | म भोलि फेरि phone गर्न सक्छु। | Can you call me back? | मलाई फेरि phone गर्न सक्छौ?
+pick up the phone=phone उठाउनु | Please pick up the phone. | phone उठाउनुहोस् न। | I will *pick up the phone*. | म phone उठाउँछु। | He didn't pick up the phone. | उसले phone उठाएन। | Pick up the bag. | झोला उठाऊ।
+charge my phone=phone चार्ज गर्नु | I charge my phone at night. | म राति phone चार्ज गर्छु। | I will *charge my phone* first. | म पहिले phone चार्ज गर्छु। | I charge my laptop at night. | म राति laptop चार्ज गर्छु। | Where can I charge my phone? | phone कहाँ चार्ज गर्न मिल्छ?
+speak louder=ठूलो स्वरमा बोल्नु | Please speak louder. | अलि ठूलो स्वरमा बोल्नुहोस् न। | I will *speak louder*. | म ठूलो स्वरमा बोल्छु। | Please speak slowly. | बिस्तारै बोल्नुहोस् न। | Can you speak louder? | अलि ठूलो स्वरमा बोल्न सक्नुहुन्छ?
+q: काममा व्यस्त हुनुहुन्छ, साथीको phone आयो। छोटो जवाफ दिने।|I will call you back.|I will speak louder.|I will make a call now.
+q: Phone मा अर्को मान्छेको आवाज सानो सुनियो।|Please speak louder.|Please send a message.|Please pick up the phone.
+d: Hello, can I speak to Hari? | Hello, हरिसँग कुरा गर्न सक्छु?
+d: Yes, this is Hari. Who is this? | हजुर, म हरि हुँ। को बोल्नुभयो?
+d: This is Tom from the office. Are you busy? | म office बाट Tom। व्यस्त हुनुहुन्छ?
+d: A little. Can I call you back? | अलिकति। म पछि फेरि phone गरौं?
+d: Sure. Please call me before five. | हुन्छ। पाँच बजेअघि phone गर्नुहोस् है।
+d: Okay, I will call you at four. Bye! | हुन्छ, म चार बजे phone गर्छु। Bye!
+
+# बजार र किनमेल
+p: I have to + क्रिया
+e: "गर्नुपर्छ" भन्न I have to … भन्ने। कामको list सम्झँदा यही ढाँचा आउँछ।
+go shopping=किनमेल गर्न जानु | We go shopping on Saturday. | हामी शनिबार किनमेल गर्न जान्छौं। | I have to *go shopping*. | मैले किनमेल गर्न जानुपर्छ। | We go to the temple on Saturday. | हामी शनिबार मन्दिर जान्छौं। | Let's go shopping. | किनमेल गर्न जाऔं।
+buy vegetables=तरकारी किन्नु | I buy vegetables at the market. | म बजारमा तरकारी किन्छु। | I have to *buy vegetables*. | मैले तरकारी किन्नुपर्छ। | I buy fruit at the market. | म बजारमा फलफूल किन्छु। | Did you buy vegetables? | तरकारी किन्यौ?
+ask the price=भाउ सोध्नु | I ask the price first. | म पहिले भाउ सोध्छु। | I have to *ask the price*. | मैले भाउ सोध्नुपर्छ। | I ask the shopkeeper first. | म पहिले पसलेलाई सोध्छु। | Did you ask the price? | भाउ सोध्यौ?
+pay in cash=नगद तिर्नु | I pay in cash. | म नगद तिर्छु। | I have to *pay in cash*. | मैले नगद तिर्नुपर्छ। | I pay by phone. | म phone बाट तिर्छु। | Can I pay in cash? | नगद तिर्न मिल्छ?
+carry the bags=झोला बोक्नु | I can carry the bags. | झोला म बोक्न सक्छु। | I have to *carry the bags*. | मैले झोला बोक्नुपर्छ। | I can carry the box. | box म बोक्न सक्छु। | Please help me carry the bags. | झोला बोक्न सहयोग गर्नुहोस् न।
+get the change=फिर्ता पैसा लिनु | I didn't get the change. | मैले फिर्ता पैसा पाइनँ। | I have to *get the change*. | मैले फिर्ता पैसा लिनुपर्छ। | I didn't get the bill. | मैले bill पाइनँ। | Did you get the change? | फिर्ता पैसा पायौ?
+q: पसलेले फिर्ता पैसा दिन बिर्सियो।|I didn't get the change.|I ask the price first.|I can carry the bags.
+q: घरमा तरकारी सकियो, साथीलाई भन्ने।|I have to buy vegetables.|I have to pay in cash.|I have to get the change.
+d: Hello! What are you looking for? | नमस्ते! के खोज्नुभएको?
+d: I need some tomatoes. How much are they? | मलाई गोलभेँडा चाहिएको। कति हो?
+d: Eighty rupees a kilo. | किलोको असी रुपैयाँ।
+d: That's too expensive. Can you make it sixty? | धेरै महँगो भयो। साठीमा दिनुहुन्छ?
+d: Seventy is my last price. | सत्तरी अन्तिम भाउ हो।
+d: Okay, one kilo, please. | हुन्छ, एक किलो दिनुहोस्।
+
+# घर फर्कँदा
+p: I just + बितेको क्रिया
+e: भर्खरै गरेको कुरा भन्न I just पछि बितेको क्रिया राख्ने: get → got, finish → finished।
+finish work=काम सक्नु | I finish work at five. | म पाँच बजे काम सक्छु। | I just *finished work*. | मैले भर्खर काम सकेँ। | I finish work at six. | म छ बजे काम सक्छु। | When do you finish work? | काम कति बजे सकिन्छ?
+go home=घर जानु | I want to go home now. | म अब घर जान चाहन्छु। | They just *went home*. | उनीहरू भर्खर घर गए। | I want to go out now. | म अब बाहिर जान चाहन्छु। | Let's go home together. | सँगै घर जाऔं।
+get home=घर पुग्नु | I get home at seven. | म सात बजे घर पुग्छु। | I just *got home*. | म भर्खर घर पुगेँ। | I get home late on Friday. | म शुक्रबार ढिलो घर पुग्छु। | Call me when you get home. | घर पुगेपछि मलाई phone गर।
+pick up my son=छोरालाई लिन जानु | I pick up my son from school. | म छोरालाई school बाट लिन्छु। | I just *picked up my son*. | मैले भर्खर छोरालाई लिएँ। | I pick up my daughter from school. | म छोरीलाई school बाट लिन्छु। | Can you pick up my son today? | आज मेरो छोरालाई लिइदिन सक्छौ?
+take off my shoes=जुत्ता फुकाल्नु | I take off my shoes at the door. | म ढोकामा जुत्ता फुकाल्छु। | I just *took off my shoes*. | मैले भर्खर जुत्ता फुकालेँ। | I take off my jacket at the door. | म ढोकामा jacket फुकाल्छु। | Please take off your shoes. | जुत्ता फुकाल्नुहोस् न।
+change my clothes=लुगा फेर्नु | I change my clothes at home. | म घरमा लुगा फेर्छु। | I just *changed my clothes*. | मैले भर्खर लुगा फेरेँ। | I change my shoes at home. | म घरमा जुत्ता फेर्छु। | Wait, I have to change my clothes. | पर्ख, मैले लुगा फेर्नुपर्छ।
+q: आमाले phone गरेर सोध्नुभयो: घर पुग्यौ?|I just got home.|I just picked up my son.|I just changed my clothes.
+q: धेरै थाक्नुभयो, office मा बस्न मन छैन।|I want to go home now.|I take off my shoes at the door.|I pick up my son from school.
+d: Hi, are you home? | Hi, घरमा छौ?
+d: Yes, I just got home. | छु, भर्खर घर आइपुगेँ।
+d: How was your day? | दिन कस्तो रह्यो?
+d: It was long. I am very tired. | लामो थियो। म एकदम थाकेँ।
+d: Sit down. I will make some tea. | बस। म चिया बनाउँछु।
+d: Thank you. That is just what I need. | धन्यवाद। मलाई चाहिएको त्यही हो।
+
+# भान्सामा खाना पकाउँदा
+p: Who will + क्रिया?
+e: "कसले गर्ने?" भनेर काम बाँड्न Who will … ? भन्ने। जवाफ: I will. वा My brother will.
+cook dinner=बेलुकाको खाना पकाउनु | I cook dinner every evening. | म हरेक साँझ खाना पकाउँछु। | Who will *cook dinner*? | बेलुकाको खाना कसले पकाउने? | I cook lunch every day. | म हरेक दिन दिउँसोको खाना पकाउँछु। | My husband can cook dinner. | मेरो श्रीमान् खाना पकाउन सक्नुहुन्छ।
+cut the onions=प्याज काट्नु | Can you cut the onions? | प्याज काटिदिन सक्छौ? | Who will *cut the onions*? | प्याज कसले काट्ने? | Can you cut the tomatoes? | गोलभेँडा काटिदिन सक्छौ? | Cut the onions small. | प्याज मसिनो काट।
+cook the rice=भात पकाउनु | I cook the rice first. | म पहिले भात पकाउँछु। | Who will *cook the rice*? | भात कसले पकाउने? | I cook the vegetables first. | म पहिले तरकारी पकाउँछु। | Please cook the rice. | भात पकाउनुहोस् न।
+set the table=टेबलमा थाल मिलाउनु | Please set the table. | टेबलमा थाल मिलाऊ न। | Who will *set the table*? | टेबलमा थाल कसले मिलाउने? | Please clean the table. | टेबल सफा गर न। | We set the table together. | हामी सँगै थाल मिलाउँछौं।
+serve the food=खाना पस्कनु | I serve the food at eight. | म आठ बजे खाना पस्कन्छु। | Who will *serve the food*? | खाना कसले पस्कने? | I serve the tea at eight. | म आठ बजे चिया दिन्छु। | Serve the food hot. | खाना तातै पस्क।
+wash the dishes=भाँडा माझ्नु | I wash the dishes after dinner. | म खानापछि भाँडा माझ्छु। | Who will *wash the dishes*? | भाँडा कसले माझ्ने? | I wash the pots after dinner. | म खानापछि कराही माझ्छु। | It's my turn to wash the dishes. | भाँडा माझ्ने पालो मेरो हो।
+q: खाना खाइसकियो, भाँडा थुप्रिएको छ।|Who will wash the dishes?|Who will cut the onions?|Who will cook the rice?
+q: तपाईं अर्को काममा हुनुहुन्छ, प्याज काट्न सहयोग चाहियो।|Can you cut the onions?|I cook dinner every evening.|I serve the food at eight.
+d: Something smells good! What are you cooking? | मिठो बास्ना आयो! के पकाउँदैछौ?
+d: I'm cooking chicken and rice. | कुखुराको मासु र भात पकाउँदैछु।
+d: Can I help you? | म सहयोग गरौं?
+d: Yes, please. Can you cut the onions? | हुन्छ नि। प्याज काटिदिन सक्छौ?
+d: Sure. Where is the knife? | हुन्छ। चक्कु कहाँ छ?
+d: It's next to the sink. Be careful! | sink को छेउमा छ। होस गर है!
+
+# परिवारसँग बस्दा
+p: How often do you + क्रिया?
+e: "कत्तिको गर्छौ?" भनेर सोध्न How often do you … ? भन्ने। जवाफ: Every day. Once a week. Twice a month.
+have dinner=बेलुकाको खाना खानु | We have dinner at eight. | हामी आठ बजे बेलुकाको खाना खान्छौं। | How often do you *have dinner* together? | तपाईंहरू सँगै खाना कत्तिको खानुहुन्छ? | We have dinner at nine. | हामी नौ बजे बेलुकाको खाना खान्छौं। | We have dinner with my parents. | हामी आमाबुबासँग खाना खान्छौं।
+play with the children=बच्चाहरूसँग खेल्नु | I play with the children. | म बच्चाहरूसँग खेल्छु। | How often do you *play with the children*? | बच्चाहरूसँग कत्तिको खेल्नुहुन्छ? | I play with my brother. | म भाइसँग खेल्छु। | I play football with the children. | म बच्चाहरूसँग football खेल्छु।
+call your mother=आमालाई phone गर्नु | You should call your mother. | तिमीले आमालाई phone गर्नुपर्छ। | How often do you *call your mother*? | आमालाई कत्तिको phone गर्नुहुन्छ? | You should call your sister. | तिमीले दिदीलाई phone गर्नुपर्छ। | Did you call your mother? | आमालाई phone गर्‍यौ?
+help your parents=आमाबुबालाई सघाउनु | Please help your parents. | आमाबुबालाई सघाऊ न। | How often do you *help your parents*? | आमाबुबालाई कत्तिको सघाउनुहुन्छ? | Please help your grandmother. | हजुरआमालाई सघाऊ न। | I help my parents at home. | म घरमा आमाबुबालाई सघाउँछु।
+do homework=गृहकार्य गर्नु | We do homework after dinner. | हामी खानापछि गृहकार्य गर्छौं। | How often do you *do homework*? | गृहकार्य कत्तिको गर्नुहुन्छ? | We do homework before dinner. | हामी खानाअघि गृहकार्य गर्छौं। | Do your homework first. | पहिले गृहकार्य गर।
+send money home=घरमा पैसा पठाउनु | I send money home every month. | म हरेक महिना घरमा पैसा पठाउँछु। | How often do you *send money home*? | घरमा पैसा कत्तिको पठाउनुहुन्छ? | I send photos home every week. | म हरेक हप्ता घरमा photo पठाउँछु। | I want to send money home. | म घरमा पैसा पठाउन चाहन्छु।
+q: विदेशमा काम गर्ने साथीलाई घरखर्चबारे सोध्ने।|How often do you send money home?|How often do you do homework?|How often do you play with the children?
+q: साथीले आमासँग कुरा नगरेको धेरै दिन भयो।|You should call your mother.|We have dinner at eight.|I play with the children.
+d: Do you have a big family? | तपाईंको परिवार ठूलो छ?
+d: There are five people in my family. | मेरो परिवारमा पाँच जना छौं।
+d: Do you live with your parents? | आमाबुबासँग बस्नुहुन्छ?
+d: No, they live in the village. I call them every day. | होइन, उहाँहरू गाउँमा हुनुहुन्छ। म हरेक दिन phone गर्छु।
+d: That's nice. Do you have children? | राम्रो। बच्चाहरू छन्?
+d: Yes, I have one son. He is six years old. | छ, एउटा छोरा छ। ऊ छ वर्षको भयो।
+
+# घरको काम गर्दा
+p: I have already + क्रिया-ed
+e: "गरिसकेँ" भन्न I have already पछि भइसकेको क्रिया राख्ने: clean → cleaned, take → taken।
+clean the room=कोठा सफा गर्नु | I clean the room on Sunday. | म आइतबार कोठा सफा गर्छु। | I have already *cleaned the room*. | मैले कोठा सफा गरिसकेँ। | I clean the kitchen on Sunday. | म आइतबार भान्सा सफा गर्छु। | Please clean the room today. | आज कोठा सफा गर न।
+wash the clothes=लुगा धुनु | I wash the clothes by hand. | म हातले लुगा धुन्छु। | I have already *washed the clothes*. | मैले लुगा धोइसकेँ। | I wash the curtains by hand. | म हातले पर्दा धुन्छु। | We wash the clothes on Saturday. | हामी शनिबार लुगा धुन्छौं।
+sweep the floor=भुइँ बढार्नु | I sweep the floor every morning. | म हरेक बिहान भुइँ बढार्छु। | I have already *swept the floor*. | मैले भुइँ बढारिसकेँ। | I sweep the yard every morning. | म हरेक बिहान आँगन बढार्छु। | Can you sweep the floor? | भुइँ बढारिदिन सक्छौ?
+take out the rubbish=फोहोर बाहिर फाल्नु | Please take out the rubbish. | फोहोर बाहिर फाल न। | I have already *taken out the rubbish*. | मैले फोहोर फालिसकेँ। | Please take out the box. | box बाहिर निकाल न। | I take out the rubbish at night. | म राति फोहोर फाल्छु।
+iron my shirt=shirt मा iron लगाउनु | I iron my shirt at night. | म राति shirt मा iron लगाउँछु। | I have already *ironed my shirt*. | मैले shirt मा iron लगाइसकेँ। | I iron my trousers at night. | म राति pant मा iron लगाउँछु। | I need to iron my shirt. | मलाई shirt मा iron लगाउनु छ।
+fix the tap=धारा बनाउनु | Can you fix the tap? | धारा बनाइदिन सक्छौ? | I have already *fixed the tap*. | मैले धारा बनाइसकेँ। | Can you fix the light? | बत्ती बनाइदिन सक्छौ? | My brother can fix the tap. | मेरो भाइले धारा बनाउन सक्छ।
+q: आमाले सोध्नुभयो: भुइँ किन अझै फोहोर छ? तर तपाईंले बढारिसक्नुभयो।|I have already swept the floor.|I have already ironed my shirt.|I have already washed the clothes.
+q: धाराबाट पानी चुहिँदैछ, दाइलाई भन्ने।|Can you fix the tap?|Please take out the rubbish.|I clean the room on Sunday.
+d: The house looks very clean today! | आज घर एकदम सफा देखियो!
+d: Yes, I have already cleaned every room. | हो, मैले सबै कोठा सफा गरिसकेँ।
+d: Great! What about the clothes? | क्या बात! लुगा नि?
+d: I will wash them this afternoon. | आज दिउँसो धुन्छु।
+d: Do you need any help? | सहयोग चाहिन्छ?
+d: Yes, please take out the rubbish. | चाहिन्छ, फोहोर फालिदेऊ न।
+
+# सुत्ने बेला
+p: It's time to + क्रिया
+e: "गर्ने बेला भयो" भन्न It's time to … भन्ने। बच्चा वा साथीलाई सम्झाउन धेरै चल्छ।
+go to bed=सुत्न जानु | I go to bed at ten. | म दस बजे सुत्न जान्छु। | It's time to *go to bed*. | सुत्न जाने बेला भयो। | I go to bed late. | म ढिलो सुत्न जान्छु। | The children go to bed at nine. | बच्चाहरू नौ बजे सुत्न जान्छन्।
+set the alarm=alarm लगाउनु | I set the alarm for five. | म पाँच बजेको alarm लगाउँछु। | It's time to *set the alarm*. | alarm लगाउने बेला भयो। | I set the alarm for six. | म छ बजेको alarm लगाउँछु। | I forgot to set the alarm. | मैले alarm लगाउन बिर्सेँ।
+turn off the light=बत्ती निभाउनु | Please turn off the light. | बत्ती निभाऊ न। | It's time to *turn off the light*. | बत्ती निभाउने बेला भयो। | Please turn off the TV. | TV बन्द गर न। | Don't turn off the light. | बत्ती ननिभाऊ।
+read a book=किताब पढ्नु | I read a book before bed. | म सुत्नुअघि किताब पढ्छु। | It's time to *read a book*. | किताब पढ्ने बेला भयो। | I read a story before bed. | म सुत्नुअघि कथा पढ्छु। | I like to read a book at night. | मलाई राति किताब पढ्न मन पर्छ।
+fall asleep=निदाउनु | I fall asleep quickly. | म छिटो निदाउँछु। | It's time to *fall asleep*. | अब निदाउने बेला भयो। | I fall asleep on the bus. | म बसमै निदाउँछु। | I can't fall asleep. | मलाई निद्रा लाग्दैन।
+say good night=शुभ रात्री भन्नु | I say good night to my family. | म परिवारलाई शुभ रात्री भन्छु। | It's time to *say good night*. | शुभ रात्री भन्ने बेला भयो। | I say good morning to my family. | म परिवारलाई शुभ प्रभात भन्छु। | Say good night to your father. | बुबालाई शुभ रात्री भन।
+q: दस बज्यो, बच्चा अझै खेल्दैछ।|It's time to go to bed.|I set the alarm for five.|I fall asleep quickly.
+q: भोलि बिहान चाँडै उठ्नु छ, साथीलाई आफूले गर्ने कुरा भन्ने।|I set the alarm for five.|I read a book before bed.|I say good night to my family.
+d: It's late. Are you still awake? | ढिलो भयो। अझै सुतेको छैनौ?
+d: Yes, I can't sleep. | छैन, मलाई निद्रा लागेन।
+d: Did you drink coffee tonight? | राति coffee खायौ?
+d: Yes, I had one cup after dinner. | हो, खानापछि एक कप खाएँ।
+d: Put your phone away and close your eyes. | phone राख र आँखा बन्द गर।
+d: Okay. Good night! See you tomorrow. | हुन्छ। शुभ रात्री! भोलि भेटौंला।
+
+# बिदाको दिन
+p: Would you like to + क्रिया?
+e: साथीलाई विनम्र भएर बोलाउन Would you like to … ? भन्ने। जवाफ: I'd love to! वा Sorry, I'm busy.
+go for a walk=घुम्न जानु | We go for a walk in the evening. | हामी साँझ घुम्न जान्छौं। | Would you like to *go for a walk*? | घुम्न जाने हो? | We go for a swim in the evening. | हामी साँझ पौडी खेल्न जान्छौं। | I go for a walk alone. | म एक्लै घुम्न जान्छु।
+watch a film=film हेर्नु | I watch a film on Saturday. | म शनिबार film हेर्छु। | Would you like to *watch a film*? | film हेर्ने हो? | I watch a match on Saturday. | म शनिबार खेल हेर्छु। | We watch a film at home. | हामी घरमै film हेर्छौं।
+visit my family=मेरो परिवारलाई भेट्न जानु | I visit my family every year. | म हरेक वर्ष परिवारलाई भेट्न जान्छु। | Would you like to *visit my family*? | मेरो परिवारलाई भेट्न जाने हो? | I visit my village every year. | म हरेक वर्ष गाउँ जान्छु। | I want to visit my family. | म परिवारलाई भेट्न चाहन्छु।
+stay at home=घरमै बस्नु | I stay at home on Sundays. | म आइतबार घरमै बस्छु। | Would you like to *stay at home*? | घरमै बस्न मन छ? | I stay at work until seven. | म सात बजेसम्म काममा बस्छु। | I don't want to stay at home. | मलाई घरमै बस्न मन छैन।
+take a photo=photo खिच्नु | Can you take a photo? | photo खिचिदिन सक्छौ? | Would you like to *take a photo*? | photo खिच्ने हो? | Can you take a photo of us? | हाम्रो photo खिचिदिन सक्छौ? | I take a photo every day. | म हरेक दिन photo खिच्छु।
+come with us=हामीसँग आउनु | You can come with us. | तिमी हामीसँग आउन सक्छौ। | Would you like to *come with us*? | हामीसँग आउने हो? | You can sit with us. | तिमी हामीसँग बस्न सक्छौ। | Please come with us tomorrow. | भोलि हामीसँग आऊ न।
+q: तपाईंहरू घुम्न जाँदै हुनुहुन्छ, साथी एक्लै छ।|Would you like to come with us?|Would you like to stay at home?|Would you like to take a photo?
+q: घुम्न गएको ठाउँमा आफ्नो photo खिच्न अरूलाई भन्ने।|Can you take a photo?|You can come with us.|I stay at home on Sundays.
+d: What are you doing this Saturday? | यो शनिबार के गर्दैछौ?
+d: Nothing special. Why? | खासै केही छैन। किन?
+d: Would you like to go for a walk by the lake? | तालको छेउमा घुम्न जाने हो?
+d: I'd love to! What time? | एकदम! कति बजे?
+d: Let's meet at four in front of the bank. | चार बजे bank अगाडि भेटौं।
+d: Perfect. See you on Saturday! | हुन्छ। शनिबार भेटौंला!
+
+# बिरामी हुँदा
+p: Do you + क्रिया?
+e: अहिलेको कुरा सोध्न Do you … ? भन्ने। "I am fever" होइन, I have a fever भन्ने।
+feel sick=बिसन्चो लाग्नु | I feel sick today. | आज मलाई बिसन्चो छ। | Do you *feel sick*? | तपाईंलाई बिसन्चो छ? | I feel tired today. | आज मलाई थकाइ लागेको छ। | My son feels sick. | मेरो छोरालाई बिसन्चो छ।
+have a headache=टाउको दुख्नु | I have a headache. | मेरो टाउको दुखेको छ। | Do you *have a headache*? | तपाईंको टाउको दुखेको छ? | I have a stomach ache. | मेरो पेट दुखेको छ। | I have a bad headache. | मेरो टाउको धेरै दुखेको छ।
+have a fever=ज्वरो आउनु | I have a fever today. | आज मलाई ज्वरो आएको छ। | Do you *have a fever*? | तपाईंलाई ज्वरो आएको छ? | I have a cough. | मलाई खोकी लागेको छ। | My daughter has a fever. | मेरी छोरीलाई ज्वरो आएको छ।
+need a doctor=doctor चाहिनु | I need a doctor. | मलाई doctor चाहियो। | Do you *need a doctor*? | तपाईंलाई doctor चाहिन्छ? | I need an ambulance. | मलाई ambulance चाहियो। | We need a doctor quickly. | हामीलाई छिटो doctor चाहियो।
+take any medicine=कुनै औषधि खानु | I don't take any medicine. | म कुनै औषधि खान्नँ। | Do you *take any medicine*? | तपाईं कुनै औषधि खानुहुन्छ? | I take this medicine every day. | म यो औषधि हरेक दिन खान्छु। | I took the medicine this morning. | मैले आज बिहान औषधि खाएँ।
+feel better=सन्चो हुनु | I feel better now. | मलाई अहिले सन्चो छ। | Do you *feel better* today? | आज तपाईंलाई सन्चो छ? | I feel worse now. | मलाई अहिले झन् बिसन्चो भयो। | I hope you feel better soon. | तपाईं छिटो निको हुनुहोस्।
+q: साथी निधार समातेर बसेको छ।|Do you have a headache?|Do you take any medicine?|Do you feel better today?
+q: हिजो बिरामी हुनुहुन्थ्यो, आज ठीक हुनुभयो। Boss ले सोध्यो।|I feel better now.|I have a fever today.|I need a doctor.
+d: You don't look well. What's wrong? | तपाईं ठीक देखिनुहुन्न। के भयो?
+d: I have a headache and a fever. | मेरो टाउको दुखेको छ र ज्वरो पनि छ।
+d: Since when? | कहिलेदेखि?
+d: Since last night. | हिजो रातिदेखि।
+d: You should see a doctor and rest. | doctor लाई देखाउनुपर्छ र आराम गर्नुपर्छ।
+d: Yes. Can I take a day off today? | हजुर। म आज बिदा लिन सक्छु?
+
+# नयाँ मान्छेसँग चिनजान
+p: Where do you + क्रिया?
+e: "कहाँ?" सोध्न Where do you … ? भन्ने। पहिलो भेटमा यही ढाँचाले कुरा सुरु हुन्छ।
+come from=(ठाउँ) बाट हुनु | I come from Nepal. | म नेपालबाट हुँ। | Where do you *come from*? | तपाईं कहाँबाट हुनुहुन्छ? | I come from a small village. | म एउटा सानो गाउँबाट हुँ। | We come from the same town. | हामी एउटै सहरबाट हौं।
+live=बस्नु (घर हुनु) | I live near the station. | म station नजिक बस्छु। | Where do you *live* now? | तपाईं अहिले कहाँ बस्नुहुन्छ? | I live near the school. | म school नजिक बस्छु। | I live with my friends. | म साथीहरूसँग बस्छु।
+work=काम गर्नु | I work in a hotel. | म hotel मा काम गर्छु। | Where do you *work*? | तपाईं कहाँ काम गर्नुहुन्छ? | I work in a factory. | म factory मा काम गर्छु। | I work as a driver. | म driver को काम गर्छु।
+learn English=English सिक्नु | I learn English every day. | म हरेक दिन English सिक्छु। | Where do you *learn English*? | तपाईं English कहाँ सिक्नुहुन्छ? | I learn English on my phone. | म phone मा English सिक्छु। | I learn driving every day. | म हरेक दिन गाडी चलाउन सिक्छु।
+meet your friends=साथीहरूलाई भेट्नु | You can meet your friends here. | तपाईं यहाँ साथीहरूलाई भेट्न सक्नुहुन्छ। | Where do you *meet your friends*? | तपाईं साथीहरूलाई कहाँ भेट्नुहुन्छ? | You can meet my friends here. | तपाईं यहाँ मेरा साथीहरूलाई भेट्न सक्नुहुन्छ। | I meet my friends at the park. | म साथीहरूलाई park मा भेट्छु।
+want to go=जान चाहनु | I want to go to the beach. | म समुद्र किनार जान चाहन्छु। | Where do you *want to go*? | तपाईं कहाँ जान चाहनुहुन्छ? | I want to go to the mountains. | म हिमालतिर जान चाहन्छु। | I don't want to go there. | म त्यहाँ जान चाहन्नँ।
+q: नयाँ साथीको देश थाहा छैन।|Where do you come from?|Where do you work?|Where do you want to go?
+q: कसैले सोध्यो: तपाईं के काम गर्नुहुन्छ?|I work in a hotel.|I live near the station.|I learn English every day.
+d: Hello! I'm Anna. What's your name? | Hello! म Anna हुँ। तपाईंको नाम के हो?
+d: My name is Ram. Nice to meet you. | मेरो नाम राम हो। भेटेर खुसी लाग्यो।
+d: Nice to meet you too. Where are you from? | मलाई पनि। तपाईं कहाँबाट हुनुहुन्छ?
+d: I'm from Nepal, but I live here now. | म नेपालबाट हुँ, तर अहिले यहीँ बस्छु।
+d: What do you do? | तपाईं के काम गर्नुहुन्छ?
+d: I work in a hotel, and I'm learning English. | म hotel मा काम गर्छु, अनि English सिक्दैछु।

@@ -1,44 +1,57 @@
 # 365 दिन English
 
-नेपालीबाट English बोल्न सिक्ने नि:शुल्क website: https://milan3212.github.io/365-english/
+नेपाली र हिन्दीबाट English बोल्न सिक्ने नि:शुल्क website।
 
-## पाठ सच्याउने वा थप्ने
+- नेपाली: https://milan3212.github.io/365-english/
+- हिन्दी: https://milan3212.github.io/365-english/hi/
 
-1. माथि `content` folder खोल्नुहोस्।
-2. फाइल छानेर पेन्सिल (Edit) थिच्नुहोस्।
-3. सच्याएर **Commit changes** थिच्नुहोस्।
+## पाठ थप्ने वा सच्याउने
 
-त्यसपछि website आफैं नयाँ हुन्छ। काम भयो कि भएन **Actions** मा हेर्न सकिन्छ। हरियो भए भयो। रातो भए भित्र कुन line बिग्रियो लेखिएको हुन्छ, र पुरानो website जस्ताको तस्तै चल्छ।
+सबै पाठ `content/` भित्रका text file मा छन्। file सच्याएर save (commit) गरेपछि website 2 मिनेटजतिमा आफैं फेरिन्छ। कुनै line बिग्रियो भने पुरानो website जस्ताको तस्तै रहन्छ, र Actions tab मा के मिलेन लेखिएर आउँछ।
 
-| फाइल | के छ |
-|---|---|
-| `content/verbs.txt` | 240 क्रिया, 40 पाठ |
-| `content/swaps.txt` | हरेक क्रियाका थप २ वाक्य |
-| `content/a1.txt`, `b1.txt`, `b2.txt`, `c1.txt` | Day 1–84 |
-| `content/more.txt` | Day 85 देखि अगाडिका नयाँ पाठ यहाँ थप्ने |
-| `content/stories.txt` | कथा |
-| `site.json` | website को ठेगाना र Google को code |
+| नेपाली | हिन्दी | के छ |
+|---|---|---|
+| `content/daily.txt` | `content/hi/daily.txt` | दिनचर्या: उठेदेखि सुत्दासम्मका वाक्य र कुराकानी |
+| `content/verbs.txt` + `swaps.txt` | `content/hi/verbs.txt` | 240 क्रिया, 40 पाठ |
+| `content/a1.txt` … `c1.txt`, `more.txt` | `content/hi/a1.txt` … | grammar, Day 1 देखि |
+| `content/machine.txt` | `content/hi/machine.txt` | वाक्य मेसिन |
+| `content/stories.txt` | (एउटै) | English कथा |
+| | `content/hi/ui.txt` | बटन र पानाका शब्दको हिन्दी |
 
-## नयाँ पाठ यसरी लेख्ने
+नयाँ पाठ सधैं file को **अन्त्यमा** थप्ने। बीचमा राखे सिक्नेको प्रगति बिग्रिन्छ। नेपालीमा थपेको हरेक पाठ हिन्दी file मा पनि उही क्रममा चाहिन्छ।
 
-`content/more.txt` को अन्त्यमा यस्तै गरी थप्नुहोस्। `s:` कम्तीमा 4 र `g:` कम्तीमा 4 चाहिन्छ।
+### दिनचर्याको एउटा पाठ (`content/daily.txt`)
 
 ```
-# At the airport
-n: At the airport
-r: यहाँ नियम वा मुख्य कुरा नेपालीमा।
-x: गलत वाक्य | सही वाक्य
-v: luggage=सामान; boarding pass=चढ्ने पास; gate=ढोका; delay=ढिलाइ; aisle=बाटोपट्टिको सिट
-s: Where is gate five? | पाँच नम्बर ढोका कहाँ छ?
-s: My flight is late. | मेरो flight ढिला छ।
-s: I have one bag. | मसँग एउटा झोला छ।
-s: Can I have an aisle seat? | मलाई बाटोपट्टिको सिट दिनुहुन्छ?
-g: Where ___ the gate?|is|are|am|gate एउटा हो, त्यसैले is।
-g: My bags ___ heavy.|are|is|am|bags धेरै हो, त्यसैले are।
-g: I ___ one bag.|have|has|am|I सँग have।
-g: Can I ___ a window seat?|have|has|having|can पछि सादा क्रिया।
+# बिहान उठ्दा
+p: What time do you + क्रिया?
+e: ढाँचा कहिले र कसरी चलाउने, नेपालीमा 1-2 वाक्य।
+get up=उठ्नु | I get up at six. | म छ बजे उठ्छु। | What time do you *get up*? | तपाईं कति बजे उठ्नुहुन्छ? | I get up at five. | म पाँच बजे उठ्छु। | I get up late. | म ढिलो उठ्छु।
+   (यस्ता 6 line; पहिलो वाक्यमा = अगाडिको शब्द हुबहु आउनुपर्छ, ढाँचाको वाक्यमा त्यो भाग *तारा* भित्र)
+q: अवस्था नेपालीमा|सही वाक्य|गलत वाक्य|गलत वाक्य      (2 वटा; तीनै वाक्य यही पाठका)
+d: English | नेपाली      (6 line: पहिलो अरूले भन्ने, दोस्रो सिक्नेले भन्ने, पालैपालो)
 ```
 
-`g:` मा क्रम यस्तो हुन्छ: प्रश्न | सही | गलत | गलत | कारण
+हिन्दीमा (`content/hi/daily.txt`) त्यही क्रममा अर्थ मात्र:
 
-आफ्नै computer मा हेर्न: `node build.mjs`, अनि `docs/index.html`।
+```
+# सुबह उठते समय
+e: …
+उठना | मैं छह बजे उठता हूँ। | आप कितने बजे उठते हैं? | मैं पाँच बजे उठता हूँ। | मैं देर से उठता हूँ।
+q: अवस्था हिन्दीमा
+d: हिन्दी अर्थ
+```
+
+English पनि फेर्नुपरे `I come from India. == मैं भारत से हूँ।` लेख्ने।
+
+### Grammar को एउटा पाठ
+
+`# नाम`, `n:` English नाम, `r:` नियम, `x: गलत | सही`, `v: word=अर्थ; …` (5), `s: English | नेपाली` (4-5), `g: ___ भएको प्रश्न|सही|गलत|गलत|कारण` (4)।
+
+## कम्प्युटरमा जाँच्ने
+
+`node build.mjs` → नेपाली `docs/`, हिन्दी `docs/hi/`, Claude app का file `claude-app/`।
+
+`static/googleda16aead8ef2136d.html` नहटाउने: Google Search मा यो website तपाईंको हो भन्ने प्रमाण त्यही हो।
+
+अब थप्ने पाठको सूची `PLAN.md` मा छ।

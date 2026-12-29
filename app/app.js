@@ -74,7 +74,7 @@ function match(target, got) {
 
 // ---------- progress ----------
 const KEY = 'p365', AIK = 'p365ai';
-const blank = () => ({ era: 0, day: 0, weeks: 0, log: {}, r: {}, k: {}, m: [], st: {}, done: {}, goal: 30, kr: 0, ts: 0 });
+const blank = () => ({ era: 0, day: 0, weeks: 0, lf: 0, log: {}, r: {}, k: {}, m: [], st: {}, done: {}, goal: 30, kr: 0, ts: 0 });
 let P = Object.assign(blank(), ls.get(KEY)), AI = ls.get(AIK) || {};
 if (P.week && !P.weeks) P.weeks = 1;
 let REF = null, UREF = null, where = 'local', wt = 0, writing = false;
@@ -86,7 +86,7 @@ function merge(a, b) { // joins two copies of the progress without losing either
   for (const i in n.k) if (!k[i] || n.k[i][1] >= k[i][1]) k[i] = n.k[i];
   for (const i in n.st) st[i] = Math.max(st[i] || 0, n.st[i]);
   for (const i in n.done) done[i] = { ...done[i], ...n.done[i] };
-  return { ...o, ...n, day: Math.max(a.day, b.day), weeks: Math.max(a.weeks, b.weeks), kr: Math.max(a.kr || 0, b.kr || 0), r, log, k, st, done };
+  return { ...o, ...n, day: Math.max(a.day, b.day), weeks: Math.max(a.weeks, b.weeks), kr: Math.max(a.kr || 0, b.kr || 0), lf: Math.max(a.lf || 0, b.lf || 0), r, log, k, st, done };
 }
 function save() { P.ts = Date.now(); ls.set(KEY, P); head(); if (REF) { clearTimeout(wt); wt = setTimeout(push, 1500) } }
 async function push() { if (writing) { wt = setTimeout(push, 800); return } writing = true; try { await REF.set({ j: JSON.stringify(P), ts: P.ts }); where = 'acct' } catch (e) { where = 'local' } writing = false }
@@ -100,13 +100,21 @@ const band = n => n < 21 ? 0 : n < 42 ? 1 : n < 63 ? 2 : n < 84 ? 3 : 4, lvl = n
 const getDay = n => n < DAYS.length ? DAYS[n] : AI['d' + n];
 const theme = w => TH[w - 12] || 'Final';
 const title = n => n < DAYS.length ? DAYS[n].t : AI['d' + n]?.t || (n === 364 ? 'Final: my year in English' : `${theme(n / 7 | 0)}: ${SK[n % 7]}`);
-const kr = () => P.kr || 0, KR1 = 20, krOn = () => kr() < KR1 ? P.day < 21 : kr() < VERBS.length && !weekDue() && (P.lk !== 'k' || P.day >= END); // the first 20 verb steps come before the day lessons, the later ones take turns with them
+const kr = () => P.kr || 0, lf = () => P.lf || 0;
+// everyday lessons are numbered from 1000 inside the app, so they use the same screens and the same repetition as the verb lessons
+const LX = 1000, LF0 = 20, vo = n => n >= LX ? LIFE[n - LX] : VERBS[n], vnm = n => n >= LX ? `दिनचर्या ${n - LX + 1}` : `क्रिया ${n + 1}`;
+function trk() { // the kind of lesson that comes next: f everyday talk, k verbs, d day lesson or weekly exam
+  const ok = { f: lf() < LIFE.length, k: kr() < VERBS.length, d: P.day < END };
+  if (ok.f && lf() < LF0 && P.day < 21) return 'f'; if (weekDue()) return 'd'; // the first 20 everyday lessons come before everything else
+  const o = ['k', 'd', 'f'], i = o.indexOf(P.lk); for (let j = 1; j < 4; j++) { const c = o[(i + j) % 3]; if (ok[c]) return c } return 'd'; // then the three kinds take turns
+}
+const nx = () => trk() === 'f' ? LX + lf() : kr(), krOn = () => trk() !== 'd';
 const weekDue = () => Math.floor(P.day / 7) > P.weeks;
 function alt(d) { let i = 0; while (i < 4 && d >= PL[i + 1][0]) i++; const a = PL[i], b = PL[i + 1], t = (d - a[0]) / (b[0] - a[0]); return { m: Math.round(a[2] + (b[2] - a[2]) * t), f: FR[i] + (FR[i + 1] - FR[i]) * t, p: d >= 365 ? 'Everest' : a[1] } }
 
 // ---------- spaced repetition ----------
 const GAP = [0, 1, 3, 7, 16, 35, 90];
-const item = id => { const [n, i] = id.slice(1).split(':').map(Number); if (id[0] === 'k') return VERBS[n]?.w[i]; const d = getDay(n); return d && (id[0] === 'w' ? d.v[i] : d.s[i]) };
+const item = id => { const [n, i] = id.slice(1).split(':').map(Number); if (id[0] === 'k') return vo(n)?.w[i]; const d = getDay(n); return d && (id[0] === 'w' ? d.v[i] : d.s[i]) };
 const due = () => Object.keys(P.r).filter(id => P.r[id][1] <= today() && item(id));
 const addR = id => { if (!P.r[id]) P.r[id] = [1, today() + 1, today()] };
 function grade(id, ok) { const b = ok ? Math.min(6, (P.r[id]?.[0] || 0) + 1) : 1; P.r[id] = [b, today() + GAP[b], today()] }
@@ -184,11 +192,11 @@ function easyWeek(w) {
 }
 // verb steps
 const bare = t => t.replace(/\*/g, ''), vb = t => esc(t).replace(/\*(.+?)\*/g, '<b class="vb">$1</b>'), cap = t => t[0].toUpperCase() + t.slice(1);
-const vEn = (n, i, j) => bare(VERBS[n].w[i][2 + 2 * j]), vNe = (n, i, j) => VERBS[n].w[i][3 + 2 * j], oth = i => sh([0, 1, 2, 3, 4, 5].filter(k => k !== i)).slice(0, 2);
+const vEn = (n, i, j) => bare(vo(n).w[i][2 + 2 * j]), vNe = (n, i, j) => vo(n).w[i][3 + 2 * j], oth = i => sh([0, 1, 2, 3, 4, 5].filter(k => k !== i)).slice(0, 2);
 const kQ = (n, i, j) => ({ k: 'mc', s: 'v', h: 'English मा कसरी भन्ने?', q: vNe(n, i, j), a: vEn(n, i, j), o: sh([i, ...oth(i)]).map(k => vEn(n, k, j)), id: `k${n}:${i}` });
 const kH = (n, i, j) => !canHear() ? kQ(n, i, j) : { k: 'mc', s: 'l', h: 'सुनेको कुराको अर्थ के हो?', aud: vEn(n, i, j), en: vEn(n, i, j), q: '', m: vNe(n, i, j), a: vNe(n, i, j), o: sh([i, ...oth(i)]).map(k => vNe(n, k, j)), id: `k${n}:${i}`, kr: 1, n, i, j };
-function kG(n, i) { const w = VERBS[n].w[i], at = w[2].toLowerCase().indexOf(w[0]), up = at === 0, f = v => up ? cap(v) : v; return { k: 'mc', s: 'v', h: 'मिल्ने क्रिया छान्नुहोस्', q: w[2].slice(0, at) + '___' + w[2].slice(at + w[0].length), m: w[3], full: w[2], a: f(w[0]), o: sh([i, ...oth(i)]).map(k => f(VERBS[n].w[k][0])), id: `k${n}:${i}` } }
-const kS = (n, j) => { const q = VERBS[n].q[j]; return { k: 'mc', s: 'p', h: 'यस्तो बेला के भन्ने?', q: q[0], a: q[1], o: sh(q.slice(1)) } };
+function kG(n, i) { const w = vo(n).w[i], at = w[2].toLowerCase().indexOf(w[0]), up = at === 0, f = v => up ? cap(v) : v; return { k: 'mc', s: 'v', h: n >= LX ? 'मिल्ने शब्द छान्नुहोस्' : 'मिल्ने क्रिया छान्नुहोस्', q: w[2].slice(0, at) + '___' + w[2].slice(at + w[0].length), m: w[3], full: w[2], a: f(w[0]), o: sh([i, ...oth(i)]).map(k => f(vo(n).w[k][0])), id: `k${n}:${i}` } }
+const kS = (n, j) => { const q = vo(n).q[j]; return { k: 'mc', s: 'p', h: 'यस्तो बेला के भन्ने?', q: q[0], a: q[1], o: sh(q.slice(1)) } };
 function kO(n, i) { const a = vEn(n, i, 1), w = a.replace(/[.?!]+$/, '').split(' '); let o; do o = sh(w); while (o.join() === w.join()); return { k: 'ord', s: 't', h: 'शब्द मिलाएर वाक्य बनाउनुहोस्', q: vNe(n, i, 1), a, w: o, sel: [], id: `k${n}:${i}` } }
 function buildKr(n) { const w = sh([0, 1, 2, 3, 4, 5]); return [kQ(n, w[0], 0), kG(n, w[1]), kH(n, w[2], 0), kS(n, 0), kO(n, w[4]), kH(n, w[3], 1), kS(n, 1), kO(n, w[5])] }
 function buildDay(n) {
@@ -258,17 +266,17 @@ function head() {
   const d = due().length, b = $('#nd'); b.hidden = !d; b.textContent = d > 99 ? '99+' : d;
 }
 const pool = () => Object.keys(P.r).filter(item).length, oldFirst = () => !isDone('r') && due().length > 2;
-const lDone = () => isDone('l') && !(krOn() && !kr()); // someone who has not met the verbs yet is invited to them at once
+const lDone = () => isDone('l') && !(trk() === 'f' && !lf()); // someone who has not met the everyday lessons yet is invited to them at once
 function nextStep() { // the one thing to do now: [button text, action, parameter]
-  const more = lDone(), k = kr();
+  const more = lDone(), k = nx();
   if (oldFirst()) return ['पहिले हिजोको दोहोर्‍याउने', 'drl', ''];
   if (more && pool() && !isDone('r')) return ['अब आजको दोहोर्‍याउने', 'drl', ''];
-  if (krOn()) return [`क्रिया ${k + 1} ${more ? 'पनि पढ्ने' : 'सुरु गर्ने'}`, 'verb', k];
+  if (krOn()) return [`${vnm(k)} ${more ? 'पनि पढ्ने' : 'सुरु गर्ने'}`, 'verb', k];
   if (!more && (P.day < END || weekDue())) return weekDue() ? [`Week ${P.weeks + 1} exam दिने`, 'week', P.weeks] : [`Day ${P.day + 1} सुरु गर्ने`, 'lesson', P.day];
   return P.day >= END && !weekDue() ? ['सबै पाठ हेर्ने', 'tab', 'path'] : weekDue() ? [`Week ${P.weeks + 1} exam पनि दिने`, 'week', P.weeks] : [`Day ${P.day + 1} पनि पढ्ने`, 'lesson', P.day];
 }
 function hero() {
-  const a = alt(P.day), n = P.day, t = $('#tr'), L = t.getTotalLength(), at = f => t.getPointAtLength(L * f), done = n >= END && !weekDue(), K = krOn(), fresh = !n && !P.placed && !kr(), fin = lDone();
+  const a = alt(P.day), n = P.day, t = $('#tr'), L = t.getTotalLength(), at = f => t.getPointAtLength(L * f), done = n >= END && !weekDue(), K = krOn(), fresh = !n && !P.placed && !kr() && !lf(), fin = lDone();
   $('#td').style.strokeDasharray = `${L * a.f} ${L}`; const m = at(a.f); $('#me').setAttribute('transform', `translate(${m.x} ${m.y})`);
   const D0 = { 1: '<path d="M-26 0v-12h12V0zM-12 0v-16h13V0z" fill="#fff"/><path d="m-29-12 9-7 9 7zM-15-16l9-7 10 7z" fill="#2c6bd6"/>', 2: '<path d="M10 2a13 11 0 0 1 26 0z" fill="#fff"/><path d="M18-9h10v-6H18zM19-15l4-15 4 15z" fill="#f7ca1e"/>', 3: '<path d="m-30 4 10-15 10 15zM-14 4l8-12 8 12z" fill="#f7ca1e"/>', 4: '<path d="m4 5 10-15L24 5z" fill="#f39c1f"/>' };
   const LB = [[0, -14, 'middle'], [14, 6, 'start'], [-12, 5, 'end'], [14, 6, 'start'], [-12, 5, 'end'], [14, 2, 'start']];
@@ -276,21 +284,21 @@ function hero() {
   $('#hd').textContent = `Day ${done ? END : fin ? n : Math.min(n + 1, END)}`; $('#ht').textContent = done ? SITE ? 'अहिलेसम्मका सबै पाठ पूरा!' : 'तपाईं टुप्पोमा पुग्नुभयो!' : fin ? 'आजको पाठ पूरा भयो!' : weekDue() ? `Week ${P.weeks + 1} exam को समय` : title(n);
   $('#hp').textContent = done && SITE ? 'नयाँ पाठ थपिँदै जान्छन्। अहिले सिकेका कुरा दोहोर्‍याउनुहोस्।' : fresh ? 'दिनको करिब 10 मिनेट। तलको बटन थिच्नुहोस्, बाँकी app ले देखाउँछ।' : `${a.p} · ${a.m.toLocaleString('en-US')} m`;
   if (K) {
-    $('#hd').textContent = `क्रिया ${fin ? kr() : kr() + 1}`; $('#ht').textContent = fin ? 'आजको पाठ पूरा भयो!' : VERBS[kr()].t;
-    if (!fresh) $('#hp').textContent = kr() ? `${VERBS.length * 6} मध्ये ${kr() * 6} क्रिया सिकिसक्नुभयो` : 'पहिले काम लाग्ने क्रिया, छोटा-छोटा पाठमा';
+    const f = trk() === 'f'; $('#hd').textContent = vnm(nx()); $('#ht').textContent = fin ? 'आजको पाठ पूरा भयो!' : vo(nx()).t;
+    if (!fresh) $('#hp').textContent = f ? lf() ? `${LIFE.length * 6} मध्ये ${lf() * 6} रोजका वाक्य सिकिसक्नुभयो` : 'उठेदेखि सुत्दासम्म रोज बोलिने वाक्य, कुराकानीसहित' : kr() ? `${VERBS.length * 6} मध्ये ${kr() * 6} क्रिया सिकिसक्नुभयो` : 'अब काम लाग्ने क्रिया, छोटा-छोटा पाठमा';
   }
-  if (fin && P.lk) $('#hd').textContent = P.lk === 'k' ? `क्रिया ${kr()}` : `Day ${n}`; // the lesson finished last
+  if (fin && P.lk) $('#hd').textContent = P.lk === 'd' ? `Day ${n}` : vnm(P.lk === 'f' ? LX + lf() - 1 : kr() - 1); // the lesson finished last
   if (oldFirst()) $('#ht').textContent = 'पहिले पुराना कुरा फेरि भनौं';
   const [lb, ac, p] = nextStep(), b = $('#hb'); b.textContent = fresh ? 'सुरुदेखि सिक्ने' : lb; b.dataset.a = ac; b.dataset.p = p;
-  $('#hb2').hidden = !fresh; $('#hero').classList.toggle('new', fresh);
+  $('#hb2').hidden = !fresh; const lg = $('#lg'); if (lg && window.ALT) { lg.hidden = xpAll() > 0; lg.href = ALT[0]; lg.textContent = ALT[1] } $('#hero').classList.toggle('new', fresh);
 }
 const myLevel = () => LVS[Math.min(band(Math.min(P.day, END - 1)), 3)];
 const X = {
   today() {
-    hero(); const d = due().length, x = xpT(), g = P.goal, i = today(), cur = myLevel(), sc = SCN.map((s, j) => j).filter(j => SCN[j][1] === cur), a = sc[i % sc.length], sw = Math.min(P.weeks, STORIES.length - 1), dN = k => k === 'l' ? lDone() : isDone(k), lp = krOn() ? ['verb', kr()] : weekDue() ? ['week', P.weeks] : ['lesson', Math.min(P.day, END - 1)];
+    hero(); const d = due().length, x = xpT(), g = P.goal, i = today(), cur = myLevel(), sc = SCN.map((s, j) => j).filter(j => SCN[j][1] === cur), a = sc[i % sc.length], sw = Math.min(P.weeks, STORIES.length - 1), dN = k => k === 'l' ? lDone() : isDone(k), lp = krOn() ? ['verb', nx()] : weekDue() ? ['week', P.weeks] : ['lesson', Math.min(P.day, END - 1)];
     const T = (no, k, ac, p, t, s) => `<button class="task ${dN(k) ? 'done' : ''}" data-a="${ac}" data-p="${p}" ${ac ? '' : 'disabled style="opacity:1"'}><i aria-hidden="true">${dN(k) ? '✓' : no}</i><div><b>${t}</b><span>${s}</span></div><span>${dN(k) ? 'पूरा' : ''}</span></button>`;
     const col = ['#2f7ddd', '#f7ca1e', '#d4213d', '#27a658', '#7a4fd0', '#f08a1d', '#1aa3b8'];
-    const of = oldFirst(), lT = T(of ? 2 : 1, 'l', ...lp, 'आजको पाठ', lDone() ? 'चाहनुहुन्छ भने अर्को पनि पढ्न सकिन्छ' : krOn() ? `क्रिया ${kr() + 1}: ${VERBS[kr()].t}` : weekDue() ? 'हप्ताको exam' : `Day ${P.day + 1}: ${esc(title(Math.min(P.day, END - 1)))}`), rT = T(of ? 1 : 2, 'r', pool() ? 'drl' : '', '', 'दोहोर्‍याउने', of ? `पुराना ${d} वटा, बिर्सनुअघि` : isDone('r') ? `आज ${spoken()} पटक बोल्नुभयो` : pool() ? 'सिकेका कुरा फेरि भन्ने' : 'पहिलो पाठपछि खुल्छ');
+    const of = oldFirst(), lT = T(of ? 2 : 1, 'l', ...lp, 'आजको पाठ', lDone() ? 'चाहनुहुन्छ भने अर्को पनि पढ्न सकिन्छ' : krOn() ? `${vnm(nx())}: ${vo(nx()).t}` : weekDue() ? 'हप्ताको exam' : `Day ${P.day + 1}: ${esc(title(Math.min(P.day, END - 1)))}`), rT = T(of ? 1 : 2, 'r', pool() ? 'drl' : '', '', 'दोहोर्‍याउने', of ? `पुराना ${d} वटा, बिर्सनुअघि` : isDone('r') ? `आज ${spoken()} पटक बोल्नुभयो` : pool() ? 'सिकेका कुरा फेरि भन्ने' : 'पहिलो पाठपछि खुल्छ');
     return `<div class="two"><section><h2>आजका ३ काम</h2>
     ${of ? rT + lT : lT + rT}
     ${SITE ? T(3, 'c', 'story', sw, 'कथा पढ्ने', esc(STORIES[sw].t)) : T(3, 's', 'scene', a, 'AI सँग कुरा गर्ने', esc(SCN[a][0]))}</section>
@@ -298,8 +306,9 @@ const X = {
     <p>आज <b>${x}</b> अंक${x >= g ? ', लक्ष्य पूरा भयो!' : `, लक्ष्य ${g}`}</p><div class="bar"><i style="width:${Math.min(100, x / g * 100)}%"></i></div></section></div>`;
   },
   path() {
-    const cur = Math.min(P.weeks, 52), cb = Math.min(cur / 3 | 0, 4); let h = '<h1 tabindex="-1">सबै पाठ</h1><p class="mute">रातो रङको पाठ अहिले पढ्ने हो। हरियो पूरा भइसकेको।</p>', K = krOn();
-    h += `<details class="lv" ${K ? 'open' : ''}><summary class="lvl" style="--h:#0b6670"><h2>क्रिया</h2><p>${VERBS.length} पाठ, ${VERBS.length * 6} क्रिया, बोल्न सुरु गर्न</p></summary><div class="grid" style="padding-top:12px">${VERBS.map((v, i) => `<button class="day ${i < kr() ? 'done' : i === kr() && K ? 'now' : ''}" data-a="verb" data-p="${i}" ${i > kr() ? 'disabled' : ''}><b>${i < kr() ? '✓' : i + 1}</b><span>${v.t}</span></button>`).join('')}</div></details>`;
+    const cur = Math.min(P.weeks, 52), cb = Math.min(cur / 3 | 0, 4); let h = '<h1 tabindex="-1">सबै पाठ</h1><p class="mute">रातो रङको पाठ अहिले पढ्ने हो। हरियो पूरा भइसकेको।</p>', K = krOn(), tk = trk();
+    const grp = (a, c, x0, k, hue, t, p) => `<details class="lv" ${tk === k ? 'open' : ''}><summary class="lvl" style="--h:${hue}"><h2>${t}</h2><p>${p}</p></summary><div class="grid" style="padding-top:12px">${a.map((v, i) => `<button class="day ${i < c ? 'done' : i === c && tk === k ? 'now' : ''}" data-a="verb" data-p="${x0 + i}" ${i > c ? 'disabled' : ''}><b>${i < c ? '✓' : i + 1}</b><span>${v.t}</span></button>`).join('')}</div></details>`;
+    h += grp(LIFE, lf(), LX, 'f', '#a34700', 'दिनचर्या', `${LIFE.length} पाठ, उठेदेखि सुत्दासम्म रोज बोलिने कुरा`) + grp(VERBS, kr(), 0, 'k', '#0b6670', 'क्रिया', `${VERBS.length} पाठ, ${VERBS.length * 6} काम लाग्ने क्रिया`);
     const LW = SITE ? Math.ceil(DAYS.length / 7) : 52;
     for (let b = 0; b < 5 && b * 3 < LW; b++) {
       const c = PL[b], from = b * 3, to = Math.min(LW, b < 4 ? from + 3 : 52); let w = from, inner = '';
@@ -313,7 +322,7 @@ const X = {
         inner += `<details class="wk" ${open ? 'open' : ''}><summary>Week ${w + 1}${w > 11 && !SITE ? ': ' + theme(w) : ''} <span class="mute small">${rg}</span></summary><div class="grid">${g}</div></details>`;
       }
       if (b === 4 && !SITE) inner = '<p class="mute small" style="padding-top:10px">यी पाठ त्यो दिन पुग्दा AI ले बनाउँछ, त्यसैले कहिलेकाहीँ गल्ती हुन सक्छ।</p>' + inner + (cur > 51 ? `<div class="grid"><button class="day ${P.day > 364 ? 'done' : 'now'}" data-a="lesson" data-p="364"><b>365</b><span>${esc(title(364))}</span></button></div>` : '');
-      h += `<details class="lv" ${b === cb && (!K || kr() >= KR1) ? 'open' : ''}><summary class="lvl" style="--h:${HUE[b]}"><h2>${LN[c[3]]}${b === 4 ? ', थप अभ्यास' : ''}</h2><p>${c[1]} · Day ${c[0] + 1}–${Math.min(END, b < 4 ? c[0] + 21 : 365)}</p></summary>${inner}</details>`;
+      h += `<details class="lv" ${b === cb && !K ? 'open' : ''}><summary class="lvl" style="--h:${HUE[b]}"><h2>${LN[c[3]]}${b === 4 ? ', थप अभ्यास' : ''}</h2><p>${c[1]} · Day ${c[0] + 1}–${Math.min(END, b < 4 ? c[0] + 21 : 365)}</p></summary>${inner}</details>`;
     }
     return h;
   },
@@ -329,28 +338,39 @@ const X = {
     return `<div class="q">${top}<div class="steps">${NM.map((t, i) => `<span class="${i < st ? 'ok' : i === st ? 'on' : ''}" ${i === st ? 'aria-current="step"' : ''}>${t}</span>`).join('')}</div>${body}<div class="act">${st ? '<button class="alt" data-a="step" data-p="-1">पछाडि</button>' : ''}<button class="go" data-a="${st < 2 ? 'step' : 'drd'}" data-p="${st < 2 ? 1 : n}">${['अर्को: ५ शब्द', 'अर्को: वाक्य', 'अब दोहोर्‍याएर बोल्ने'][st]}</button></div></div>`;
   },
   verb() {
-    const n = S.n, d = VERBS[n], st = S.step = Math.min(1, S.step || 0), hear = canHear(), NM = ['क्रिया', 'ढाँचा', 'दोहोर्‍याउने', 'अभ्यास'];
+    const n = S.n, d = vo(n), st = S.step = Math.min(1, S.step || 0), hear = canHear(), NM = [n >= LX ? 'वाक्य' : 'क्रिया', 'ढाँचा', 'दोहोर्‍याउने', ...(d.d ? ['कुराकानी'] : []), 'अभ्यास'];
     const body = [
-      () => `<h1 tabindex="-1">${d.t}</h1><p class="mute">${hear ? 'थिचेर सुन्नुहोस् र सँगै भन्नुहोस्।' : '६ क्रिया, एक-एक वटा ठूलो स्वरमा भन्नुहोस्।'}</p>${d.w.map(w => `<button class="wd" data-a="say" data-p="${esc(cap(w[0]) + '. ' + w[2])}" ${hear ? '' : 'disabled style="opacity:1"'}><span><b lang="en">${esc(w[0])}</b>${esc(w[1])}<em><i lang="en">${esc(w[2])}</i> ${esc(w[3])}</em></span>${hear ? ICO.play : ''}</button>`).join('')}`,
+      () => `<h1 tabindex="-1">${d.t}</h1><p class="mute">${hear ? 'थिचेर सुन्नुहोस् र सँगै भन्नुहोस्।' : 'एक-एक वटा ठूलो स्वरमा भन्नुहोस्।'}</p>${d.w.map(w => `<button class="wd" data-a="say" data-p="${esc(cap(w[0]) + '. ' + w[2])}" ${hear ? '' : 'disabled style="opacity:1"'}><span><b lang="en">${esc(w[0])}</b>${esc(w[1])}<em><i lang="en">${esc(w[2])}</i> ${esc(w[3])}</em></span>${hear ? ICO.play : ''}</button>`).join('')}`,
       () => `<h1 tabindex="-1">${esc(d.p)}</h1><p class="rule" style="margin-top:12px">${esc(d.e)}</p>${d.w.map(w => `<div class="sen"><div class="big" lang="en">${vb(w[4])}</div><div class="mute">${esc(w[5])}</div>${hear ? `<div class="row" style="margin-top:8px">${sndT(bare(w[4]), 0)}${sndT(bare(w[4]), 1)}</div>` : ''}</div>`).join('')}`
     ][st]();
-    return `<div class="q"><div class="row sp"><button class="lnk" data-a="tab" data-p="today">✕ बन्द गर्ने</button><span class="mute">क्रिया ${n + 1} / ${VERBS.length}</span></div><div class="steps">${NM.map((t, i) => `<span class="${i < st ? 'ok' : i === st ? 'on' : ''}" ${i === st ? 'aria-current="step"' : ''}>${t}</span>`).join('')}</div>${body}<div class="act">${st ? '<button class="alt" data-a="step" data-p="-1">पछाडि</button>' : ''}<button class="go" data-a="${st ? 'drk' : 'step'}" data-p="${st ? n : 1}">${st ? 'अब दोहोर्‍याएर बोल्ने' : 'अर्को: वाक्यको ढाँचा'}</button></div></div>`;
+    return `<div class="q"><div class="row sp"><button class="lnk" data-a="tab" data-p="today">✕ बन्द गर्ने</button><span class="mute">${vnm(n)} / ${n >= LX ? LIFE.length : VERBS.length}</span></div><div class="steps">${NM.map((t, i) => `<span class="${i < st ? 'ok' : i === st ? 'on' : ''}" ${i === st ? 'aria-current="step"' : ''}>${t}</span>`).join('')}</div>${body}<div class="act">${st ? '<button class="alt" data-a="step" data-p="-1">पछाडि</button>' : ''}<button class="go" data-a="${st ? 'drk' : 'step'}" data-p="${st ? n : 1}">${st ? 'अब दोहोर्‍याएर बोल्ने' : 'अर्को: वाक्यको ढाँचा'}</button></div></div>`;
   },
   drill() {
     const g = S.g, c = gcard(), L = g.Q.length, f = face(c), hl = f.base ? f.ans.split(' ').map(w => f.base.toLowerCase().split(' ').map(norm).includes(norm(w)) ? esc(w) : `<b class="vb">${esc(w)}</b>`).join(' ') : esc(f.ans);
-    const top = `<div class="row sp"><button class="lnk" data-a="tab" data-p="today">✕ बन्द गर्ने</button><span class="mute">${g.kind === 'kr' ? `क्रिया ${g.n + 1}: ` : g.kind === 'day' ? `Day ${g.n + 1}: ` : ''}दोहोर्‍याउने</span></div><div class="bar" role="progressbar" aria-label="कति पूरा भयो" aria-valuemin="0" aria-valuemax="${L}" aria-valuenow="${g.i}"><i style="width:${g.i / L * 100}%"></i></div>`;
+    const top = `<div class="row sp"><button class="lnk" data-a="tab" data-p="today">✕ बन्द गर्ने</button><span class="mute">${g.kind === 'kr' ? `${vnm(g.n)}: ` : g.kind === 'day' ? `Day ${g.n + 1}: ` : ''}दोहोर्‍याउने</span></div><div class="bar" role="progressbar" aria-label="कति पूरा भयो" aria-valuemin="0" aria-valuemax="${L}" aria-valuenow="${g.i}"><i style="width:${g.i / L * 100}%"></i></div>`;
     if (c.t === 'A') return `<div class="q dr">${top}<p class="mute lab">${canHear() ? 'सुन्नुहोस् र ३ पटक भन्नुहोस्' : '३ पटक ठूलो स्वरमा भन्नुहोस्'}</p><div class="huge" lang="en">${esc(f.en)}</div><p class="ne">${esc(pair(c.id)[1])}</p><div class="reps" aria-hidden="true"><i></i><i></i><i></i></div><p class="pht" id="pht" aria-live="polite">&nbsp;</p><button class="go" data-a="dn">अर्को</button><button class="lnk" data-a="again3">फेरि ३ पटक</button></div>`;
     return `<div class="q dr">${top}<p class="mute lab">${f.rev ? 'यसको अर्थ भन्नुहोस्' : c.t === 'C' ? 'एउटा कुरा फेरियो। अब के भन्ने?' : 'English मा ठूलो स्वरमा भन्नुहोस्'}</p>${f.base ? `<p class="was"><span lang="en">${esc(f.base)}</span> ${esc(f.baseNe)}</p>` : ''}<div class="huge" ${f.rev ? 'lang="en"' : ''}>${esc(f.ask)}</div>
     ${c.show ? `<div class="fb y"><p class="huge" ${f.rev ? '' : 'lang="en"'}>${hl}</p></div>${canHear() ? `<div class="row" style="margin-bottom:18px">${sndT(f.en, 0)}${sndT(f.en, 1)}</div>` : ''}<p>समयमै भन्न सक्नुभयो?</p><div class="yn"><button class="go" data-a="got" data-p="1">सकेँ</button><button class="alt" data-a="got" data-p="0">सकिनँ</button></div>` : `<div class="clk" id="clk"><i></i><b id="cn"></b></div><button class="go" data-a="show">भनेँ, उत्तर हेर्ने</button>`}</div>`;
   },
+  conv() { // hear the whole talk once, then say your own half
+    const n = S.n, L = vo(n).d, hear = canHear(), N = L.length / 2, t = S.li, end = t >= N;
+    const bub = (i, hid) => `<div class="cb ${i % 2 ? 'cm' : ''} ${hid ? 'hid' : ''}" id="cl${i}">${hid ? `<small>अब तपाईं English मा भन्नुहोस्:</small><b>${esc(L[i][1])}</b>` : `<b lang="en">${esc(L[i][0])}</b><span>${esc(L[i][1])}</span>${hear ? `<button class="ic" data-a="say" data-p="${esc(L[i][0])}" aria-label="सुन्ने">${ICO.play}</button>` : ''}`}</div>`;
+    const top = `<div class="row sp"><button class="lnk" data-a="tab" data-p="${S.cv ? 'practice' : 'today'}">✕ बन्द गर्ने</button><span class="mute">${esc(vo(n).t)}</span></div>`;
+    if (!S.ph) return `<div class="q">${top}<h1 tabindex="-1">कुराकानी</h1><p class="mute" style="margin-top:8px">${hear ? 'पहिले सबै सुन्नुहोस्।' : 'पहिले सबै पढ्नुहोस्।'} नीलो कुरा पछि तपाईंले भन्ने हो।</p><div class="cv">${L.map((_, i) => bub(i)).join('')}</div><div class="act">${hear ? '<button class="alt" data-a="cvall">फेरि सुन्ने</button>' : ''}<button class="go" data-a="cvgo">अब म बोल्छु</button></div></div>`;
+    let h = ''; for (let k = 0; k < Math.min(t + 1, N); k++) h += bub(2 * k) + bub(2 * k + 1, k === t && !S.sv);
+    return `<div class="q">${top}<h1 tabindex="-1">${end ? 'कुराकानी पूरा भयो!' : 'तपाईंको पालो'}</h1><div class="cv">${h}</div><div class="act">${end ? `<button class="alt" data-a="cvgo">फेरि गर्ने</button>${S.cv ? '<button class="go" data-a="view" data-p="convs">ठीक छ</button>' : `<button class="go" data-a="krx" data-p="${n}">अब ८ प्रश्न</button>`}` : S.sv ? '<button class="go" data-a="cvnx">अर्को</button>' : '<button class="go" data-a="cvsh">भनेँ, उत्तर हेर्ने</button>'}</div></div>`;
+  },
+  convs() {
+    return `${BACK}<h1 tabindex="-1">कुराकानी</h1><p class="rule">एउटा ठाउँ छान्नुहोस्। पहिले सुन्ने, अनि आफ्नो पालोमा English मा भन्ने।</p><div class="sc">${LIFE.map((v, i) => v.d ? `<button data-a="cvl" data-p="${LX + i}"><b>${v.t}</b><span lang="en">${esc(v.d[0][0])}</span></button>` : '').join('')}</div>`;
+  },
   drillend() {
     const g = S.g, bad = g.ids.filter(i => g.miss[i]), n = spoken() - g.n0;
-    return `<div class="q"><h1 tabindex="-1">दोहोर्‍याइ सकियो!</h1><p class="num" style="font-size:64px;font-weight:800;margin:10px 0">${n}</p><p class="rule">पटक अहिले बोल्नुभयो। आज जम्मा ${spoken()} पटक।</p><button class="go" data-a="drl">अर्को ${Math.min(SIZE, Object.keys(P.r).filter(item).length)} वटा गर्ने</button><button class="lnk" data-a="tab" data-p="today">आजलाई पुग्यो</button>
+    return `<div class="q"><h1 tabindex="-1">दोहोर्‍याइ सकियो!</h1><p class="num" style="font-size:64px;font-weight:800;margin:10px 0">${n}</p><p class="rule">पटक अहिले बोल्नुभयो। आज जम्मा ${spoken()} पटक।</p><button class="go" data-a="drl">अझै ${Math.min(SIZE, Object.keys(P.r).filter(item).length)} वटा गर्ने</button><button class="lnk" data-a="tab" data-p="today">आजलाई पुग्यो</button>
     <h2>${bad.length ? 'यी फेरि भन्नुपर्छ' : 'सबै समयमै भन्न सक्नुभयो'}</h2>${(bad.length ? bad : g.ids).map(id => row(id)).join('')}</div>`;
   },
   mach() {
-    const m = MACH[S.mi ||= 0], [b, g, p, ob, inf, cmd, fut, con, past, sub] = m;
-    const R = [['गर', cap(b) + '.', `${ob} ${cmd}।`], ['कृपया गर्नुहोस्', `Please ${b}.`, `कृपया ${ob} ${inf}ुहोस्।`], ['नगर', `Don't ${b}.`, `${ob} न${cmd}।`], ['गर्न सक्छौ?', `Can you ${b}?`, `${ob} ${inf} सक्छौ?`], ['म गर्छु', `I will ${b}.`, `म ${ob} ${fut}।`], ['गर्न चाहन्छु', `I want to ${b}.`, `म ${ob} ${inf} चाहन्छु।`], ['गर्नुपर्छ', `I have to ${b}.`, `${sub === 'म' ? 'म' : 'मैले'} ${ob} ${inf}ुपर्छ।`], ['गर्दैछु', `I am ${g}.`, `म ${ob} ${con}।`], ['गरेँ', `I ${p}.`, `${sub} ${ob} ${past}।`]];
+    const m = MACH[S.mi ||= 0], [b, g, p] = m;
+    const LBL = ['गर', 'कृपया गर्नुहोस्', 'नगर', 'गर्न सक्छौ?', 'म गर्छु', 'गर्न चाहन्छु', 'गर्नुपर्छ', 'गर्दैछु', 'गरेँ'], R = [cap(b) + '.', `Please ${b}.`, `Don't ${b}.`, `Can you ${b}?`, `I will ${b}.`, `I want to ${b}.`, `I have to ${b}.`, `I am ${g}.`, `I ${p}.`].map((e, i) => [LBL[i], e, m[3 + i]]);
     return `${BACK}<h1 tabindex="-1">वाक्य मेसिन</h1><p class="rule">एउटा क्रिया छान्नुहोस्। त्यही क्रियाबाट ९ वाक्य बन्छ।</p><div class="chips">${MACH.map((x, i) => `<button class="alt" lang="en" data-a="mi" data-p="${i}" aria-pressed="${i === S.mi}">${esc(x[0])}</button>`).join('')}</div>
     <div style="margin-top:18px">${R.map(x => `<button class="mrow" data-a="say" data-p="${esc(x[1])}" ${canHear() ? '' : 'disabled style="opacity:1"'}><small>${x[0]}</small><span><b lang="en">${esc(x[1])}</b>${esc(x[2])}</span>${canHear() ? ICO.play : ''}</button>`).join('')}</div>`;
   },
@@ -370,8 +390,8 @@ const X = {
   result() {
     const x = S.x, first = x.Q.filter(q => !q.again), ok = first.filter(q => q.ok).length, L = first.length, bad = first.filter(q => !q.ok);
     const lose = ok * 2 < L ? 'एक पटक फेरि पढौं' : 'अलिकति पुगेन';
-    const T = { kr: `क्रिया ${x.n + 1} पूरा भयो!`, day: x.pass ? `Day ${x.n + 1} पूरा भयो!` : lose, week: x.pass ? `Week ${x.n + 1} पास भयो!` : lose, rev: 'दोहोर्‍याइ सकियो', place: krOn() ? `क्रिया ${kr() + 1} बाट सुरु गर्नुहोस्` : `तपाईं Day ${x.start + 1} बाट सुरु गर्नुहोस्` }[x.kind];
-    const M = { kr: x.kind === 'kr' ? `अब तपाईंलाई यी क्रिया आउँछन्: ${VERBS[x.n].w.map(w => w[0]).join(', ')}।` : '', day: x.pass ? `पहिलो पटकमै ${L} मध्ये ${ok} सही। आजका ५ शब्द दोहोर्‍याउने सूचीमा थपिए।` : `पास हुन ${x.need} चाहिन्छ। तलका गल्ती हेरेर फेरि दिनुहोस्।`, week: x.pass ? 'अर्को हप्ता खुल्यो।' : `पास हुन ${x.need} चाहिन्छ। तलका गल्ती हेरेर फेरि दिनुहोस्।`, rev: '', place: krOn() ? 'पहिले बोल्न चाहिने क्रिया सिकौं, त्यसपछि Day 1।' : `तपाईंको तह: ${lname(lvl(x.start || 0))}। अघिल्ला पाठ पनि खुला छन्।` }[x.kind];
+    const T = { kr: `${vnm(x.n)} पूरा भयो!`, day: x.pass ? `Day ${x.n + 1} पूरा भयो!` : lose, week: x.pass ? `Week ${x.n + 1} पास भयो!` : lose, rev: 'दोहोर्‍याइ सकियो', place: krOn() ? `${vnm(nx())} बाट सुरु गर्नुहोस्` : `तपाईं Day ${x.start + 1} बाट सुरु गर्नुहोस्` }[x.kind];
+    const M = { kr: x.kind === 'kr' ? `${x.n >= LX ? 'अब तपाईं यी कुरा भन्न सक्नुहुन्छ' : 'अब तपाईंलाई यी क्रिया आउँछन्'}: ${vo(x.n).w.map(w => w[0]).join(', ')}।` : '', day: x.pass ? `पहिलो पटकमै ${L} मध्ये ${ok} सही। आजका ५ शब्द दोहोर्‍याउने सूचीमा थपिए।` : `पास हुन ${x.need} चाहिन्छ। तलका गल्ती हेरेर फेरि दिनुहोस्।`, week: x.pass ? 'अर्को हप्ता खुल्यो।' : `पास हुन ${x.need} चाहिन्छ। तलका गल्ती हेरेर फेरि दिनुहोस्।`, rev: '', place: trk() === 'f' ? 'पहिले रोज बोलिने वाक्य सिकौं, त्यसपछि क्रिया र grammar।' : `तपाईंको तह: ${lname(lvl(x.start || 0))}। अघिल्ला पाठ पनि खुला छन्।` }[x.kind];
     const [lb, ac, p] = nextStep();
     return `<div class="q"><h1 tabindex="-1">${T}</h1><p class="num" style="font-size:64px;font-weight:800;margin:10px 0">${x.kind === 'place' ? x.tot : ok}/${x.kind === 'place' ? x.cnt : L}</p><p class="rule">${M}</p>
     ${x.kind === 'day' && !x.pass ? `<button class="go" data-a="exam" data-p="${x.n}">फेरि गर्ने</button><button class="lnk" data-a="lesson" data-p="${x.n}">पाठ फेरि पढ्ने</button>` : x.kind === 'week' && !x.pass ? `<button class="go" data-a="week" data-p="${x.n}">फेरि exam दिने</button>` : `<button class="go" data-a="tab" data-p="today">ठीक छ</button><button class="lnk" data-a="${ac}" data-p="${p}">${lb}</button>`}
@@ -389,6 +409,7 @@ const X = {
     return `<h1 tabindex="-1">अभ्यास</h1><p class="mute">मन लागेको कुरा छान्नुहोस्।</p><div class="hub">
     ${T(I('<path d="M3 7h10M3 12h14M3 17h8M17 4l4 3-4 3M19 15l2 2-2 2"/>'), 'view', 'mach', 'वाक्य मेसिन', 'एउटा क्रियाबाट ९ वाक्य').replace('tile', 'tile w')}
         ${T(I('<path d="M4 12a8 8 0 0 1 14-5l2 2M20 4v5h-5M20 12a8 8 0 0 1-14 5l-2-2M4 20v-5h5"/>'), 'view', 'review', 'दोहोर्‍याउने', d ? `${d} वटा बिर्सन लागेका` : 'सिकेका कुरा फेरि भन्ने')}
+    ${T(I('<path d="M3 4h12v8H8l-3 3v-3H3zM18 9h3v8h-2v3l-3-3H10v-2"/>'), 'view', 'convs', 'कुराकानी', 'घर, बस, पसल, काममा')}
     ${SITE ? '' : T(I('<path d="M4 5h16v11H11l-5 4v-4H4zM8 9h8M8 12h5"/>'), 'open', 'talk', 'AI सँग कुरा गर्ने', 'पसल, doctor, interview…')}
     ${SITE ? '' : T(I('<path d="M4 20l1-5L16 4l4 4L9 19zM14 6l4 4"/>'), 'open', 'write', 'लेखेर जँचाउने', 'AI ले गल्ती सच्याउँछ')}
     ${SITE ? '' : T(I('<circle cx="12" cy="12" r="9"/><path d="M9.500 9.500a2.500 2.500 0 1 1 3.500 2.300c-.7.300-1 .8-1 1.700M12 16.500h.01"/>'), 'open', 'ask', 'प्रश्न सोध्ने', 'नेपालीमा सोध्न मिल्छ')}
@@ -412,17 +433,18 @@ const X = {
   stats() {
     const i = today(), D14 = [...Array(14).keys()].map(o => i - 13 + o), mx = Math.max(P.goal, ...D14.map(k => P.log[dk(k)] || 0)), K = { v: 'शब्द र क्रिया', p: 'बोल्ने', l: 'सुन्ने', t: 'वाक्य बनाउने', g: 'Grammar' }, a = alt(P.day);
     const pick = (ac, p, on, t) => `<button class="alt" data-a="${ac}" data-p="${p}" aria-pressed="${on}" ${on ? 'style="background:var(--red);color:#fff"' : ''}>${t}</button>`;
-    return `<h1 tabindex="-1">मेरो प्रगति</h1><div class="fig" style="margin-top:20px"><div><div class="num">${kr() * 6}</div><span>क्रिया सिकेको, ${VERBS.length * 6} मध्ये</span></div><div><div class="num">${P.day}</div><span>दिन पूरा, ${END} मध्ये</span></div><div><div class="num">${best()}</div><span>सबैभन्दा लामो लगातार दिन</span></div></div>
+    return `<h1 tabindex="-1">मेरो प्रगति</h1><div class="fig" style="margin-top:20px"><div><div class="num">${lf() * 6}</div><span>रोजका वाक्य, ${LIFE.length * 6} मध्ये</span></div><div><div class="num">${kr() * 6}</div><span>क्रिया सिकेको, ${VERBS.length * 6} मध्ये</span></div><div><div class="num">${P.day}</div><span>दिन पूरा, ${END} मध्ये</span></div><div><div class="num">${best()}</div><span>सबैभन्दा लामो लगातार दिन</span></div></div>
     <div class="two"><section><h2>पछिल्ला 14 दिनको अंक</h2><div class="col">${D14.map(k => { const v = P.log[dk(k)] || 0; return `<div class="${k === i ? 't' : ''}">${v || ''}<i style="height:${v / mx * 78}%"></i>${wd(k, 1)}</div>` }).join('')}</div>
     <h2>कति सही हुन्छ</h2>${Object.keys(K).map(k => { const [r, t] = P.k[k] || [0, 0]; return `<div class="sk"><span>${K[k]}</span><div class="bar"><i style="width:${t ? r / t * 100 : 0}%;background:var(--sky)"></i></div><b>${t ? Math.round(r / t * 100) + '%' : '–'}</b></div>` }).join('')}</section>
     <section><h2>प्रश्नको तरिका</h2><div class="row">${pick('mode', 1, easy(), 'सजिलो: थिचेर')}${pick('mode', 0, !easy(), 'गाह्रो: type गरेर')}</div><p class="mute small" style="margin-top:8px">${easy() ? 'उत्तर छानेर वा शब्द मिलाएर दिने। गल्ती भएको प्रश्न फेरि आउँछ।' : 'वाक्य आफैं type गर्ने। पास हुन 80% चाहिन्छ।'}</p>
     <h2>दिनको लक्ष्य</h2><div class="row">${[15, 30, 60, 100].map(g => pick('goal', g, P.goal === g, g + ' अंक')).join('')}</div>
+    ${window.ALT ? `<h2>भाषा</h2><p>यही course अर्को भाषाबाट पनि सिक्न मिल्छ। प्रगति हराउँदैन।</p><a class="alt" style="display:inline-block;color:inherit;text-decoration:none" href="${ALT[0]}">${ALT[1]}</a>` : ''}
     <h2>तह जाँच</h2><p>पाठ धेरै सजिलो लाग्यो भने test दिएर अगाडि बढ्नुहोस्।</p><button class="alt" data-a="place">Level test दिने</button>
     <h2>Save</h2><p>${where === 'acct' ? 'प्रगति तपाईंको Claude account मा save हुँदैछ।' : 'प्रगति यही phone वा computer को browser मा save हुन्छ।'}</p>${S.rs ? `<p><b>सबै दिन, अंक र शब्द हट्छन्। फर्काउन मिल्दैन।</b></p><div class="row"><button class="go" data-a="reset2">हो, सबै हटाउने</button><button class="alt" data-a="reset0">रद्द गर्ने</button></div>` : '<button class="lnk" data-a="reset1" style="color:var(--redink)">सुरुबाट फेरि थाल्ने</button>'}</section></div>
     <p class="mute small" style="margin-top:24px">तह CEFR (A1–C1) मा आधारित अनुमान हो, आधिकारिक प्रमाणपत्र होइन।</p>`;
   }
 };
-const NW = VERBS.length * 6 + DAYS.reduce((a, d) => a + d.v.length, 0);
+const NW = (LIFE.length + VERBS.length) * 6 + DAYS.reduce((a, d) => a + d.v.length, 0);
 const ST = b => b < 3 ? 0 : b < 5 ? 1 : 2, STN = ['नयाँ', 'ठीकै', 'पक्का'];
 const row = id => { const [en, ne] = pair(id), t = ST(P.r[id]?.[0] || 0); return `<div class="ln"><div><div class="big" style="font-size:18px;margin:0" lang="en">${esc(en)}</div><div class="mute">${esc(ne)}</div></div><div class="row" style="flex-wrap:nowrap"><span class="st s${t}">${STN[t]}</span>${snd(en)}</div></div>` };
 const BACK = '<button class="lnk" data-a="tab" data-p="practice">← अभ्यास</button>';
@@ -430,7 +452,7 @@ const fullOf = q => q.full || q.en || (q.k === 'mc' && q.q.includes('___') ? q.q
 const wd = (k, s) => (s ? ['आ', 'सो', 'मं', 'बु', 'बि', 'शु', 'श'] : ['आइत', 'सोम', 'मंगल', 'बुध', 'बिही', 'शुक्र', 'शनि'])[new Date(k * 864e5).getUTCDay()];
 function dic() {
   const q = (S.dq || '').trim().toLowerCase(), l = S.dl; const R = []; let c = 0;
-  [...VERBS.map(v => ({ l: 'A1', v: v.w })), ...DAYS].forEach(d => { if (l && d.l !== l) return; for (const v of d.v) if (!q || v[0].toLowerCase().includes(q) || v[1].includes(q)) { if (c++ < 40) R.push(v) } });
+  [...[...VERBS, ...LIFE].map(v => ({ l: 'A1', v: v.w })), ...DAYS].forEach(d => { if (l && d.l !== l) return; for (const v of d.v) if (!q || v[0].toLowerCase().includes(q) || v[1].includes(q)) { if (c++ < 40) R.push(v) } });
   return R.map(v => `<div><b lang="en">${esc(v[0])}</b><span class="mute">${esc(v[1])}</span>${snd(v[0])}</div>`).join('') + (c > 40 ? `<p class="mute small" style="padding-top:10px">${c} मध्ये 40 शब्द देखाइएको। बाँकी खोजेर हेर्नुहोस्।</p>` : c ? '' : '<p class="mute" style="padding-top:10px">यो शब्द सूचीमा छैन।</p>');
 }
 function talk() {
@@ -459,12 +481,13 @@ function askV() {
 // ---------- drawing ----------
 function render(keep) {
   const y = scrollY; $('#hero').hidden = S.v !== 'today'; V.innerHTML = X[S.v]();
-  const tab = { lesson: 'path', verb: 'path', mach: 'practice', drill: '', drillend: '', story: 'path', run: '', result: '', review: 'practice', tutor: 'practice', dict: 'practice' }[S.v] ?? S.v;
-  document.body.classList.toggle('foc', ['lesson', 'verb', 'drill', 'drillend', 'run', 'result', 'story'].includes(S.v)); // one thing on screen: no tab bar
+  const tab = { lesson: 'path', verb: 'path', conv: 'path', convs: 'practice', mach: 'practice', drill: '', drillend: '', story: 'path', run: '', result: '', review: 'practice', tutor: 'practice', dict: 'practice' }[S.v] ?? S.v;
+  document.body.classList.toggle('foc', ['lesson', 'verb', 'conv', 'drill', 'drillend', 'run', 'result', 'story'].includes(S.v)); // one thing on screen: no tab bar
   document.querySelectorAll('nav button').forEach(b => b.dataset.p === tab ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current')); head();
   if (keep) scrollTo(0, y); else { scrollTo(0, 0); V.querySelector('h1[tabindex]')?.focus({ preventScroll: true }) }
   if (S.v === 'run') { const q = S.x.Q[S.x.i]; if (q.ok != null) { const b = $('#nx'); b.focus({ preventScroll: true }); b.scrollIntoView({ block: 'nearest' }) } else $('#an')?.focus({ preventScroll: true }) }
   if (S.v === 'drill') V.querySelector('.dr .go')?.focus({ preventScroll: true });
+  if (S.v === 'conv' && S.ph) V.querySelector('.cv').lastElementChild.scrollIntoView({ block: 'center' });
   if (S.v === 'mach') { const c = V.querySelector('.chips'), b = c.querySelector('[aria-pressed=true]'); c.scrollLeft = b.offsetLeft - c.offsetLeft - 60 }
   if (S.v === 'tutor' && S.tab === 'talk' && S.c && keep) { const c = V.querySelector('.chat'); c.lastElementChild?.scrollIntoView({ block: 'nearest' }) }
 }
@@ -484,7 +507,7 @@ function mark(q, ok) {
 function fixed(q, why) { const x = S.x, k = P.k[q.s]; q.ok = true; q.judged = 1; q.note = why; k[0]++; bump(1); P.m = P.m.filter(m => m[0] !== q.a); if (x.kind === 'rev') P.r[q.id] = [2, today() + GAP[2], today()]; save(); render(true) }
 function finish() {
   const x = S.x, ok = x.Q.filter(q => q.ok && !q.again).length; x.pass = x.retry || ok >= x.need;
-  if (x.kind === 'kr') { VERBS[x.n].w.forEach((_, i) => addR(`k${x.n}:${i}`)); if (x.n === kr()) { P.kr = x.n + 1; bump(20) } P.lk = 'k'; did('l') }
+  if (x.kind === 'kr') { const f = x.n >= LX; vo(x.n).w.forEach((_, i) => addR(`k${x.n}:${i}`)); if (x.n === (f ? LX + lf() : kr())) { P[f ? 'lf' : 'kr'] = (f ? x.n - LX : x.n) + 1; bump(20) } P.lk = f ? 'f' : 'k'; did('l') }
   if (x.kind === 'day' && x.pass) { getDay(x.n).v.forEach((_, i) => addR(`w${x.n}:${i}`)); if (x.n === P.day) { P.day++; bump(20) } P.lk = 'd'; did('l') }
   if (x.kind === 'week' && x.pass) { if (x.n === P.weeks) { P.weeks++; bump(50) } did('l') }
   if (x.kind === 'rev') did('r');
@@ -496,14 +519,19 @@ function finish() {
 const A = {
   tab: p => go(p), view: p => go(p), open: p => go('tutor', { tab: p }),
   lesson: n => go('lesson', { n: +n, said: {}, step: 0 }),
-  verb: n => go('verb', { n: +n, step: 0 }), krx: n => { n = +n; start('kr', n, buildKr(n), `क्रिया ${n + 1}`) },
+  verb: n => go('verb', { n: +n, step: 0 }), krx: n => { n = +n; start('kr', n, buildKr(n), vnm(n)) },
+  conv: (n, cv) => { go('conv', { n: +n, ph: 0, li: 0, sv: 0, cv }); A.cvall() }, cvl: n => A.conv(n, 1),
+  cvall: () => { if (!canHear()) return; stopT(); let t = 300; const mark = i => document.querySelectorAll('.cb').forEach((e, k) => e.classList.toggle('now', k === i)); vo(S.n).d.forEach((l, i) => { later(() => { say(l[0]); mark(i) }, t); t += spell(l[0]) + 500 }); later(() => mark(-1), t) },
+  cvgo: () => { go('conv', { ph: 1, li: 0, sv: 0 }); say(vo(S.n).d[0][0]) },
+  cvsh: () => { S.sv = 1; said(1); bump(1); save(); render(true); say(vo(S.n).d[2 * S.li + 1][0]) },
+  cvnx: () => { S.li++; S.sv = 0; render(true); const l = vo(S.n).d[2 * S.li]; if (l) say(l[0]); else hush() },
   mi: i => { S.mi = +i; render(true) },
   drl: () => { const ids = pickIds(); if (ids.length) drill('rev', ids) },
   drk: n => drill('kr', [0, 1, 2, 3, 4, 5].map(i => `k${n}:${i}`), +n),
   drd: n => drill('day', getDay(+n).v.map((_, i) => `w${n}:${i}`), +n),
   dn: () => { // next card, or the end of the round
     const g = S.g; stopT(); hush(); if (g.i + 1 < g.Q.length) { g.i++; render(); play(); return }
-    save(); if (g.kind === 'kr') return A.krx(g.n); if (g.kind === 'day') return A.exam(g.n);
+    save(); if (g.kind === 'kr') return vo(g.n).d ? A.conv(g.n) : A.krx(g.n); if (g.kind === 'day') return A.exam(g.n);
     g.ids.forEach(id => { if (!P.r[id]) return; if (g.miss[id]) grade(id, false); else if (P.r[id][1] <= today()) grade(id, true) }); bump(5); did('r'); save(); go('drillend');
   },
   again3: () => { render(true); play() },
@@ -608,7 +636,7 @@ document.addEventListener('input', e => {
 });
 document.addEventListener('change', e => { const t = e.target; if (t.id === 'dl') { S.dl = t.value; $('#dic').innerHTML = dic() } if (t.id === 'wi') { S.wr = { i: +t.value, x: S.wr.x }; render(true) } });
 document.addEventListener('keydown', e => { if (S.v === 'run' && !e.metaKey && !e.ctrlKey && !e.altKey && /^[1-4]$/.test(e.key) && e.target.tagName !== 'INPUT') { const q = S.x.Q[S.x.i]; if (q.k === 'mc' && q.ok == null && q.o[e.key - 1] != null) answer(q.o[e.key - 1]) } });
-function deep() { const m = /^(kriya|day|katha)-(\d+)$/.exec(location.hash.slice(1)), n = m && m[2] - 1; if (!m) return; if (m[1] === 'kriya' && VERBS[n]) A.verb(n); if (m[1] === 'day' && getDay(n)) A.lesson(n); if (m[1] === 'katha' && STORIES[n]) A.story(n); return true }
+function deep() { const m = /^(dincharya|kriya|day|katha)-(\d+)$/.exec(location.hash.slice(1)), n = m && m[2] - 1; if (!m) return; if (m[1] === 'dincharya' && LIFE[n]) A.verb(LX + n); if (m[1] === 'kriya' && VERBS[n]) A.verb(n); if (m[1] === 'day' && getDay(n)) A.lesson(n); if (m[1] === 'katha' && STORIES[n]) A.story(n); return true }
 addEventListener('hashchange', () => { if (live) { live = false; return } if (deep()) return; const h = location.hash.slice(1); if (TABS.includes(h) && h !== S.v) go(h) });
 
 // ---------- boot ----------
@@ -629,7 +657,7 @@ Promise.all([use('db'), use('user')]).then(async ([db, user]) => {
   UREF = db.collection('data/users/' + id); const ref = db.doc('data/users/' + id + '/progress');
   ref.onSnapshot(s => { // the saved copy is joined with this browser's before anything is written
     if (s.metadata?.fromCache && !s.exists) return; const first = !REF; let grew = first;
-    if (s.exists) { const m = merge(P, JSON.parse(s.data().j)); grew = first || m.day !== P.day || m.kr !== P.kr || xpOf(m) !== xpAll(); m.ts = Math.max(P.ts, m.ts); P = m; ls.set(KEY, P); where = 'acct' }
+    if (s.exists) { const m = merge(P, JSON.parse(s.data().j)); grew = first || m.day !== P.day || m.kr !== P.kr || m.lf !== P.lf || xpOf(m) !== xpAll(); m.ts = Math.max(P.ts, m.ts); P = m; ls.set(KEY, P); where = 'acct' }
     if (!s.metadata?.fromCache) { REF = ref; if (first && (!s.exists ? P.ts : P.ts > (s.data().ts || 0))) push(); where = 'acct' } if (grew) soft();
   }, () => {});
   UREF.get().then(q => { let c = 0; q.docs.forEach(d => { const m = /^day(\d+)$/.exec(d.id); if (m && !AI['d' + m[1]]) { AI['d' + m[1]] = JSON.parse(d.data().j); c++ } }); if (c) { ls.set(AIK, AI); soft() } }).catch(() => {});

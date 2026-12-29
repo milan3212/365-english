@@ -1,19 +1,18 @@
 // Makes the website in docs/ from the text files in content/.  Run: node build.mjs
+// Nepali site: docs/   Hindi site: docs/hi/   Files for the Claude app: claude-app/
 import fs from 'node:fs';
-import path from 'node:path';
-const cfg = JSON.parse(fs.readFileSync('site.json', 'utf8')), URL0 = cfg.url.replace(/\/$/, ''), OUT = 'docs', bad = [];
+const cfg = JSON.parse(fs.readFileSync('site.json', 'utf8')), ROOT = cfg.url.replace(/\/$/, ''), OUT = 'docs', bad = [];
 const read = f => fs.existsSync('content/' + f) ? fs.readFileSync('content/' + f, 'utf8').replace(/\r/g, '') : '';
 const blocks = f => ('\n' + read(f)).split('\n# ').slice(1).map(b => b.trim().split('\n').map(l => l.trim()).filter(Boolean));
-const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-const slug = s => s.toLowerCase().replace(/['’]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const cells = l => l.split(' | ').map(z => z.trim()), NE = /[ऀ-ॿ]/, bare = s => s.replace(/\*/g, '');
 
 // ---------- read the lessons, and say clearly what is wrong with a line ----------
-const DAYS = [];
-for (const [f, l] of [['a1.txt', 'A1'], ['b1.txt', 'B1'], ['b2.txt', 'B2'], ['c1.txt', 'C1'], ['more.txt', 'C1+']]) for (const L of blocks(f)) {
-  const o = { t: L[0], n: '', l, r: '', x: [], v: [], s: [], g: [] }, at = `content/${f}, "${L[0]}"`;
+const LEVELS = [['a1.txt', 'A1'], ['b1.txt', 'B1'], ['b2.txt', 'B2'], ['c1.txt', 'C1'], ['more.txt', 'C1+']], DAYS = [];
+for (const [f, l] of LEVELS) for (const L of blocks(f)) {
+  const o = { t: L[0], n: '', l, r: '', x: [], v: [], s: [], g: [], f }, at = `content/${f}, "${L[0]}"`;
   for (const ln of L.slice(1)) {
     const k = ln.slice(0, 2), b = ln.slice(2).trim();
-    if (k === 'n:') o.n = b; else if (k === 'r:') o.r = b; else if (k === 'x:') o.x = b.split(' | ').map(z => z.trim());
+    if (k === 'n:') o.n = b; else if (k === 'r:') o.r = b; else if (k === 'x:') o.x = cells(b);
     else if (k === 'v:') o.v = b.split(';').map(z => { const i = z.indexOf('='); if (i < 0) bad.push(`${at}: शब्दमा = छुट्यो: ${z}`); return [z.slice(0, i).trim(), z.slice(i + 1).trim()] });
     else if (k === 's:') { const i = b.lastIndexOf(' | '); if (i < 0) bad.push(`${at}: वाक्यमा " | " छुट्यो: ${b}`); o.s.push([b.slice(0, i).trim(), b.slice(i + 3).trim()]) }
     else if (k === 'g:') { const a = b.split('|').map(z => z.trim()); if (a.length !== 5 || new Set(a.slice(1, 4)).size < 3) bad.push(`${at}: प्रश्नमा 5 भाग चाहिन्छ (प्रश्न|सही|गलत|गलत|कारण): ${b}`); o.g.push(a) }
@@ -22,112 +21,83 @@ for (const [f, l] of [['a1.txt', 'A1'], ['b1.txt', 'B1'], ['b2.txt', 'B2'], ['c1
   if (!o.r || o.x.length !== 2 || o.v.length < 5 || o.s.length < 4 || o.g.length < 4) bad.push(`${at}: नियम, 2 भागको x:, कम्तीमा 5 शब्द, 4 वाक्य र 4 प्रश्न चाहिन्छ`);
   o.n ||= /^[\x20-\x7e]+$/.test(o.t) ? o.t : 'English lesson ' + (DAYS.length + 1); DAYS.push(o);
 }
-const SW = {}; for (const l of read('swaps.txt').trim().split('\n')) { const a = l.split(' | ').map(z => z.trim()); SW[a[0]] = a.slice(1) }
-const VERBS = blocks('verbs.txt').map(L => {
-  const o = { t: L[0], p: '', e: '', w: [], q: [] }, at = `content/verbs.txt, "${L[0]}"`;
-  for (const l of L.slice(1)) if (l.startsWith('p:')) o.p = l.slice(2).trim(); else if (l.startsWith('e:')) o.e = l.slice(2).trim(); else if (l.startsWith('q:')) o.q.push(l.slice(2).trim().split('|').map(z => z.trim()));
-    else { const a = l.split(' | ').map(z => z.trim()), i = a[0].indexOf('='), v = a[0].slice(0, i); if (a.length !== 5 || !/\*.+\*/.test(a[3]) || !a[1].toLowerCase().includes(v)) bad.push(`${at}: line मिलेन: ${l}`); if (SW[v]?.length !== 4) bad.push(`content/swaps.txt मा "${v}" छैन`); o.w.push([v, a[0].slice(i + 1), ...a.slice(1), ...(SW[v] || [])]) }
-  if (o.w.length !== 6 || o.q.length !== 2) bad.push(`${at}: 6 क्रिया र 2 प्रश्न चाहिन्छ`); return o;
+const SW = {}; for (const l of read('swaps.txt').trim().split('\n')) { const a = cells(l); SW[a[0]] = a.slice(1) }
+// daily.txt and verbs.txt: 6 lines "word=meaning | sentence | meaning | pattern sentence with *word* | meaning" + two more sentences (in daily.txt on the same line, for verbs in swaps.txt)
+const six = f => blocks(f).map(L => {
+  const o = { t: L[0], n: '', p: '', e: '', w: [], q: [], d: [] }, at = `content/${f}, "${L[0]}"`;
+  for (const l of L.slice(1)) {
+    const k = l.slice(0, 2), b = l.slice(2).trim();
+    if (k === 'p:') o.p = b; else if (k === 'e:') o.e = b; else if (k === 'n:') o.n = b; else if (k === 'q:') o.q.push(b.split('|').map(z => z.trim())); else if (k === 'd:') o.d.push(cells(b));
+    else {
+      const a = cells(l), i = a[0].indexOf('='), v = a[0].slice(0, i); if (a.length === 5) a.push(...(SW[v] || []));
+      if (a.length !== 9) bad.push(a.length === 5 ? `content/swaps.txt मा "${v}" छैन वा पूरा छैन` : `${at}: line मिलेन: ${l}`);
+      else if (i < 1 || !/\*.+\*/.test(a[3]) || !a[1].toLowerCase().includes(v.toLowerCase())) bad.push(`${at}: पहिलो वाक्यमा "${v}" र तेस्रोमा *तारा* चाहिन्छ: ${l}`);
+      o.w.push([v, a[0].slice(i + 1), ...a.slice(1)]);
+    }
+  }
+  if (o.w.length !== 6 || o.q.length !== 2) bad.push(`${at}: 6 line र 2 प्रश्न चाहिन्छ`);
+  if (o.d.length % 2 || o.d.some(x => x.length !== 2)) bad.push(`${at}: कुराकानी (d:) जोडीमा हुनुपर्छ, हरेकमा "English | अर्थ"`); if (!o.d.length) delete o.d;
+  const all = o.w.flatMap(w => [w[2], bare(w[4] || '')]); for (const q of o.q) { if (q.length !== 4 || new Set(q).size < 4) bad.push(`${at}: q: मा 4 भाग चाहिन्छ (अवस्था|सही|गलत|गलत)`); q.slice(1).forEach(s => all.includes(s) || bad.push(`${at}: q: को "${s}" यो पाठमा सिकाइएको छैन`)) }
+  return o;
 });
-const MACH = read('machine.txt').trim().split('\n').map(l => l.split('|'));
+const LIFE = six('daily.txt'), VERBS = six('verbs.txt');
+{ const seen = {}; for (const [a, f] of [[LIFE, 'daily.txt'], [VERBS, 'verbs.txt']]) for (const o of a) for (const w of o.w) { const k = f + w[0].toLowerCase(); if (seen[k]) bad.push(`content/${f}: "${w[0]}" दुई पटक छ`); seen[k] = 1 } }
+const MROWS = read('machine.txt').trim().split('\n').map(l => l.split('|'));
+const machNe = m => { const [b, g, p, ob, inf, cmd, fut, con, past, sub] = m; return [b, g, p, `${ob} ${cmd}।`, `कृपया ${ob} ${inf}ुहोस्।`, `${ob} न${cmd}।`, `${ob} ${inf} सक्छौ?`, `म ${ob} ${fut}।`, `म ${ob} ${inf} चाहन्छु।`, `${sub === 'म' ? 'म' : 'मैले'} ${ob} ${inf}ुपर्छ।`, `म ${ob} ${con}।`, `${sub} ${ob} ${past}।`] };
 const STORIES = blocks('stories.txt').map(L => ({ t: L[0], e: L.find(l => l.startsWith('e:')).slice(2).trim(), q: L.filter(l => l.startsWith('q:')).map(l => l.slice(2).trim().split('|').map(z => z.trim())) }));
-if (bad.length) { console.error('\nसच्याउनुपर्ने कुरा:\n- ' + bad.join('\n- ') + '\n\nपुरानो website जस्ताको तस्तै छ।'); process.exit(1) }
 
-// ---------- pages ----------
-fs.rmSync(OUT, { recursive: true, force: true }); const PAGES = [], fit = t => t.length > 62 ? t.replace(' | ' + cfg.name, '') : t;
-const put = (f, s) => { f = path.join(OUT, f); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, s) };
-const bare = s => s.replace(/\*/g, ''), hl = s => esc(s).replace(/\*(.+?)\*/g, '<b>$1</b>'), cap = s => s[0].toUpperCase() + s.slice(1);
-const short = s => { if (s.length <= 155) return s; const c = s.slice(0, 152); return c.slice(0, c.lastIndexOf(' ')) + '…' };
-const say = s => `<button class="s" data-s="${esc(s)}" aria-label="सुन्ने"></button>`;
-const line = (en, ne, h) => `<li><div><p class="en" lang="en">${h || esc(en)}</p><p>${esc(ne)}</p></div>${say(en)}</li>`;
-const head = (p, up) => `<!DOCTYPE html>
-<html lang="ne">
-<head>
-<meta charset="utf-8">
-<title>${esc(fit(p.title))}</title>
-<meta name="description" content="${esc(short(p.desc))}">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link rel="canonical" href="${URL0}/${p.url}">
-<meta property="og:type" content="${p.url ? 'article' : 'website'}"><meta property="og:site_name" content="${esc(cfg.name)}"><meta property="og:title" content="${esc(p.title)}"><meta property="og:description" content="${esc(short(p.desc))}"><meta property="og:url" content="${URL0}/${p.url}"><meta property="og:image" content="${URL0}/share.png"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="${up}icon-192.png"><link rel="apple-touch-icon" href="${up}icon-192.png"><link rel="manifest" href="${up}manifest.webmanifest"><meta name="theme-color" content="#1450b4">`;
-function page(p) { // p: url (ends with /), title, desc, h1, crumbs [[name, url]], body, app (deep link), prev, next
-  const up = '../'.repeat(p.url.split('/').length - 1), href = u => up + u, C = [['सुरु', ''], ...p.crumbs, [p.h1, p.url]];
-  const ld = [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: C.map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: `${URL0}/${u}` })) }, { '@context': 'https://schema.org', '@type': 'LearningResource', name: p.title, description: short(p.desc), inLanguage: ['ne', 'en'], isAccessibleForFree: true, learningResourceType: 'Lesson', ...(p.level ? { educationalLevel: p.level } : {}), url: `${URL0}/${p.url}` }];
-  PAGES.push(p.url);
-  put(p.url + 'index.html', `${head(p, up)}
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@700;800&family=Mukta:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="${up}pages.css">
-<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
-</head>
-<body>
-<header><a class="brand" href="${href('')}">${esc(cfg.name)}</a><nav><a href="${href('kriya/')}">क्रिया</a><a href="${href('grammar/')}">Grammar</a><a href="${href('katha/')}">कथा</a><a href="${href('shabda/')}">शब्द</a></nav></header>
-<main>
-<p class="crumb">${C.slice(0, -1).map(([n, u]) => `<a href="${href(u)}">${esc(n)}</a>`).join(' › ')}</p>
-<h1>${esc(p.h1)}</h1>
-${p.body(href)}
-${p.app ? `<p class="cta"><a href="${href('#' + p.app)}">यो पाठ app मा बोलेर अभ्यास गर्नुहोस्</a><span>नि:शुल्क, खाता खोल्नु पर्दैन।</span></p>` : ''}
-${p.prev || p.next ? `<nav class="pn">${p.prev ? `<a href="${href(p.prev[1])}"><small>अघिल्लो</small>${esc(p.prev[0])}</a>` : '<span></span>'}${p.next ? `<a href="${href(p.next[1])}"><small>अर्को</small>${esc(p.next[0])}</a>` : ''}</nav>` : ''}
-</main>
-<footer><a href="${href('')}">App खोल्ने</a><a href="${href('kriya/')}">${VERBS.length * 6} क्रिया</a><a href="${href('grammar/')}">${DAYS.length} grammar पाठ</a><a href="${href('katha/')}">${STORIES.length} कथा</a><a href="${href('shabda/')}">शब्द सूची</a></footer>
-<script src="${up}listen.js"></script>
-</body>
-</html>
-`);
+// ---------- Hindi: the same lessons in the same order, content/hi/, only the Nepali parts. "English == हिन्दी" also changes the English ----------
+const swap = (en, c) => { const i = c.indexOf(' == '); return i < 0 ? [en, c] : [c.slice(0, i).trim(), c.slice(i + 4).trim()] };
+function pairUp(base, f, fn) {
+  const H = blocks('hi/' + f); if (H.length !== base.length) bad.push(`content/hi/${f}: ${H.length} पाठ छन्, content/${f} मा ${base.length}। हिन्दीमा छुटेको: ${base.slice(H.length).map(o => o.t).join(', ') || 'क्रम हेर्नुहोस्'}`);
+  return base.map((o, i) => H[i] ? fn(o, H[i], `content/hi/${f}, "${H[i][0]}"`) : o);
 }
-const qa = (q, a, why) => `<details><summary>${q}</summary><p><b lang="en">${esc(a)}</b>${why ? ' ' + esc(why) : ''}</p></details>`;
-const vu = i => `kriya/${i + 1}-${VERBS[i].w.slice(0, 3).map(w => slug(w[0])).join('-')}/`, vn = i => VERBS[i].w.slice(0, 3).map(w => w[0]).join(', ');
-const du = i => `grammar/${i + 1}-${slug(DAYS[i].n)}/`, su = i => `katha/${i + 1}-${slug(STORIES[i].t)}/`;
-const LV = { A1: 'सुरुवाती', B1: 'मध्यम', B2: 'राम्रो', C1: 'उच्च', 'C1+': 'उच्च, थप' };
+const take = L => { const m = { w: [] }; for (const l of L.slice(1)) { const k = /^[a-z]:/.test(l) ? l[0] : 'w', b = k === 'w' ? l : l.slice(2).trim(); (m[k] ||= []).push(b) } return m };
+const day2 = (o, L, at) => {
+  const m = take(L), h = { ...o, t: L[0], r: m.r?.[0] || '', x: m.x ? cells(m.x[0]) : o.x }, v = (m.v?.[0] || '').split(';').map(z => z.trim()), s = m.s || [], g = m.g || [];
+  if (!h.r || v.length !== o.v.length || s.length !== o.s.length || g.length !== o.g.length) bad.push(`${at}: r:, ${o.v.length} शब्द, ${o.s.length} वाक्य र ${o.g.length} कारण चाहिन्छ (अहिले ${v.length}, ${s.length}, ${g.length})`);
+  h.v = o.v.map((x, i) => [x[0], v[i]]); h.s = o.s.map((x, i) => swap(x[0], s[i] || '')); h.g = o.g.map((x, i) => { const [q, y] = swap(x[0], g[i] || ''); return [q, x[1], x[2], x[3], y] }); return h;
+};
+const six2 = (o, L, at) => {
+  const m = take(L), q = m.q || [], d = m.d || []; if (m.w.length !== 6 || q.length !== 2 || !m.e || d.length !== (o.d || []).length) { bad.push(`${at}: e:, 6 line, 2 q: र ${(o.d || []).length} d: चाहिन्छ (अहिले ${m.w.length}, ${q.length}, ${d.length})`); return o }
+  const h = { ...o, t: L[0], p: m.p?.[0] || o.p, e: m.e[0], q: o.q.map((x, i) => [q[i], ...x.slice(1)]) };
+  h.w = o.w.map((w, i) => { const c = cells(m.w[i]); if (c.length !== 5) bad.push(`${at}: 5 भाग चाहिन्छ (अर्थ | 4 वाक्य): ${m.w[i]}`); return [w[0], c[0], ...[0, 1, 2, 3].flatMap(k => swap(w[2 + 2 * k], c[k + 1] || ''))] });
+  if (o.d) h.d = o.d.map((x, i) => swap(x[0], d[i])); return h;
+};
+const HI = { LIFE: pairUp(LIFE, 'daily.txt', six2), VERBS: pairUp(VERBS, 'verbs.txt', six2), DAYS: LEVELS.flatMap(([f]) => pairUp(DAYS.filter(d => d.f === f), f, day2)) };
+const HROWS = read('hi/machine.txt').trim().split('\n').map(l => l.split('|'));
+const machHi = (m, i) => {
+  const h = HROWS[i]; if (h?.length !== 8 || h[0] !== m[0]) { bad.push(`content/hi/machine.txt line ${i + 1}: "${m[0]}" चाहिन्छ, 8 भाग`); return m } const [, ob, inf, cmd, pol, st, fut, past] = h, ne = past.startsWith('ने '), z = past.at(-1);
+  const must = inf.slice(0, -1) + (ne && z === 'े' ? 'े हैं' : ne && (z === 'ी' || z === 'ई') ? 'ी है' : 'ा है'); // पानी लाना है, चाय पीनी है, बर्तन धोने हैं
+  return [m[0], m[1], m[2], `${ob} ${cmd}।`, `कृपया ${ob} ${pol}।`, `${ob} मत ${cmd}।`, `क्या तुम ${ob} ${st} सकते हो?`, `मैं ${ob} ${fut}।`, `मैं ${ob} ${inf} चाहता हूँ।`, `मुझे ${ob} ${must}।`, `मैं ${ob} ${st} रहा हूँ।`, `${ne ? 'मैंने' : 'मैं'} ${ob} ${ne ? past.slice(3) : past}।`];
+};
+// same answer twice in one question would be unfair: every column of a lesson must differ
+for (const [nm, S] of [['', { LIFE, VERBS, DAYS }], ['hi/', HI]]) {
+  for (const [f, a] of [['daily.txt', S.LIFE], ['verbs.txt', S.VERBS]]) for (const o of a) { const at = `content/${nm}${f}, "${o.t}"`; for (const k of [2, 3, 4, 5]) if (new Set(o.w.map(w => bare(w[k] || ''))).size < 6) bad.push(`${at}: दुई line मा उही वाक्य वा अर्थ छ (भाग ${k})`); for (const w of o.w) { if (w.length !== 10 || w.some(z => !z)) bad.push(`${at}: "${w[0]}" पूरा छैन`); if (new Set([w[2], w[6], w[8]]).size < 3 || new Set([w[3], w[7], w[9]]).size < 3) bad.push(`${at}: "${w[0]}" का वाक्य दोहोरिए`); [w[0], w[2], w[4], w[6], w[8]].forEach(z => NE.test(z) && bad.push(`${at}: English हुनुपर्नेमा देवनागरी: ${z}`)); [w[1], w[3], w[5], w[7], w[9]].forEach(z => NE.test(z || '') || bad.push(`${at}: अर्थ छुट्यो: ${w[0]} / ${z}`)) } }
+  for (const d of S.DAYS) { const at = `content/${nm}${d.f}, "${d.t}"`; if (new Set(d.v.map(v => v[1])).size < d.v.length || new Set(d.s.map(v => v[1])).size < d.s.length) bad.push(`${at}: दुई शब्द वा वाक्यको अर्थ उही छ`); d.s.forEach(x => NE.test(x[0]) && bad.push(`${at}: English हुनुपर्नेमा देवनागरी: ${x[0]}`)) }
+}
+const MACH = MROWS.map(machNe), HMACH = MROWS.map(machHi);
 
-VERBS.forEach((v, i) => page({
-  url: vu(i), crumbs: [['क्रिया', 'kriya/']], app: `kriya-${i + 1}`, level: 'A1', h1: `${cap(vn(i))}: नेपाली अर्थ र वाक्य`, title: `${cap(vn(i))} को नेपाली अर्थ र वाक्य | ${cfg.name}`,
-  desc: `${v.w.map(w => `${w[0]} = ${w[1]}`).join(', ')}। नेपाली अर्थसहित दैनिक बोलिने English वाक्य।`, prev: i && [cap(vn(i - 1)), vu(i - 1)], next: VERBS[i + 1] && [cap(vn(i + 1)), vu(i + 1)],
-  body: () => `<p class="lead">${esc(v.t)}: ६ क्रिया र तिनबाट बन्ने छोटा वाक्य। वाक्य ठूलो स्वरमा ३ पटक भन्नुहोस्।</p>
-${v.w.map(w => `<h2><span lang="en">${esc(cap(w[0]))}</span> = ${esc(w[1])}</h2><ul class="li">${line(w[2], w[3])}${line(w[6], w[7])}${line(w[8], w[9])}</ul>`).join('\n')}
-<h2>वाक्यको ढाँचा: ${esc(v.p)}</h2><p>${esc(v.e)}</p><ul class="li">${v.w.map(w => line(bare(w[4]), w[5], hl(w[4]))).join('')}</ul>
-<h2>यस्तो बेला के भन्ने?</h2>${v.q.map(q => qa(esc(q[0]), q[1])).join('')}`
-}));
-DAYS.forEach((d, i) => page({
-  url: du(i), crumbs: [['Grammar', 'grammar/']], app: `day-${i + 1}`, level: d.l, h1: `${d.n}: नेपालीमा नियम र उदाहरण`, title: `${d.n} नेपालीमा: नियम, उदाहरण | ${cfg.name}`, desc: `${d.r} उदाहरण: ${d.s[0][0]} (${d.s[0][1]})`,
-  prev: i && [DAYS[i - 1].n, du(i - 1)], next: DAYS[i + 1] && [DAYS[i + 1].n, du(i + 1)],
-  body: () => `<p class="lead">${esc(d.r)}</p><div class="xy"><p class="x"><small>यसो नभन्ने</small>${esc(d.x[0])}</p><p class="y"><small>यसो भन्ने</small>${esc(d.x[1])}</p></div>
-<h2>उदाहरण वाक्य</h2><ul class="li">${d.s.map(s => line(...s)).join('')}</ul>
-<h2>यो पाठका शब्द</h2><ul class="li">${d.v.map(s => line(...s)).join('')}</ul>
-<h2>आफैं जाँच्नुहोस्</h2>${d.g.map(g => { const o = g.slice(1, 4).sort(); return qa(`<span lang="en">${esc(g[0].replace('___', '_____'))}</span> <small>(${o.map(z => z === '–' ? 'केही लाग्दैन' : esc(z)).join(' / ')})</small>`, g[1] === '–' ? 'केही लाग्दैन।' : g[1], g[4]) }).join('')}`
-}));
-STORIES.forEach((s, i) => page({
-  url: su(i), crumbs: [['कथा', 'katha/']], app: `katha-${i + 1}`, h1: s.t, title: `${s.t}: सजिलो English कथा | ${cfg.name}`, desc: `नेपालीका लागि छोटो English कथा र प्रश्नोत्तर: ${s.e}`, prev: i && [STORIES[i - 1].t, su(i - 1)], next: STORIES[i + 1] && [STORIES[i + 1].t, su(i + 1)],
-  body: () => `<p>पहिले सुन्नुहोस्, अनि पढ्नुहोस्। ${say(s.e)}</p><p class="story" lang="en">${esc(s.e)}</p><h2>कथा बुझियो?</h2>${s.q.map(q => qa(`<span lang="en">${esc(q[0])}</span>`, q[1])).join('')}`
-}));
-const cards = a => `<ul class="cards">${a.join('')}</ul>`;
-page({ url: 'kriya/', crumbs: [], h1: `${VERBS.length * 6} English क्रिया नेपाली अर्थसहित`, title: `${VERBS.length * 6} English क्रिया (verbs) नेपाली अर्थसहित | ${cfg.name}`, desc: `घर, पसल, बस, phone र company मा चाहिने ${VERBS.length * 6} English क्रिया, नेपाली अर्थ र वाक्यसहित।`,
-  body: h => `<p class="lead">Come here, Bring water, Get on the bus: एउटा क्रिया जाने पनि कुरा भन्न सकिन्छ। यहाँ रोज चाहिने क्रिया ${VERBS.length} पाठमा छन्।</p>${cards(VERBS.map((v, i) => `<li><a href="${h(vu(i))}"><b>${esc(v.t)}</b><span lang="en">${esc(v.w.map(w => w[0]).join(', '))}</span></a></li>`))}` });
-page({ url: 'grammar/', crumbs: [], h1: 'English grammar नेपालीमा', title: `English grammar नेपालीमा: ${DAYS.length} पाठ | ${cfg.name}`, desc: `${DAYS.length} वटा English grammar पाठ नेपालीमा: tense, modal, passive, conditional, email र interview, उदाहरण र प्रश्नसहित।`,
-  body: h => `<p class="lead">सुरुवातीदेखि उच्च तहसम्म ${DAYS.length} पाठ। हरेकमा नियम, ५ वाक्यसम्म उदाहरण, नयाँ शब्द र जाँच्ने प्रश्न छन्।</p>${[...new Set(DAYS.map(d => d.l))].map(l => `<h2>${LV[l] || l} (${l})</h2>${cards(DAYS.map((d, i) => d.l === l ? `<li><a href="${h(du(i))}"><b lang="en">${esc(d.n)}</b><span>${esc(d.s[0][0])}</span></a></li>` : ''))}`).join('')}` });
-page({ url: 'katha/', crumbs: [], h1: 'सजिला English कथा', title: `छोटा र सजिला English कथा, प्रश्नोत्तरसहित | ${cfg.name}`, desc: `नेपालीका लागि ${STORIES.length} छोटा English कथा, सजिलोदेखि गाह्रोसम्म, सुन्ने बटन र प्रश्नोत्तरसहित।`,
-  body: h => `<p class="lead">सजिलोबाट सुरु भएर बिस्तारै गाह्रो हुँदै जान्छन्।</p>${cards(STORIES.map((s, i) => `<li><a href="${h(su(i))}"><b lang="en">${esc(s.t)}</b><span lang="en">${esc(s.e.slice(0, 70).replace(/\s\S*$/, ''))}…</span></a></li>`))}` });
-const seen = new Set(), WL = [...VERBS.flatMap((v, i) => v.w.map(w => [w[0], w[1], vu(i)])), ...DAYS.flatMap((d, i) => d.v.map(v => [...v, du(i)]))].filter(w => !seen.has(w[0].toLowerCase()) && seen.add(w[0].toLowerCase())).sort((a, b) => a[0].toLowerCase() < b[0].toLowerCase() ? -1 : 1);
-page({ url: 'shabda/', crumbs: [], h1: 'English शब्द नेपाली अर्थसहित', title: `${WL.length} English शब्द नेपाली अर्थसहित (A–Z) | ${cfg.name}`, desc: `दैनिक जीवन, काम र पढाइमा चाहिने ${WL.length} English शब्द र तिनको नेपाली अर्थ, A देखि Z सम्म।`,
-  body: h => { const L = [...new Set(WL.map(w => w[0][0].toUpperCase()))]; return `<p class="lead">${WL.length} शब्द, अक्षरअनुसार। शब्द थिचे त्यसको पाठ खुल्छ।</p><p class="az">${L.map(l => `<a href="#${l}">${l}</a>`).join('')}</p>${L.map(l => `<h2 id="${l}">${l}</h2><dl>${WL.filter(w => w[0][0].toUpperCase() === l).map(w => `<div><dt lang="en"><a href="${h(w[2])}">${esc(w[0])}</a></dt><dd>${esc(w[1])}</dd></div>`).join('')}</dl>`).join('')}` } });
+// ---------- the app's and the pages' own words in Hindi: content/hi/ui.txt, "नेपाली => हिन्दी" ----------
+const UI = new Map(read('hi/ui.txt').split('\n').filter(l => l.includes('=>') || l.startsWith('~ ')).map(l => { if (l[0] === '~') return [l.slice(2).trim(), null]; const i = l.indexOf('=>'); return [l.slice(0, i).trim(), l.slice(i + 2).trim()] })), miss = new Set(), used = new Set();
+const CH = /[^'"`<>\n{}$[\]]*[ऀ-ॿ][^'"`<>\n{}$[\]]*/g;
+const tr = src => src.replace(/\[ऀ-ॿ\]/g, '\u0001').replace(CH, m => { const k = m.trim(); used.add(k); if (!UI.has(k)) { miss.add(k); return m } const h = UI.get(k); return h == null ? m : m.replace(k, () => h) }).replace(/\u0001/g, '[ऀ-ॿ]');
+const js = fs.readFileSync('app/app.js', 'utf8'), html = fs.readFileSync('app/index.html', 'utf8'), pages = fs.readFileSync('pages.mjs', 'utf8');
+const hiApp = { js: tr(js), html: tr(html) }, hiPages = tr(pages);
+if (miss.size) bad.push('content/hi/ui.txt मा यी शब्दको हिन्दी चाहिन्छ ("नेपाली => हिन्दी"):\n    ' + [...miss].join('\n    '));
+if (process.argv.includes('--unused')) console.log([...UI.keys()].filter(k => !used.has(k)).join('\n'));
+if (bad.length) { console.error('\nसच्याउनुपर्ने कुरा:\n- ' + [...new Set(bad)].join('\n- ') + '\n\nपुरानो website जस्ताको तस्तै छ।'); process.exit(1) }
 
-// ---------- the app itself, as the front page ----------
-const J = a => '[\n' + a.map(o => JSON.stringify(o)).join(',\n') + '\n]';
-put('lessons.js', `const DAYS=${J(DAYS.map(({ n, ...d }) => d))};\nconst STORIES=${J(STORIES)};\n`); put('verbs.js', `const VERBS=${J(VERBS)};\nconst MACH=${J(MACH)};\n`); fs.copyFileSync('app/app.js', OUT + '/app.js');
-const N = VERBS.length + DAYS.length, home = { url: '', title: `${cfg.name}: नेपालीबाट English बोल्न सिक्ने नि:शुल्क app`, desc: `नेपालीका लागि नि:शुल्क English कोर्स: ${VERBS.length * 6} क्रिया, ${DAYS.length} grammar पाठ, कथा र बोल्ने अभ्यास। खाता खोल्नु पर्दैन, phone मै चल्छ।` };
-const stamp = Date.now().toString(36); let html = fs.readFileSync('app/index.html', 'utf8');
-html = html.replace(/<!DOCTYPE html>[\s\S]*?<meta name="viewport"[^>]*>/, () => head(home, '') + (cfg.google ? `\n<meta name="google-site-verification" content="${esc(cfg.google)}">` : '') + `\n<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'Course', name: cfg.name, description: home.desc, inLanguage: ['ne', 'en'], isAccessibleForFree: true, url: URL0 + '/', provider: { '@type': 'Organization', name: cfg.name, url: URL0 + '/' } })}</script>`)
-  .replace('</claude-header>', '</claude-header>').replace('<div class="num" id="hd">365 दिन</div>', '<div class="num" id="hd">365 दिन</div>')
-  .replace(/<script src="(lessons|verbs|app)\.js"><\/script>/g, (m, f) => `${f === 'lessons' ? '<script>window.SITE=1</script>\n' : ''}<script src="${f}.js?${stamp}"></script>`)
-  .replace('<main class="wrap" id="v"></main>', () => `<main class="wrap" id="v"></main>
-<style>#more{background:var(--tint);border-top:1px solid var(--line)}.foc #more{display:none}#more h2{margin-top:0}#more ul{list-style:none;margin:0 0 26px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:2px 20px}#more a{color:var(--sky);font-weight:600;display:block;padding:8px 0;text-decoration:none}#more a:hover{text-decoration:underline}</style>
-<section id="more"><div class="wrap"><h2>नेपालीबाट English बोल्न सिक्नुहोस्</h2><p>यो नेपाली भाषामा बनेको नि:शुल्क English कोर्स हो। पहिले रोज चाहिने 120 क्रिया सिकिन्छ: Come here, Bring water, Get on the bus। त्यसपछि ${VERBS.length * 6 - 120} थप क्रिया र ${DAYS.length} grammar पाठ पालैपालो आउँछन्, सुरुवातीदेखि उच्च तहसम्म। हरेक पाठमा सुन्ने, ३ पटक भन्ने र प्रश्नको अभ्यास हुन्छ। अहिले ${N} पाठ तयार छन्, नयाँ थपिँदै जान्छन्।</p>
-<h2><a href="kriya/">${VERBS.length * 6} क्रिया, नेपाली अर्थसहित</a></h2><ul>${VERBS.map((v, i) => `<li><a href="${vu(i)}">${esc(cap(vn(i)))}</a></li>`).join('')}</ul>
-<h2><a href="grammar/">Grammar नेपालीमा</a></h2><ul>${DAYS.map((d, i) => `<li><a href="${du(i)}">${esc(d.n)}</a></li>`).join('')}</ul>
-<h2><a href="katha/">सजिला English कथा</a></h2><ul>${STORIES.map((s, i) => `<li><a href="${su(i)}">${esc(s.t)}</a></li>`).join('')}</ul><p><a href="shabda/">${WL.length} English शब्द नेपाली अर्थसहित, A देखि Z</a></p></div></section>`);
-put('index.html', html); PAGES.unshift('');
-put('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${PAGES.map(u => `<url><loc>${URL0}/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
-put('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${URL0}/sitemap.xml\n`); put('.nojekyll', '');
-put('manifest.webmanifest', JSON.stringify({ name: cfg.name, short_name: '365 English', lang: 'ne', start_url: './', scope: './', display: 'standalone', background_color: '#1450b4', theme_color: '#1450b4', icons: [192, 512].map(n => ({ src: `icon-${n}.png`, sizes: `${n}x${n}`, type: 'image/png', purpose: 'any maskable' })) }, null, 1));
-put('404.html', `${head({ ...home, title: 'पाना भेटिएन | ' + cfg.name, url: '404.html' }, URL0 + '/')}<meta name="robots" content="noindex"><link rel="stylesheet" href="${URL0}/pages.css"></head><body><main><h1>यो पाना भेटिएन</h1><p class="lead">ठेगाना फेरिएको हुन सक्छ।</p><p class="cta"><a href="${URL0}/">सुरुको पानामा जाने</a></p></main></body></html>`);
-for (const f of fs.readdirSync('static')) fs.copyFileSync('static/' + f, `${OUT}/${f}`);
-console.log(`तयार: ${VERBS.length} क्रिया पाठ, ${DAYS.length} grammar पाठ, ${STORIES.length} कथा, जम्मा ${PAGES.length} पाना।`);
+// ---------- write everything ----------
+fs.rmSync(OUT, { recursive: true, force: true }); fs.rmSync('claude-app', { recursive: true, force: true }); fs.mkdirSync(OUT + '/hi', { recursive: true }); fs.mkdirSync('claude-app');
+const J = a => '[\n' + a.map(o => JSON.stringify(o)).join(',\n') + '\n]', strip = a => a.map(({ n, f, ...d }) => d);
+const data = (dir, S, M) => { fs.writeFileSync(dir + '/lessons.js', `const DAYS=${J(strip(S.DAYS))};\nconst STORIES=${J(STORIES)};\n`); fs.writeFileSync(dir + '/verbs.js', `const LIFE=${J(strip(S.LIFE))};\nconst VERBS=${J(strip(S.VERBS))};\nconst MACH=${J(M)};\n`) };
+const stamp = Date.now().toString(36), ALTS = [['ne', ROOT], ['hi', ROOT + '/hi'], ['x-default', ROOT]], base = { cfg, ALTS, stamp, STORIES };
+const load = src => import('data:text/javascript;base64,' + Buffer.from(src).toString('base64')).then(m => m.default);
+const P1 = (await load(pages))({ ...base, lang: 'ne', OUT, URL0: ROOT, as: '', other: { lang: 'hi', up: 'hi/', label: 'हिन्दी', long: 'हिन्दी में English सीखें' }, app: { js, html }, LIFE, DAYS, VERBS }); data(OUT, { LIFE, DAYS, VERBS }, MACH);
+const P2 = (await load(hiPages))({ ...base, lang: 'hi', OUT: OUT + '/hi', URL0: ROOT + '/hi', as: '../', other: { lang: 'ne', up: '../', label: 'नेपाली', long: 'नेपालीमा English सिक्नुहोस्' }, app: hiApp, ...HI }); data(OUT + '/hi', HI, HMACH);
+data('claude-app', { LIFE, DAYS, VERBS }, MACH); fs.writeFileSync('claude-app/app.js', js); fs.writeFileSync('claude-app/index.html', html);
+fs.writeFileSync(OUT + '/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...P1, ...P2.map(u => 'hi/' + u)].map(u => `<url><loc>${ROOT}/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
+fs.writeFileSync(OUT + '/robots.txt', `User-agent: *\nAllow: /\nSitemap: ${ROOT}/sitemap.xml\n`); fs.writeFileSync(OUT + '/.nojekyll', '');
+for (const f of fs.readdirSync('static')) fs.copyFileSync('static/' + f, f === 'share-hi.png' ? OUT + '/hi/share.png' : `${OUT}/${f}`);
+console.log(`तयार: ${LIFE.length} दिनचर्या पाठ, ${VERBS.length} क्रिया पाठ, ${DAYS.length} grammar पाठ, ${STORIES.length} कथा। नेपाली ${P1.length} पाना, हिन्दी ${P2.length} पाना।`);
