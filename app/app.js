@@ -100,7 +100,7 @@ const band = n => n < 21 ? 0 : n < 42 ? 1 : n < 63 ? 2 : n < 84 ? 3 : 4, lvl = n
 const getDay = n => n < DAYS.length ? DAYS[n] : AI['d' + n];
 const theme = w => TH[w - 12] || 'Final';
 const title = n => n < DAYS.length ? DAYS[n].t : AI['d' + n]?.t || (n === 364 ? 'Final: my year in English' : `${theme(n / 7 | 0)}: ${SK[n % 7]}`);
-const kr = () => P.kr || 0, krOn = () => kr() < VERBS.length && P.day < 21; // the verb steps come before the day lessons
+const kr = () => P.kr || 0, KR1 = 20, krOn = () => kr() < KR1 ? P.day < 21 : kr() < VERBS.length && !weekDue() && (P.lk !== 'k' || P.day >= END); // the first 20 verb steps come before the day lessons, the later ones take turns with them
 const weekDue = () => Math.floor(P.day / 7) > P.weeks;
 function alt(d) { let i = 0; while (i < 4 && d >= PL[i + 1][0]) i++; const a = PL[i], b = PL[i + 1], t = (d - a[0]) / (b[0] - a[0]); return { m: Math.round(a[2] + (b[2] - a[2]) * t), f: FR[i] + (FR[i + 1] - FR[i]) * t, p: d >= 365 ? 'Everest' : a[1] } }
 
@@ -277,8 +277,9 @@ function hero() {
   $('#hp').textContent = done && SITE ? 'नयाँ पाठ थपिँदै जान्छन्। अहिले सिकेका कुरा दोहोर्‍याउनुहोस्।' : fresh ? 'दिनको करिब 10 मिनेट। तलको बटन थिच्नुहोस्, बाँकी app ले देखाउँछ।' : `${a.p} · ${a.m.toLocaleString('en-US')} m`;
   if (K) {
     $('#hd').textContent = `क्रिया ${fin ? kr() : kr() + 1}`; $('#ht').textContent = fin ? 'आजको पाठ पूरा भयो!' : VERBS[kr()].t;
-    if (!fresh) $('#hp').textContent = kr() ? `120 मध्ये ${kr() * 6} क्रिया सिकिसक्नुभयो` : 'पहिले 120 काम लाग्ने क्रिया, 20 छोटा पाठमा';
+    if (!fresh) $('#hp').textContent = kr() ? `${VERBS.length * 6} मध्ये ${kr() * 6} क्रिया सिकिसक्नुभयो` : 'पहिले काम लाग्ने क्रिया, छोटा-छोटा पाठमा';
   }
+  if (fin && P.lk) $('#hd').textContent = P.lk === 'k' ? `क्रिया ${kr()}` : `Day ${n}`; // the lesson finished last
   if (oldFirst()) $('#ht').textContent = 'पहिले पुराना कुरा फेरि भनौं';
   const [lb, ac, p] = nextStep(), b = $('#hb'); b.textContent = fresh ? 'सुरुदेखि सिक्ने' : lb; b.dataset.a = ac; b.dataset.p = p;
   $('#hb2').hidden = !fresh; $('#hero').classList.toggle('new', fresh);
@@ -298,7 +299,7 @@ const X = {
   },
   path() {
     const cur = Math.min(P.weeks, 52), cb = Math.min(cur / 3 | 0, 4); let h = '<h1 tabindex="-1">सबै पाठ</h1><p class="mute">रातो रङको पाठ अहिले पढ्ने हो। हरियो पूरा भइसकेको।</p>', K = krOn();
-    h += `<details class="lv" ${K ? 'open' : ''}><summary class="lvl" style="--h:#0b6670"><h2>पहिलो चरण: क्रिया</h2><p>20 पाठ, 120 क्रिया, बोल्न सुरु गर्न</p></summary><div class="grid" style="padding-top:12px">${VERBS.map((v, i) => `<button class="day ${i < kr() ? 'done' : i === kr() && K ? 'now' : ''}" data-a="verb" data-p="${i}" ${i > kr() ? 'disabled' : ''}><b>${i < kr() ? '✓' : i + 1}</b><span>${v.t}</span></button>`).join('')}</div></details>`;
+    h += `<details class="lv" ${K ? 'open' : ''}><summary class="lvl" style="--h:#0b6670"><h2>क्रिया</h2><p>${VERBS.length} पाठ, ${VERBS.length * 6} क्रिया, बोल्न सुरु गर्न</p></summary><div class="grid" style="padding-top:12px">${VERBS.map((v, i) => `<button class="day ${i < kr() ? 'done' : i === kr() && K ? 'now' : ''}" data-a="verb" data-p="${i}" ${i > kr() ? 'disabled' : ''}><b>${i < kr() ? '✓' : i + 1}</b><span>${v.t}</span></button>`).join('')}</div></details>`;
     const LW = SITE ? Math.ceil(DAYS.length / 7) : 52;
     for (let b = 0; b < 5 && b * 3 < LW; b++) {
       const c = PL[b], from = b * 3, to = Math.min(LW, b < 4 ? from + 3 : 52); let w = from, inner = '';
@@ -312,7 +313,7 @@ const X = {
         inner += `<details class="wk" ${open ? 'open' : ''}><summary>Week ${w + 1}${w > 11 && !SITE ? ': ' + theme(w) : ''} <span class="mute small">${rg}</span></summary><div class="grid">${g}</div></details>`;
       }
       if (b === 4 && !SITE) inner = '<p class="mute small" style="padding-top:10px">यी पाठ त्यो दिन पुग्दा AI ले बनाउँछ, त्यसैले कहिलेकाहीँ गल्ती हुन सक्छ।</p>' + inner + (cur > 51 ? `<div class="grid"><button class="day ${P.day > 364 ? 'done' : 'now'}" data-a="lesson" data-p="364"><b>365</b><span>${esc(title(364))}</span></button></div>` : '');
-      h += `<details class="lv" ${b === cb && !K ? 'open' : ''}><summary class="lvl" style="--h:${HUE[b]}"><h2>${LN[c[3]]}${b === 4 ? ', थप अभ्यास' : ''}</h2><p>${c[1]} · Day ${c[0] + 1}–${Math.min(END, b < 4 ? c[0] + 21 : 365)}</p></summary>${inner}</details>`;
+      h += `<details class="lv" ${b === cb && (!K || kr() >= KR1) ? 'open' : ''}><summary class="lvl" style="--h:${HUE[b]}"><h2>${LN[c[3]]}${b === 4 ? ', थप अभ्यास' : ''}</h2><p>${c[1]} · Day ${c[0] + 1}–${Math.min(END, b < 4 ? c[0] + 21 : 365)}</p></summary>${inner}</details>`;
     }
     return h;
   },
@@ -370,7 +371,7 @@ const X = {
     const x = S.x, first = x.Q.filter(q => !q.again), ok = first.filter(q => q.ok).length, L = first.length, bad = first.filter(q => !q.ok);
     const lose = ok * 2 < L ? 'एक पटक फेरि पढौं' : 'अलिकति पुगेन';
     const T = { kr: `क्रिया ${x.n + 1} पूरा भयो!`, day: x.pass ? `Day ${x.n + 1} पूरा भयो!` : lose, week: x.pass ? `Week ${x.n + 1} पास भयो!` : lose, rev: 'दोहोर्‍याइ सकियो', place: krOn() ? `क्रिया ${kr() + 1} बाट सुरु गर्नुहोस्` : `तपाईं Day ${x.start + 1} बाट सुरु गर्नुहोस्` }[x.kind];
-    const M = { kr: x.kind === 'kr' ? `अब तपाईंलाई यी क्रिया आउँछन्: ${VERBS[x.n].w.map(w => w[0]).join(', ')}।` : '', day: x.pass ? `पहिलो पटकमै ${L} मध्ये ${ok} सही। आजका ५ शब्द दोहोर्‍याउने सूचीमा थपिए।` : `पास हुन ${x.need} चाहिन्छ। तलका गल्ती हेरेर फेरि दिनुहोस्।`, week: x.pass ? 'अर्को हप्ता खुल्यो।' : `पास हुन ${x.need} चाहिन्छ। तलका गल्ती हेरेर फेरि दिनुहोस्।`, rev: '', place: krOn() ? 'पहिले बोल्न चाहिने 120 क्रिया सिकौं, त्यसपछि Day 1।' : `तपाईंको तह: ${lname(lvl(x.start || 0))}। अघिल्ला पाठ पनि खुला छन्।` }[x.kind];
+    const M = { kr: x.kind === 'kr' ? `अब तपाईंलाई यी क्रिया आउँछन्: ${VERBS[x.n].w.map(w => w[0]).join(', ')}।` : '', day: x.pass ? `पहिलो पटकमै ${L} मध्ये ${ok} सही। आजका ५ शब्द दोहोर्‍याउने सूचीमा थपिए।` : `पास हुन ${x.need} चाहिन्छ। तलका गल्ती हेरेर फेरि दिनुहोस्।`, week: x.pass ? 'अर्को हप्ता खुल्यो।' : `पास हुन ${x.need} चाहिन्छ। तलका गल्ती हेरेर फेरि दिनुहोस्।`, rev: '', place: krOn() ? 'पहिले बोल्न चाहिने क्रिया सिकौं, त्यसपछि Day 1।' : `तपाईंको तह: ${lname(lvl(x.start || 0))}। अघिल्ला पाठ पनि खुला छन्।` }[x.kind];
     const [lb, ac, p] = nextStep();
     return `<div class="q"><h1 tabindex="-1">${T}</h1><p class="num" style="font-size:64px;font-weight:800;margin:10px 0">${x.kind === 'place' ? x.tot : ok}/${x.kind === 'place' ? x.cnt : L}</p><p class="rule">${M}</p>
     ${x.kind === 'day' && !x.pass ? `<button class="go" data-a="exam" data-p="${x.n}">फेरि गर्ने</button><button class="lnk" data-a="lesson" data-p="${x.n}">पाठ फेरि पढ्ने</button>` : x.kind === 'week' && !x.pass ? `<button class="go" data-a="week" data-p="${x.n}">फेरि exam दिने</button>` : `<button class="go" data-a="tab" data-p="today">ठीक छ</button><button class="lnk" data-a="${ac}" data-p="${p}">${lb}</button>`}
@@ -411,7 +412,7 @@ const X = {
   stats() {
     const i = today(), D14 = [...Array(14).keys()].map(o => i - 13 + o), mx = Math.max(P.goal, ...D14.map(k => P.log[dk(k)] || 0)), K = { v: 'शब्द र क्रिया', p: 'बोल्ने', l: 'सुन्ने', t: 'वाक्य बनाउने', g: 'Grammar' }, a = alt(P.day);
     const pick = (ac, p, on, t) => `<button class="alt" data-a="${ac}" data-p="${p}" aria-pressed="${on}" ${on ? 'style="background:var(--red);color:#fff"' : ''}>${t}</button>`;
-    return `<h1 tabindex="-1">मेरो प्रगति</h1><div class="fig" style="margin-top:20px"><div><div class="num">${kr() * 6}</div><span>क्रिया सिकेको, 120 मध्ये</span></div><div><div class="num">${P.day}</div><span>दिन पूरा, ${END} मध्ये</span></div><div><div class="num">${best()}</div><span>सबैभन्दा लामो लगातार दिन</span></div></div>
+    return `<h1 tabindex="-1">मेरो प्रगति</h1><div class="fig" style="margin-top:20px"><div><div class="num">${kr() * 6}</div><span>क्रिया सिकेको, ${VERBS.length * 6} मध्ये</span></div><div><div class="num">${P.day}</div><span>दिन पूरा, ${END} मध्ये</span></div><div><div class="num">${best()}</div><span>सबैभन्दा लामो लगातार दिन</span></div></div>
     <div class="two"><section><h2>पछिल्ला 14 दिनको अंक</h2><div class="col">${D14.map(k => { const v = P.log[dk(k)] || 0; return `<div class="${k === i ? 't' : ''}">${v || ''}<i style="height:${v / mx * 78}%"></i>${wd(k, 1)}</div>` }).join('')}</div>
     <h2>कति सही हुन्छ</h2>${Object.keys(K).map(k => { const [r, t] = P.k[k] || [0, 0]; return `<div class="sk"><span>${K[k]}</span><div class="bar"><i style="width:${t ? r / t * 100 : 0}%;background:var(--sky)"></i></div><b>${t ? Math.round(r / t * 100) + '%' : '–'}</b></div>` }).join('')}</section>
     <section><h2>प्रश्नको तरिका</h2><div class="row">${pick('mode', 1, easy(), 'सजिलो: थिचेर')}${pick('mode', 0, !easy(), 'गाह्रो: type गरेर')}</div><p class="mute small" style="margin-top:8px">${easy() ? 'उत्तर छानेर वा शब्द मिलाएर दिने। गल्ती भएको प्रश्न फेरि आउँछ।' : 'वाक्य आफैं type गर्ने। पास हुन 80% चाहिन्छ।'}</p>
@@ -483,8 +484,8 @@ function mark(q, ok) {
 function fixed(q, why) { const x = S.x, k = P.k[q.s]; q.ok = true; q.judged = 1; q.note = why; k[0]++; bump(1); P.m = P.m.filter(m => m[0] !== q.a); if (x.kind === 'rev') P.r[q.id] = [2, today() + GAP[2], today()]; save(); render(true) }
 function finish() {
   const x = S.x, ok = x.Q.filter(q => q.ok && !q.again).length; x.pass = x.retry || ok >= x.need;
-  if (x.kind === 'kr') { VERBS[x.n].w.forEach((_, i) => addR(`k${x.n}:${i}`)); if (x.n === kr()) { P.kr = x.n + 1; bump(20) } did('l') }
-  if (x.kind === 'day' && x.pass) { getDay(x.n).v.forEach((_, i) => addR(`w${x.n}:${i}`)); if (x.n === P.day) { P.day++; bump(20) } did('l') }
+  if (x.kind === 'kr') { VERBS[x.n].w.forEach((_, i) => addR(`k${x.n}:${i}`)); if (x.n === kr()) { P.kr = x.n + 1; bump(20) } P.lk = 'k'; did('l') }
+  if (x.kind === 'day' && x.pass) { getDay(x.n).v.forEach((_, i) => addR(`w${x.n}:${i}`)); if (x.n === P.day) { P.day++; bump(20) } P.lk = 'd'; did('l') }
   if (x.kind === 'week' && x.pass) { if (x.n === P.weeks) { P.weeks++; bump(50) } did('l') }
   if (x.kind === 'rev') did('r');
   if (x.kind === 'place') { x.tot = (x.tot || 0) + ok; x.cnt = (x.cnt || 0) + x.Q.length; if (ok >= 5 && x.n < 2) { const n = x.n + 1; Object.assign(x, { n, Q: buildPlace(n), i: 0, t: `Level test, भाग ${n + 1}` }); render(); return } x.start = (x.n + (ok >= 5 ? 1 : 0)) * 21; P.day = Math.max(P.day, x.start); P.weeks = Math.max(P.weeks, x.start / 7); P.placed = 1 }

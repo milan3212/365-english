@@ -118,3 +118,123 @@ fill in | Fill in your name. | आफ्नो नाम भर। | Fill in thi
 learn | Learn English. | English सिक। | Learn this word. | यो शब्द सिक।
 teach | Teach me this song. | मलाई यो गीत सिकाऊ। | Teach him English. | उसलाई English सिकाऊ।
 earn | Earn more money. | बढी पैसा कमाऊ। | Earn your own money. | आफ्नै पैसा कमाऊ।
+sweep | Sweep the stairs. | भर्‍याङ बढार। | Sweep the room. | कोठा बढार।
+mop | Mop the floor. | भुइँ पुछ। | Mop the bathroom. | bathroom को भुइँ पुछ।
+wipe | Wipe the screen. | screen पुछ। | Wipe your nose. | नाक पुछ।
+dry | Dry your hair. | कपाल सुकाऊ। | Dry your hands. | हात सुकाऊ।
+tidy up | Tidy up the kitchen. | भान्सा मिलाऊ। | Tidy up your bed. | आफ्नो ओछ्यान मिलाऊ।
+throw away | Throw away the bottle. | बोतल फाल। | Throw away the old shoes. | पुराना जुत्ता फाल।
+boil | Boil the milk. | दूध उमाल। | Boil the eggs. | अण्डा उमाल।
+fry | Fry the onions. | प्याज भुट। | Fry an egg. | एउटा अण्डा तार।
+mix | Mix the flour. | पिठो मिसाऊ। | Mix the cement. | सिमेन्ट मिसाऊ।
+peel | Peel the potatoes. | आलु छोडाऊ। | Peel the apple. | स्याउ छोडाऊ।
+taste | Taste the pickle. | अचार चाख। | Taste my food. | मेरो खाना चाख।
+heat | Heat the milk. | दूध तताऊ। | Heat the pan. | कराही तताऊ।
+run | Run home. | दौडेर घर जाऊ। | Run slowly. | बिस्तारै दौड।
+jump | Jump high. | माथिसम्म उफ्र। | Jump down. | तल हाम फाल।
+climb | Climb the ladder. | लिस्नो चढ। | Climb the hill. | डाँडा चढ।
+bend | Bend the wire. | तार बङ्ग्याऊ। | Bend your back. | ढाड निहुराऊ।
+lie down | Lie down on the bed. | ओछ्यानमा पल्ट। | Lie down for a while. | एकछिन पल्ट।
+hide | Hide the key. | साँचो लुकाऊ। | Hide behind the door. | ढोकापछाडि लुक।
+laugh | Don't laugh at me. | मलाई हेरेर नहाँस। | Laugh with us. | हामीसँग हाँस।
+cry | Don't cry for him. | उसका लागि नरोऊ। | Don't cry now. | अहिले नरोऊ।
+smile | Smile at the customer. | ग्राहकलाई हेरेर मुस्कुराऊ। | Smile more. | अझ धेरै मुस्कुराऊ।
+shout | Don't shout here. | यहाँ नकराऊ। | Shout for help. | सहयोगका लागि कराऊ।
+argue | Don't argue with him. | ऊसँग विवाद नगर। | Don't argue about money. | पैसाको विवाद नगर।
+hug | Hug your friend. | साथीलाई अँगालो हाल। | Hug me. | मलाई अँगालो हाल।
+breathe | Breathe in. | सास भित्र तान। | Breathe out. | सास बाहिर छोड।
+exercise | Exercise in the park. | park मा व्यायाम गर। | Exercise with me. | मसँग व्यायाम गर।
+relax | Relax your hands. | हात खुकुलो पार। | Relax at home. | घरमा ढुक्क भएर बस।
+swallow | Swallow the food. | खाना निल। | Don't swallow the seed. | बियाँ ननिल।
+avoid | Avoid that road. | त्यो बाटोबाट टाढा बस। | Avoid bad friends. | नराम्रा साथीबाट टाढा बस।
+stretch | Stretch your arms. | पाखुरा तन्काऊ। | Stretch your back. | ढाड तन्काऊ।
+build | Build a house. | घर बनाऊ। | Build a road. | बाटो बनाऊ।
+dig | Dig a hole. | खाल्डो खन। | Dig deeper. | अझ गहिरो खन।
+drill | Drill the wall. | भित्तामा प्वाल पार। | Drill two holes. | दुईवटा प्वाल पार।
+weld | Weld the gate. | गेट वेल्डिङ गर। | Weld this part. | यो भाग वेल्डिङ गर।
+install | Install the AC. | AC जडान गर। | Install the camera. | camera जडान गर।
+remove | Remove the cover. | ढकन हटाऊ। | Remove your bag. | आफ्नो झोला हटाऊ।
+scan | Scan the code. | code स्क्यान गर। | Scan your card. | आफ्नो card स्क्यान गर।
+sort | Sort the clothes. | लुगा छुट्याऊ। | Sort the letters. | चिठी छुट्याऊ।
+stack | Stack the chairs. | कुर्सी खप्ट्याऊ। | Stack the plates. | प्लेट खप्ट्याऊ।
+label | Label the bottles. | बोतलमा लेबल टाँस। | Label your bag. | आफ्नो झोलामा लेबल टाँस।
+unload | Unload the boxes. | box झार। | Unload the car. | गाडीबाट सामान झार।
+store | Store the rice here. | चामल यहाँ राख। | Store it in a dry place. | यो सुक्खा ठाउँमा राख।
+park | Park over there. | त्यता गाडी राख। | Park the bike. | bike राख।
+reverse | Reverse the car. | गाडी पछाडि लैजाऊ। | Reverse a little. | अलिकति पछाडि लैजाऊ।
+slow down | Slow down here. | यहाँ बिस्तारै चलाऊ। | Slow down at the turn. | मोडमा बिस्तारै चलाऊ।
+speed up | Speed up the work. | काम छिटो गर। | Speed up now. | अब छिटो चलाऊ।
+drop off | Drop off the food. | खाना पुर्‍याइदेऊ। | Drop off the keys. | साँचो पुर्‍याइदेऊ।
+pick up | Pick up the box. | box उठाऊ। | Pick up the customer. | ग्राहकलाई लिन जाऊ।
+clear | Clear the road. | बाटो खाली गर। | Clear the room. | कोठा खाली गर।
+refill | Refill the bottle. | बोतल फेरि भर। | Refill the tank. | tank फेरि भर।
+explain | Explain the problem. | समस्या बुझाऊ। | Explain it to me. | मलाई यो बुझाऊ।
+suggest | Suggest a name. | एउटा नाम सुझाऊ। | Suggest a good hotel. | राम्रो hotel सुझाऊ।
+reserve | Reserve a room. | एउटा कोठा राखिदेऊ। | Reserve two tickets. | दुईवटा ticket राखिदेऊ।
+guide | Guide the driver. | driver लाई बाटो देखाऊ। | Guide me, please. | मलाई बाटो देखाऊ न।
+spend | Don't spend it all. | सबै खर्च नगर। | Spend it carefully. | यो होसियारीसाथ खर्च गर।
+save | Save water. | पानी बचाऊ। | Save your time. | आफ्नो समय बचाऊ।
+borrow | Borrow a book. | एउटा किताब सापट लेऊ। | Borrow my umbrella. | मेरो छाता सापट लेऊ।
+lend | Lend me your bike. | मलाई तिम्रो bike सापट देऊ। | Lend him some money. | उसलाई केही पैसा सापट देऊ।
+withdraw | Withdraw five thousand. | पाँच हजार झिक। | Withdraw it from the bank. | यो बैंकबाट झिक।
+deposit | Deposit your salary. | आफ्नो तलब जम्मा गर। | Deposit it tomorrow. | यो भोलि जम्मा गर।
+download | Download the song. | गीत डाउनलोड गर। | Download it again. | यो फेरि डाउनलोड गर।
+update | Update your address. | आफ्नो ठेगाना अपडेट गर। | Update the list. | list अपडेट गर।
+delete | Delete this photo. | यो photo मेटाऊ। | Delete the old files. | पुराना file मेटाऊ।
+share | Share the photo. | photo पठाऊ। | Share your food. | आफ्नो खाना बाँड।
+charge | Charge the battery. | battery चार्ज गर। | Charge it at night. | यो राति चार्ज गर।
+log in | Log in here. | यहाँ लगइन गर। | Log in with your email. | आफ्नो email बाट लगइन गर।
+study | Study at night. | राति पढ। | Study with me. | मसँग पढ।
+practise | Practise this sentence. | यो वाक्य अभ्यास गर। | Practise with a friend. | साथीसँग अभ्यास गर।
+spell | Spell this word. | यो शब्दको हिज्जे भन। | Spell it again. | यसको हिज्जे फेरि भन।
+translate | Translate this word. | यो शब्द अनुवाद गर। | Translate it into Nepali. | यो नेपालीमा अनुवाद गर।
+pronounce | Pronounce this word. | यो शब्द उच्चारण गर। | Pronounce my name. | मेरो नाम उच्चारण गर।
+improve | Improve your English. | आफ्नो English सुधार। | Improve the design. | design सुधार।
+travel | Travel by bus. | बसबाट यात्रा गर। | Travel with a friend. | साथीसँग यात्रा गर।
+fly | Fly tomorrow. | भोलि उड। | Fly to Pokhara. | पोखरा उड।
+arrive | Arrive before six. | छ बजेअघि आइपुग। | Arrive together. | सँगै आइपुग।
+visit | Visit the temple. | मन्दिर जाऊ। | Visit your uncle. | काकालाई भेट्न जाऊ।
+reach | Reach home safely. | सुरक्षित घर पुग। | Reach the station by five. | पाँच बजेसम्म station पुग।
+land | We land in Doha. | हामी Doha मा ओर्लन्छौं। | We land at midnight. | हामी मध्यरातमा ओर्लन्छौं।
+decide | Decide today. | आज निर्णय गर। | Decide for yourself. | आफ्ना लागि आफैं निर्णय गर।
+promise | Promise your mother. | आमासँग वाचा गर। | Promise us. | हामीसँग वाचा गर।
+agree | I agree with him. | म ऊसँग सहमत छु। | I agree with the plan. | म योजनासँग सहमत छु।
+refuse | Refuse the money. | पैसा लिन नमान। | Refuse the offer. | offer लाई नाइँ भन।
+complain | Don't complain about work. | कामको गुनासो नगर। | Complain to the manager. | manager लाई गुनासो गर।
+accept | Accept the gift. | उपहार स्वीकार गर। | Accept my apology. | मेरो माफी स्वीकार गर।
+plant | Plant some flowers. | केही फूल रोप। | Plant the rice. | धान रोप।
+water | Water the flowers. | फूलमा पानी हाल। | Water the field. | खेतमा पानी हाल।
+harvest | Harvest the wheat. | गहुँ भित्र्याऊ। | Harvest the maize. | मकै भित्र्याऊ।
+feed | Feed the baby. | बच्चालाई खुवाऊ। | Feed the cow. | गाईलाई खुवाऊ।
+milk | Milk the goat. | बाख्रा दुह। | Milk the buffalo. | भैंसी दुह।
+grow | Grow your own food. | आफ्नै खाना उब्जाऊ। | Grow some tomatoes. | केही गोलभेँडा उब्जाऊ।
+fight | Don't fight with him. | ऊसँग झगडा नगर। | Don't fight at work. | काममा झगडा नगर।
+hit | Hit the ball. | बल हिर्काऊ। | Don't hit the dog. | कुकुरलाई नहिर्काऊ।
+tease | Don't tease the dog. | कुकुरलाई नजिस्क्याऊ। | Don't tease your brother. | भाइलाई नजिस्क्याऊ।
+bite | Bite the apple. | स्याउ टोक। | Don't bite your lip. | ओठ नटोक।
+scratch | Scratch my back. | मेरो ढाड कन्याइदेऊ। | Don't scratch your face. | अनुहार नकन्याऊ।
+waste | Don't waste time. | समय खेर नफाल। | Don't waste money. | पैसा खेर नफाल।
+lock | Lock the car. | गाडीमा ताल्चा लगाऊ। | Lock your phone. | आफ्नो phone lock गर।
+follow | Follow me. | मेरो पछि आऊ। | Follow that car. | त्यो गाडी पछ्याऊ।
+print | Print the ticket. | ticket छाप। | Print it in colour. | यो रङ्गीन छाप।
+submit | Submit the form. | फारम बुझाऊ। | Submit it online. | यो online बुझाऊ।
+inform | Inform the police. | प्रहरीलाई खबर गर। | Inform your family. | आफ्नो परिवारलाई खबर गर।
+attend | Attend the class. | class मा उपस्थित होऊ। | Attend the wedding. | विवाहमा उपस्थित होऊ।
+leak | Don't let the pipe leak. | pipe चुहिन नदेऊ। | Don't let the gas leak. | gas चुहिन नदेऊ।
+ring | Ring me later. | मलाई पछि फोन गर। | Ring the alarm. | alarm बजाऊ।
+freeze | Freeze the fish. | माछा जमाऊ। | Freeze some water. | अलि पानी जमाऊ।
+shake | Shake the box. | box हल्लाऊ। | Shake his hand. | उसको हात मिलाऊ।
+slip | Don't slip on the ice. | बरफमा नचिप्लिऊ। | Don't slip on the wet floor. | भिजेको भुइँमा नचिप्लिऊ।
+make noise | Don't make noise at night. | राति हल्ला नगर। | Don't make noise in class. | class मा हल्ला नगर।
+manage | Manage the shop. | पसल सम्हाल। | Manage your money. | आफ्नो पैसा मिलाऊ।
+lead | Lead the group. | समूहको नेतृत्व गर। | Lead the way. | अगाडि लागेर बाटो देखाऊ।
+train | Train your team. | आफ्नो team लाई तालिम देऊ। | Train the dog. | कुकुरलाई तालिम देऊ।
+solve | Solve this question. | यो प्रश्न समाधान गर। | Solve it together. | सँगै यो समाधान गर।
+handle | Handle the customer. | ग्राहकलाई सम्हाल। | Handle the glass gently. | गिलास बिस्तारै चलाऊ।
+complete | Complete the work. | काम पूरा गर। | Complete the course. | course पूरा गर।
+believe | Believe me. | मलाई विश्वास गर। | Believe in your team. | आफ्नो team माथि विश्वास गर।
+continue | Continue your study. | आफ्नो पढाइ जारी राख। | Continue tomorrow. | भोलि जारी राख।
+win | Win the prize. | पुरस्कार जित। | Win their trust. | उनीहरूको विश्वास जित।
+fail | Don't fail the test. | test मा fail नहोऊ। | Don't fail again. | फेरि असफल नहोऊ।
+dream | Dream about your future. | आफ्नो भविष्यको सपना देख। | Don't just dream. | सपना मात्र नदेख।
+celebrate | Celebrate your birthday. | आफ्नो जन्मदिन मनाऊ। | Celebrate at home. | घरमै खुसी मनाऊ।

@@ -12,7 +12,7 @@
 
 | फाइल | के छ |
 |---|---|
-| `content/verbs.txt` | 120 क्रिया, 20 पाठ |
+| `content/verbs.txt` | 240 क्रिया, 40 पाठ |
 | `content/swaps.txt` | हरेक क्रियाका थप २ वाक्य |
 | `content/a1.txt`, `b1.txt`, `b2.txt`, `c1.txt` | Day 1–84 |
 | `content/more.txt` | Day 85 देखि अगाडिका नयाँ पाठ यहाँ थप्ने |

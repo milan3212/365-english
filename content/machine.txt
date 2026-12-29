@@ -22,3 +22,15 @@ call the manager|calling the manager|called the manager|manager लाई call|�
 send the photo|sending the photo|sent the photo|photo|पठाउन|पठाऊ|पठाउँछु|पठाउँदैछु|पठाएँ|मैले
 check the list|checking the list|checked the list|list|जाँच्न|जाँच|जाँच्छु|जाँच्दैछु|जाँचेँ|मैले
 wear gloves|wearing gloves|wore gloves|पन्जा|लगाउन|लगाऊ|लगाउँछु|लगाउँदैछु|लगाएँ|मैले
+sweep the floor|sweeping the floor|swept the floor|भुइँ|बढार्न|बढार|बढार्छु|बढार्दैछु|बढारेँ|मैले
+cut the vegetables|cutting the vegetables|cut the vegetables|तरकारी|काट्न|काट|काट्छु|काट्दैछु|काटेँ|मैले
+throw away the box|throwing away the box|threw away the box|box|फाल्न|फाल|फाल्छु|फाल्दैछु|फालेँ|मैले
+fix the tap|fixing the tap|fixed the tap|धारा मर्मत|गर्न|गर|गर्छु|गर्दैछु|गरेँ|मैले
+lock the door|locking the door|locked the door|ढोकामा ताल्चा|लगाउन|लगाऊ|लगाउँछु|लगाउँदैछु|लगाएँ|मैले
+park the car|parking the car|parked the car|गाडी|राख्न|राख|राख्छु|राख्दैछु|राखेँ|मैले
+charge the phone|charging the phone|charged the phone|phone चार्ज|गर्न|गर|गर्छु|गर्दैछु|गरेँ|मैले
+feed the dog|feeding the dog|fed the dog|कुकुरलाई|खुवाउन|खुवाऊ|खुवाउँछु|खुवाउँदैछु|खुवाएँ|मैले
+water the plants|watering the plants|watered the plants|बोटमा पानी|हाल्न|हाल|हाल्छु|हाल्दैछु|हालेँ|मैले
+unload the truck|unloading the truck|unloaded the truck|truck बाट सामान|झार्न|झार|झार्छु|झार्दैछु|झारेँ|मैले
+save some money|saving some money|saved some money|अलि पैसा|बचाउन|बचाऊ|बचाउँछु|बचाउँदैछु|बचाएँ|मैले
+practise English|practising English|practised English|English अभ्यास|गर्न|गर|गर्छु|गर्दैछु|गरेँ|मैले

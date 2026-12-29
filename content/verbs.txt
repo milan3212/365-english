@@ -237,3 +237,243 @@ teach=सिकाउनु | Teach me English. | मलाई English सिक
 earn=कमाउनु | Earn some money. | केही पैसा कमाऊ। | He *earns* well. | ऊ राम्रो कमाउँछ।
 q: कागजमा साथीको दस्तखत चाहियो।|Sign here.|Teach me English.|Earn some money.
 q: Machine बिग्रियो, साथीलाई office मा खबर गर्न भन्ने।|Report the problem.|Learn one new word.|Sign here.
+
+# सरसफाइ
+p: Could you + क्रिया, please?
+e: "गरिदिनुहुन्छ?" भनेर विनम्र भई काम लगाउन Could you … please? भन्ने। Can you भन्दा यो अझै नरम सुनिन्छ।
+sweep=बढार्नु | Sweep the floor. | भुइँ बढार। | Could you *sweep* the yard, please? | आँगन बढारिदिनुहुन्छ?
+mop=(भुइँ) पुछ्नु | Mop the kitchen. | भान्साको भुइँ पुछ। | Could you *mop* the hall, please? | hall को भुइँ पुछिदिनुहुन्छ?
+wipe=कपडाले पुछ्नु | Wipe the table. | टेबल पुछ। | Could you *wipe* the glass, please? | सिसा पुछिदिनुहुन्छ?
+dry=सुकाउनु | Dry the clothes. | लुगा सुकाऊ। | Could you *dry* the plates, please? | प्लेट सुकाइदिनुहुन्छ?
+tidy up=मिलाएर राख्नु | Tidy up your room. | आफ्नो कोठा मिलाऊ। | Could you *tidy up* the desk, please? | desk मिलाइदिनुहुन्छ?
+throw away=फाल्नु | Throw away the rubbish. | फोहोर फाल। | Could you *throw away* this box, please? | यो box फालिदिनुहुन्छ?
+q: भुइँमा धुलो छ, साथीलाई भन्ने।|Sweep the floor.|Dry the clothes.|Wipe the table.
+q: खाली box फाल्न सहकर्मीलाई विनम्र भएर भन्ने।|Could you throw away this box, please?|Could you wipe the glass, please?|Could you dry the plates, please?
+
+# भान्सामा
+p: I need to + क्रिया
+e: "मैले गर्नु छ" भन्न I need to … भन्ने। I have to जस्तै हो, तर आफ्नो आवश्यकता जनाउँछ।
+boil=उमाल्नु | Boil the water. | पानी उमाल। | I need to *boil* some eggs. | मैले अण्डा उमाल्नु छ।
+fry=तार्नु, भुट्नु | Fry the potatoes. | आलु तार। | I need to *fry* the fish. | मैले माछा तार्नु छ।
+mix=मिसाउनु | Mix it well. | यो राम्ररी मिसाऊ। | I need to *mix* the spices. | मैले मसला मिसाउनु छ।
+peel=बोक्रा छोडाउनु | Peel the oranges. | सुन्तला छोडाऊ। | I need to *peel* the garlic. | मैले लसुन छोडाउनु छ।
+taste=चाख्नु | Taste this soup. | यो soup चाख। | I need to *taste* it first. | मैले पहिले यो चाख्नु छ।
+heat=तताउनु | Heat the food. | खाना तताऊ। | I need to *heat* the oil. | मैले तेल तताउनु छ।
+q: खाना चिसो भइसक्यो।|Heat the food.|Peel the oranges.|Mix it well.
+q: Soup मा नुन पुग्यो कि पुगेन, साथीलाई हेर्न भन्ने।|Taste this soup.|Boil the water.|Fry the potatoes.
+
+# दौडने र चढ्ने
+p: Why are you + क्रिया-ing?
+e: "किन गर्दैछौ?" भनेर सोध्न Why are you पछि ing भएको क्रिया राख्ने।
+run=दौडनु | Run fast. | छिटो दौड। | Why are you *running*? | किन दौडँदैछौ?
+jump=उफ्रनु | Jump over it. | यसमाथिबाट उफ्र। | Why are you *jumping*? | किन उफ्रँदैछौ?
+climb=(माथि) चढ्नु | Climb the stairs. | भर्‍याङ चढ। | Why are you *climbing* the wall? | किन पर्खाल चढ्दैछौ?
+bend=निहुरिनु, बङ्ग्याउनु | Bend your knees. | घुँडा खुम्च्याऊ। | Why are you *bending* the pipe? | किन pipe बङ्ग्याउँदैछौ?
+lie down=पल्टिनु | Lie down here. | यहाँ पल्ट। | Why are you *lying down*? | किन पल्टिरहेको छौ?
+hide=लुक्नु, लुकाउनु | Hide the money. | पैसा लुकाऊ। | Why are you *hiding*? | किन लुक्दैछौ?
+q: गह्रौं सामान उचाल्दा ढाड जोगाउन साथीलाई भन्ने।|Bend your knees.|Run fast.|Hide the money.
+q: Lift बिग्रियो, माथिल्लो तलामा जानु छ।|Climb the stairs.|Lie down here.|Jump over it.
+
+# हाँसो र रिस
+p: Why did you + क्रिया?
+e: "किन गर्‍यौ?" भनेर बितेको कुरा सोध्न Why did you … ? भन्ने। did पछि क्रिया सादा रहन्छ।
+laugh=हाँस्नु | Don't laugh. | नहाँस। | Why did you *laugh*? | किन हाँस्यौ?
+cry=रुनु | Don't cry. | नरोऊ। | Why did you *cry*? | किन रोयौ?
+smile=मुस्कुराउनु | Smile for the photo. | photo का लागि मुस्कुराऊ। | Why did you *smile* at him? | उसलाई हेरेर किन मुस्कुरायौ?
+shout=कराउनु | Don't shout at me. | मसँग नकराऊ। | Why did you *shout*? | किन करायौ?
+argue=विवाद गर्नु | Don't argue. | विवाद नगर। | Why did you *argue* with the boss? | boss सँग किन विवाद गर्‍यौ?
+hug=अँगालो हाल्नु | Hug your mother. | आमालाई अँगालो हाल। | Why did you *hug* him? | उसलाई किन अँगालो हाल्यौ?
+q: साथीको photo खिच्दै हुनुहुन्छ।|Smile for the photo.|Don't shout at me.|Don't argue.
+q: साथीको आँखाबाट आँसु झर्‍यो।|Don't cry.|Don't laugh.|Don't argue.
+
+# स्वास्थ्य
+p: You should + क्रिया
+e: सल्लाह दिन You should … भन्ने, "गर्दा राम्रो" भन्ने अर्थमा। You must जस्तो कडा हुँदैन।
+breathe=सास फेर्नु | Breathe slowly. | बिस्तारै सास फेर। | You should *breathe* deeply. | तिमीले लामो सास फेर्नुपर्छ।
+exercise=व्यायाम गर्नु | Exercise every day. | हरेक दिन व्यायाम गर। | You should *exercise* in the morning. | तिमीले बिहान व्यायाम गर्नुपर्छ।
+relax=ढुक्क भएर बस्नु | Relax for a minute. | एकछिन ढुक्क भएर बस। | You should *relax* this weekend. | तिमीले यो बिदामा आराम गर्नुपर्छ।
+swallow=निल्नु | Swallow it slowly. | यो बिस्तारै निल। | You should *swallow* it with water. | तिमीले यो पानीसँग निल्नुपर्छ।
+avoid=टाढा रहनु | Avoid cold drinks. | चिसो पेयबाट टाढा बस। | You should *avoid* oily food. | तिमी चिल्लो खानाबाट टाढा रहनुपर्छ।
+stretch=तन्काउनु | Stretch your legs. | खुट्टा तन्काऊ। | You should *stretch* before work. | तिमीले कामअघि शरीर तन्काउनुपर्छ।
+q: साथी आत्तिएर छिटो-छिटो सास फेर्दैछ।|Breathe slowly.|Exercise every day.|Avoid cold drinks.
+q: साथीले बिदा नलिई काम गरेको गर्‍यै छ।|You should relax this weekend.|You should avoid oily food.|You should swallow it with water.
+
+# निर्माण काम
+p: We are going to + क्रिया
+e: गर्न लागेको योजना भन्न We are going to … भन्ने। बोल्दा छिटोमा "gonna" जस्तो सुनिन्छ।
+build=बनाउनु | Build a wall. | पर्खाल बनाऊ। | We are going to *build* a house. | हामी घर बनाउन लागेका छौं।
+dig=खन्नु | Dig here. | यहाँ खन। | We are going to *dig* a well. | हामी इनार खन्न लागेका छौं।
+drill=प्वाल पार्नु | Drill a hole. | प्वाल पार। | We are going to *drill* the wall. | हामी भित्तामा प्वाल पार्न लागेका छौं।
+weld=वेल्डिङ गर्नु | Weld the pipe. | pipe वेल्डिङ गर। | We are going to *weld* the gate. | हामी गेट वेल्डिङ गर्न लागेका छौं।
+install=जडान गर्नु | Install the fan. | पङ्खा जडान गर। | We are going to *install* the lights. | हामी बत्ती जडान गर्न लागेका छौं।
+remove=हटाउनु | Remove the old paint. | पुरानो रङ हटाऊ। | We are going to *remove* the door. | हामी ढोका हटाउन लागेका छौं।
+q: भित्तामा पेच लगाउनु छ, पहिले के गर्ने?|Drill a hole.|Weld the pipe.|Dig here.
+q: नयाँ पङ्खा आयो, छतमा झुन्ड्याउने।|Install the fan.|Remove the old paint.|Build a wall.
+
+# गोदाममा
+p: Have you + क्रिया-ed?
+e: "गरिसक्यौ?" भनेर सोध्न Have you पछि भइसकेको क्रिया राख्ने: scan → scanned, sort → sorted।
+scan=स्क्यान गर्नु | Scan the box. | box स्क्यान गर। | Have you *scanned* the parcel? | parcel स्क्यान गरिसक्यौ?
+sort=छुट्याउनु | Sort the parcels. | parcel छुट्याऊ। | Have you *sorted* the boxes? | box छुट्याइसक्यौ?
+stack=खप्ट्याउनु | Stack the boxes. | box खप्ट्याऊ। | Have you *stacked* the chairs? | कुर्सी खप्ट्याइसक्यौ?
+label=लेबल टाँस्नु | Label this box. | यो box मा लेबल टाँस। | Have you *labelled* everything? | सबैमा लेबल टाँसिसक्यौ?
+unload=(गाडीबाट) झार्नु | Unload the truck. | truck बाट सामान झार। | Have you *unloaded* the van? | van बाट सामान झारिसक्यौ?
+store=भण्डारमा राख्नु | Store it in the cold room. | यो cold room मा राख। | Have you *stored* the milk? | दूध भण्डारमा राखिसक्यौ?
+q: सामान बोकेको truck आइपुग्यो।|Unload the truck.|Label this box.|Stack the boxes.
+q: Box भित्र के छ बाहिरबाट थाहा हुँदैन।|Label this box.|Stack the boxes.|Unload the truck.
+
+# गाडी चलाउने
+p: Let me + क्रिया
+e: "म गर्छु है" वा "मलाई गर्न देऊ" भन्न Let me … भन्ने। सहयोग गर्न अघि सर्दा धेरै प्रयोग हुन्छ।
+park=गाडी रोकेर राख्नु | Park here. | यहाँ गाडी राख। | Let me *park* the car. | म गाडी राख्छु है।
+reverse=पछाडि लैजानु | Reverse slowly. | बिस्तारै पछाडि लैजाऊ। | Let me *reverse* the van. | म van पछाडि लैजान्छु है।
+slow down=गति घटाउनु | Slow down, please. | अलि बिस्तारै चलाऊ न। | Let me *slow down* a little. | म अलि बिस्तारै चलाउँछु है।
+speed up=गति बढाउनु | Speed up a little. | अलि छिटो चलाऊ। | Let me *speed up* now. | म अब छिटो चलाउँछु है।
+drop off=पुर्‍याइदिनु | Drop off the parcel. | parcel पुर्‍याइदेऊ। | Let me *drop off* the kids. | म बच्चाहरूलाई पुर्‍याइदिन्छु है।
+pick up=उठाउनु, लिन जानु | Pick up the phone. | phone उठाऊ। | Let me *pick up* the bags. | म झोला उठाउँछु है।
+q: Driver ले धेरै छिटो चलायो, डर लाग्यो।|Slow down, please.|Speed up a little.|Park here.
+q: गाडी पछाडि लैजानु छ, तर पछाडि मान्छे छन्।|Reverse slowly.|Drop off the parcel.|Speed up a little.
+
+# Hotel र restaurant
+p: Would you like me to + क्रिया?
+e: "म गरिदिऊँ?" भनेर ग्राहकलाई सोध्न Would you like me to … ? भन्ने। सेवा दिने काममा यो सबैभन्दा विनम्र हो।
+clear=(टेबल) खाली गर्नु | Clear the table. | टेबल खाली गर। | Would you like me to *clear* the plates? | प्लेट उठाइदिऊँ?
+refill=फेरि भर्नु | Refill the glass. | गिलास फेरि भर। | Would you like me to *refill* your cup? | तपाईंको कप फेरि भरिदिऊँ?
+explain=बुझाउनु | Explain it again. | यो फेरि बुझाऊ। | Would you like me to *explain* the menu? | menu बुझाइदिऊँ?
+suggest=सुझाव दिनु | Suggest a good place. | राम्रो ठाउँ सुझाऊ। | Would you like me to *suggest* a dish? | एउटा परिकार सुझाइदिऊँ?
+reserve=(पहिल्यै) राखिदिनु | Reserve a seat. | एउटा सिट राखिदेऊ। | Would you like me to *reserve* a table? | एउटा टेबल राखिदिऊँ?
+guide=बाटो देखाउनु | Guide the guests. | पाहुनालाई बाटो देखाऊ। | Would you like me to *guide* you? | तपाईंलाई बाटो देखाइदिऊँ?
+q: ग्राहकको कप खाली भयो।|Would you like me to refill your cup?|Would you like me to explain the menu?|Would you like me to reserve a table?
+q: ग्राहकलाई के खाने भनेर दोधार भयो।|Would you like me to suggest a dish?|Would you like me to clear the plates?|Would you like me to guide you?
+
+# पैसा र बैंक
+p: How much did you + क्रिया?
+e: "कति गर्‍यौ?" भनेर पैसाबारे सोध्न How much did you … ? भन्ने। गन्न मिल्ने कुरामा How many हुन्छ।
+spend=खर्च गर्नु | Don't spend too much. | धेरै खर्च नगर। | How much did you *spend*? | कति खर्च गर्‍यौ?
+save=बचाउनु | Save some money. | अलि पैसा बचाऊ। | How much did you *save* this month? | यो महिना कति बचायौ?
+borrow=सापट लिनु | Don't borrow money. | पैसा सापट नलेऊ। | How much did you *borrow* from him? | उसबाट कति सापट लियौ?
+lend=सापट दिनु | Lend me your pen. | मलाई तिम्रो कलम सापट देऊ। | How much did you *lend* him? | उसलाई कति सापट दियौ?
+withdraw=(पैसा) झिक्नु | Withdraw the money. | पैसा झिक। | How much did you *withdraw*? | बैंकबाट कति झिक्यौ?
+deposit=(पैसा) जम्मा गर्नु | Deposit the cash. | cash जम्मा गर। | How much did you *deposit*? | बैंकमा कति जम्मा गर्‍यौ?
+q: साथी तलब आएकै दिन सबै पैसा सक्छ।|Save some money.|Withdraw the money.|Lend me your pen.
+q: तपाईंसँग कलम छैन, साथीसँग छ।|Lend me your pen.|Don't borrow money.|Deposit the cash.
+
+# Mobile र internet
+p: How do I + क्रिया?
+e: "कसरी गर्ने?" भनेर सोध्न How do I … ? भन्ने। नजानेको कुरा सिक्न यो एउटै ढाँचाले पुग्छ।
+download=डाउनलोड गर्नु | Download this app. | यो app डाउनलोड गर। | How do I *download* the form? | form कसरी डाउनलोड गर्ने?
+update=अपडेट गर्नु | Update your phone. | आफ्नो phone अपडेट गर। | How do I *update* this app? | यो app कसरी अपडेट गर्ने?
+delete=मेटाउनु | Delete the message. | message मेटाऊ। | How do I *delete* a photo? | photo कसरी मेटाउने?
+share=पठाउनु, बाँड्नु | Share the link. | link पठाऊ। | How do I *share* my location? | मेरो location कसरी पठाउने?
+charge=चार्ज गर्नु | Charge your phone. | आफ्नो phone चार्ज गर। | How do I *charge* the scooter? | scooter कसरी चार्ज गर्ने?
+log in=लगइन गर्नु | Log in again. | फेरि लगइन गर। | How do I *log in* here? | यहाँ कसरी लगइन गर्ने?
+q: साथीको phone को battery सकिन लाग्यो।|Charge your phone.|Delete the message.|Log in again.
+q: आफू कहाँ छु भनेर पठाउनु छ, तर तरिका थाहा छैन।|How do I share my location?|How do I delete a photo?|How do I log in here?
+
+# पढ्ने र सिक्ने
+p: I'm trying to + क्रिया
+e: "म कोसिस गर्दैछु" भन्न I'm trying to … भन्ने। पूरै नजाने पनि यसो भन्दा अरूले सहयोग गर्छन्।
+study=पढ्नु (पढाइ गर्नु) | Study for one hour. | एक घण्टा पढ। | I'm trying to *study* now. | म अहिले पढ्ने कोसिस गर्दैछु।
+practise=अभ्यास गर्नु | Practise every day. | हरेक दिन अभ्यास गर। | I'm trying to *practise* the song. | म गीत अभ्यास गर्ने कोसिस गर्दैछु।
+spell=हिज्जे भन्नु | Spell your name. | आफ्नो नामको हिज्जे भन। | I'm trying to *spell* this word. | म यो शब्दको हिज्जे मिलाउने कोसिस गर्दैछु।
+translate=अनुवाद गर्नु | Translate this sentence. | यो वाक्य अनुवाद गर। | I'm trying to *translate* the letter. | म चिठी अनुवाद गर्ने कोसिस गर्दैछु।
+pronounce=उच्चारण गर्नु | Pronounce it slowly. | यो बिस्तारै उच्चारण गर। | I'm trying to *pronounce* it correctly. | म यो सही उच्चारण गर्ने कोसिस गर्दैछु।
+improve=सुधार्नु | Improve your writing. | आफ्नो लेखाइ सुधार। | I'm trying to *improve* my English. | म मेरो English सुधार्ने कोसिस गर्दैछु।
+q: साथीको नाम कुन-कुन अक्षरले लेखिन्छ जान्नु छ।|Spell your name.|Study for one hour.|Improve your writing.
+q: साथीले सोध्यो: किन जहिले पनि English बोल्छौ?|I'm trying to improve my English.|I'm trying to translate the letter.|I'm trying to practise the song.
+
+# यात्रा
+p: When will you + क्रिया?
+e: "कहिले गर्छौ?" भनेर भविष्यको कुरा सोध्न When will you … ? भन्ने। जवाफ: Tomorrow. At six. Next week.
+travel=यात्रा गर्नु | Travel safely. | सुरक्षित यात्रा गर। | When will you *travel* again? | तिमी फेरि कहिले यात्रा गर्छौ?
+fly=उड्नु | Fly with us. | हामीसँग उड। | When will you *fly* home? | तिमी कहिले घर उड्छौ?
+arrive=आइपुग्नु | Arrive on time. | समयमै आइपुग। | When will you *arrive* here? | तिमी यहाँ कहिले आइपुग्छौ?
+visit=भेट्न जानु | Visit your parents. | आमाबुबालाई भेट्न जाऊ। | When will you *visit* us? | तिमी हामीलाई भेट्न कहिले आउँछौ?
+reach=पुग्नु | Reach the gate early. | gate मा चाँडै पुग। | When will you *reach* the office? | तिमी office कहिले पुग्छौ?
+land=(जहाज) ओर्लनु | We land at nine. | हामी नौ बजे ओर्लन्छौं। | When will you *land* in Doha? | तिमी Doha मा कहिले ओर्लन्छौ?
+q: साथी विदेश जान लाग्यो, airport मा बिदा गर्दै हुनुहुन्छ।|Travel safely.|Arrive on time.|Reach the gate early.
+q: साथी तपाईंकहाँ आउँदैछ, कति बेला पुग्छ सोध्ने।|When will you arrive here?|When will you fly home?|When will you travel again?
+
+# निर्णय र सहमति
+p: Who + बितेको क्रिया?
+e: "कसले गर्‍यो?" भनेर सोध्दा Who पछि सिधै बितेको क्रिया आउँछ, did चाहिँदैन: Who decided? Who did decide होइन।
+decide=निर्णय गर्नु | Decide now. | अहिले निर्णय गर। | Who *decided* this? | यो कसले निर्णय गर्‍यो?
+promise=वाचा गर्नु | Promise me. | मसँग वाचा गर। | Who *promised* you? | तिमीसँग कसले वाचा गर्‍यो?
+agree=सहमत हुनु | I agree with you. | म तिमीसँग सहमत छु। | Who *agreed* to this? | यसमा को सहमत भयो?
+refuse=नाइँ भन्नु | Refuse politely. | विनम्र भएर नाइँ भन। | Who *refused* to pay? | पैसा तिर्न कसले मानेन?
+complain=गुनासो गर्नु | Don't complain. | गुनासो नगर। | Who *complained* about the food? | खानाको गुनासो कसले गर्‍यो?
+accept=स्वीकार गर्नु | Accept the offer. | offer स्वीकार गर। | Who *accepted* the parcel? | parcel कसले बुझ्यो?
+q: साथी हरेक कुरामा कचकच गर्छ।|Don't complain.|Accept the offer.|Decide now.
+q: साथीले भनेको कुरा तपाईंलाई पनि ठीक लाग्यो।|I agree with you.|Promise me.|Refuse politely.
+
+# गाउँ र खेती
+p: We used to + क्रिया
+e: "हामी पहिले गर्थ्यौं" भन्न We used to … भन्ने। अहिले नगरिने पुरानो कुरा सुनाउन यो ढाँचा राम्रो हुन्छ।
+plant=रोप्नु | Plant a tree. | रूख रोप। | We used to *plant* rice. | हामी पहिले धान रोप्थ्यौं।
+water=पानी हाल्नु | Water the plants. | बोटमा पानी हाल। | We used to *water* the garden. | हामी पहिले बगैंचामा पानी हाल्थ्यौं।
+harvest=बाली भित्र्याउनु | Harvest the rice. | धान भित्र्याऊ। | We used to *harvest* maize. | हामी पहिले मकै भित्र्याउँथ्यौं।
+feed=खुवाउनु | Feed the dog. | कुकुरलाई खुवाऊ। | We used to *feed* the goats. | हामी पहिले बाख्रालाई खुवाउँथ्यौं।
+milk=दूध दुहुनु | Milk the cow. | गाई दुह। | We used to *milk* the buffalo. | हामी पहिले भैंसी दुहुन्थ्यौं।
+grow=उब्जाउनु, बढ्नु | Grow vegetables. | तरकारी उब्जाऊ। | We used to *grow* potatoes. | हामी पहिले आलु उब्जाउँथ्यौं।
+q: घाम चर्को छ, गमलाका फूल ओइलाए।|Water the plants.|Milk the cow.|Feed the dog.
+q: विदेशी साथीले सोध्यो: गाउँमा पहिले के खेती गर्थ्यौ?|We used to plant rice.|We used to feed the goats.|We used to milk the buffalo.
+
+# रोक्ने र सम्झाउने
+p: Stop + क्रिया-ing
+e: "गर्न छोड" भन्न Stop पछि ing भएको क्रिया राख्ने। Stop to fight होइन, Stop fighting.
+fight=झगडा गर्नु | Don't fight. | झगडा नगर। | Stop *fighting* now. | अब झगडा गर्न छोड।
+hit=हिर्काउनु | Don't hit him. | उसलाई नहिर्काऊ। | Stop *hitting* the door. | ढोका हिर्काउन छोड।
+tease=जिस्क्याउनु | Don't tease her. | उनलाई नजिस्क्याऊ। | Stop *teasing* your sister. | बहिनीलाई जिस्क्याउन छोड।
+bite=टोक्नु | Don't bite it. | यो नटोक। | Stop *biting* your nails. | नङ टोक्न छोड।
+scratch=कन्याउनु | Don't scratch it. | यो नकन्याऊ। | Stop *scratching* your arm. | पाखुरा कन्याउन छोड।
+waste=खेर फाल्नु | Don't waste food. | खाना खेर नफाल। | Stop *wasting* water. | पानी खेर फाल्न छोड।
+q: धारा खुलै छ, पानी बगिरहेको छ।|Stop wasting water.|Stop biting your nails.|Stop fighting now.
+q: साथीले आधा खाना फाल्न लाग्यो।|Don't waste food.|Don't fight.|Don't scratch it.
+
+# Office को काम
+p: Make sure you + क्रिया
+e: "गर्न नबिर्स" भनेर पक्का गराउन Make sure you … भन्ने। काम सुम्पिँदा सबैभन्दा धेरै सुनिन्छ।
+lock=ताल्चा लगाउनु | Lock the door. | ढोकामा ताल्चा लगाऊ। | Make sure you *lock* the office. | office मा ताल्चा लगाउन नबिर्स।
+follow=पालना गर्नु, पछ्याउनु | Follow the rules. | नियम पालना गर। | Make sure you *follow* the signs. | चिन्ह पछ्याउन नबिर्स।
+print=छाप्नु | Print this page. | यो पाना छाप। | Make sure you *print* two copies. | दुई प्रति छाप्न नबिर्स।
+submit=बुझाउनु | Submit the report. | रिपोर्ट बुझाऊ। | Make sure you *submit* it today. | यो आजै बुझाउन नबिर्स।
+inform=खबर गर्नु | Inform the manager. | manager लाई खबर गर। | Make sure you *inform* everyone. | सबैलाई खबर गर्न नबिर्स।
+attend=उपस्थित हुनु | Attend the meeting. | meeting मा उपस्थित होऊ। | Make sure you *attend* the training. | training मा उपस्थित हुन नबिर्स।
+q: सबै घर जाँदैछन्, office खाली हुँदैछ।|Make sure you lock the office.|Make sure you attend the training.|Make sure you print two copies.
+q: भोलि छुट्टी छ, तर धेरैलाई थाहा छैन।|Make sure you inform everyone.|Make sure you submit it today.|Make sure you follow the signs.
+
+# बिग्रियो भन्ने
+p: It keeps + क्रिया-ing
+e: "यस्तो भइरहन्छ" भनेर घरीघरी हुने समस्या बताउन It keeps पछि ing भएको क्रिया राख्ने। Machine वा phone बिग्रिँदा काम लाग्छ।
+leak=चुहिनु | Don't let it leak. | यो चुहिन नदेऊ। | It keeps *leaking*. | यो चुहिरहन्छ।
+ring=(घण्टी) बज्नु, बजाउनु | Ring the bell. | घण्टी बजाऊ। | It keeps *ringing*. | यो बजिरहन्छ।
+freeze=जम्नु, अड्किनु | Freeze the meat. | मासु जमाऊ। | It keeps *freezing*. | यो अड्किरहन्छ।
+shake=हल्लाउनु, हल्लिनु | Shake the bottle. | बोतल हल्लाऊ। | It keeps *shaking*. | यो हल्लिरहन्छ।
+slip=चिप्लिनु | Don't slip here. | यहाँ नचिप्लिऊ। | It keeps *slipping*. | यो चिप्लिरहन्छ।
+make noise=आवाज निकाल्नु | Don't make noise. | हल्ला नगर। | It keeps *making noise*. | यसले आवाज निकालिरहन्छ।
+q: Pipe बाट पानी थोपा-थोपा झर्छ, घरबेटीलाई भन्ने।|It keeps leaking.|It keeps ringing.|It keeps shaking.
+q: Computer चलाउँदा-चलाउँदै घरीघरी अड्किन्छ।|It keeps freezing.|It keeps slipping.|It keeps leaking.
+
+# अनुभव सुनाउने
+p: I have + क्रिया-ed
+e: "मैले गरेको छु" भनेर अनुभव सुनाउन I have पछि भइसकेको क्रिया राख्ने। Interview मा यही सोधिन्छ: lead → led, train → trained।
+manage=सम्हाल्नु, मिलाउनु | Manage your time. | आफ्नो समय मिलाऊ। | I have *managed* a shop. | मैले पसल सम्हालेको छु।
+lead=नेतृत्व गर्नु | Lead the team. | team को नेतृत्व गर। | I have *led* a small team. | मैले सानो team को नेतृत्व गरेको छु।
+train=तालिम दिनु | Train the new staff. | नयाँ कर्मचारीलाई तालिम देऊ। | I have *trained* ten people. | मैले दस जनालाई तालिम दिएको छु।
+solve=समाधान गर्नु | Solve the problem. | समस्या समाधान गर। | I have *solved* many problems. | मैले धेरै समस्या समाधान गरेको छु।
+handle=चलाउनु, सम्हाल्नु | Handle it carefully. | यो होसियारीसाथ चलाऊ। | I have *handled* angry customers. | मैले रिसाएका ग्राहक सम्हालेको छु।
+complete=पूरा गर्नु | Complete the form. | फारम पूरा गर। | I have *completed* my training. | मैले मेरो तालिम पूरा गरेको छु।
+q: Interview मा सोधियो: कहिल्यै team चलाउनुभएको छ?|I have led a small team.|I have completed my training.|I have handled angry customers.
+q: Box भित्र सिसाको सामान छ, साथीले बोक्दैछ।|Handle it carefully.|Lead the team.|Complete the form.
+
+# हार नमान्ने
+p: If you + क्रिया, …
+e: "गर्‍यौ भने" भन्न If you … भन्ने। if भएको भागमा क्रिया सादा रहन्छ, will अर्को भागमा मात्र आउँछ।
+believe=विश्वास गर्नु | Believe in yourself. | आफूमाथि विश्वास गर। | If you *believe* in yourself, you will win. | आफूमाथि विश्वास गर्‍यौ भने जित्छौ।
+continue=जारी राख्नु | Continue the work. | काम जारी राख। | If you *continue*, you will learn. | जारी राख्यौ भने सिक्छौ।
+win=जित्नु | Win the game. | खेल जित। | If you *win*, we will dance. | तिमीले जित्यौ भने हामी नाच्छौं।
+fail=असफल हुनु | Don't be afraid to fail. | असफल हुन नडराऊ। | If you *fail*, try again. | असफल भयौ भने फेरि प्रयास गर।
+dream=सपना देख्नु | Dream big. | ठूलो सपना देख। | If you *dream* big, work hard. | ठूलो सपना देख्छौ भने मेहनत गर।
+celebrate=खुसी मनाउनु | Celebrate with us. | हामीसँग खुसी मनाऊ। | If you pass, we will *celebrate*. | तिमी पास भयौ भने हामी खुसी मनाउँछौं।
+q: साथी interview अघि डराइरहेको छ।|Believe in yourself.|Win the game.|Continue the work.
+q: साथी एक पटक fail भयो, दुःखी छ।|If you fail, try again.|If you win, we will dance.|If you pass, we will celebrate.
