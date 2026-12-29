@@ -6,6 +6,8 @@
 - हिन्दी: https://milan3212.github.io/365-english/hi/
 - Learn Hindi in English: https://milan3212.github.io/365-english/learn-hindi/
 
+सबै एउटै app हो। सुरुमा भाषा छान्ने पाना आउँछ (`app/start.js`), र छानेको course `c/ne-en`, `c/en-hi` वा `c/hi-en` बाट त्यही page मा खुल्छ। माथिको बटनबाट जहिले पनि फेर्न मिल्छ। `/hi/` र `/learn-hindi/` त्यही app का सिधा ढोका हुन्, Google बाट आउनेका लागि।
+
 ## पाठ थप्ने वा सच्याउने
 
 सबै पाठ `content/` भित्रका text file मा छन्। file सच्याएर save (commit) गरेपछि website 2 मिनेटजतिमा आफैं फेरिन्छ। कुनै line बिग्रियो भने पुरानो website जस्ताको तस्तै रहन्छ, र Actions tab मा के मिलेन लेखिएर आउँछ।

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>365 दिन English Challenge</title>
-<meta name="claude:search" content="A 365-day English course for Nepali speakers, from beginner to advanced (A1 to C1), drawn as a climb from Lukla to the top of Everest. It opens with everyday talk from waking up to bedtime, each lesson ending in a spoken conversation, then 240 verbs, used in commands and requests such as asking someone to come or to bring water. Each day after that is a guided lesson in four steps: a rule, five words, sentences with audio and tap-to-answer practice (typing is optional); there are weekly exams, readings, a level test, timed say-it-aloud repetition, a word list and an AI tutor. Similar to Duolingo.">
+<meta name="claude:search" content="A daily spoken-language course in one app: the reader first picks a card, Nepali to English, English to Hindi or Hindi to English, and can switch at any time. Lessons start with everyday talk from waking up to bedtime, each ending in a spoken conversation, then 240 verbs, then English grammar days from A1 to C1. Every item is heard and said three times and recalled against a clock. Progress is drawn as a climb from Lukla to the top of Everest.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@500;700;800&family=Mukta:wght@400;600;700&display=swap">
 <style>
@@ -12,6 +12,7 @@
 --ok:light-dark(#dcf4e1,#12402a);--okink:light-dark(#14602d,#98e6b0);--no:light-dark(#fde2e6,#4d1628);--noink:light-dark(#a01029,#ffadba);
 --disp:"Anek Devanagari","Noto Sans Devanagari",sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{--op:"खोल्ने";--cl:"लुकाउने"}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Mukta,"Noto Sans Devanagari",sans-serif;overflow-x:clip;padding-top:env(safe-area-inset-top,0px);padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
@@ -35,7 +36,7 @@ textarea{resize:vertical;min-height:170px;display:block}
 <style>
 claude-header{display:flex;align-items:center;gap:14px;min-height:44px;padding:4px max(16px,env(safe-area-inset-left,0px));font-size:15px;--claude-color:var(--ink)}
 claude-header b{padding-top:4px;font:700 18px/1.3 var(--disp);margin-right:auto;white-space:nowrap}
-#lg{color:var(--sky);font-weight:700;text-decoration:none;border:2px solid var(--line);border-radius:12px;padding:5px 12px;white-space:nowrap}claude-header span{white-space:nowrap;color:var(--mute)}claude-header span strong{color:var(--ink)}
+#cs{color:var(--sky);font-weight:700;border:2px solid var(--line);border-radius:12px;padding:3px 12px;min-height:40px;white-space:nowrap}#cs::after{content:"";display:inline-block;margin-left:9px;border:5px solid transparent;border-top-color:currentColor;translate:0 3px}@media(max-width:560px){claude-header b{display:none}#cs{margin-right:auto}.foc claude-header b{display:block}}claude-header span{white-space:nowrap;color:var(--mute)}claude-header span strong{color:var(--ink)}
 nav{position:fixed;inset:auto 0 0;z-index:9;display:grid;grid-template-columns:repeat(4,1fr);background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
 nav button{display:grid;justify-items:center;gap:1px;padding:8px 2px 6px;font-size:15px;line-height:1.3;color:var(--mute);position:relative}
 nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
@@ -43,14 +44,14 @@ nav [aria-current=page]{color:var(--redink);font-weight:700}
 nav i{position:absolute;top:5px;left:calc(50% + 7px);background:var(--red);color:#fff;font:700 13px/18px Mukta,sans-serif;min-width:18px;padding:0 4px;border-radius:9px}
 @media(min-width:760px){body{padding-bottom:0}nav{position:sticky;top:0;inset-inline:0;bottom:auto;display:flex;gap:6px;border:0;border-bottom:1px solid var(--line);padding:0 12px}
 nav button{display:flex;align-items:center;gap:8px;padding:8px 12px;font-size:16px}nav i{position:static}nav [aria-current=page]{box-shadow:inset 0 -3px var(--red)}}
-.foc nav,.foc #lg{display:none}.foc{padding-bottom:env(safe-area-inset-bottom,0px)}
+.foc nav,.foc #cs{display:none}.foc{padding-bottom:env(safe-area-inset-bottom,0px)}
 </style>
-<claude-header><b>365 दिन English</b><span id="hs"></span><span id="hx"></span><a id="lg" hidden></a></claude-header>
-<nav aria-label="मुख्य">
-<button data-a="tab" data-p="today"><svg viewBox="0 0 24 24"><path d="M2 20 9 7l4 7 3-5 6 11z"/></svg>आज</button>
-<button data-a="tab" data-p="path"><svg viewBox="0 0 24 24"><path d="M5 20c0-5 12-3 12-8S7 8 9 3M5 20h.01M9 3h5v4H9"/></svg>पाठ</button>
-<button data-a="tab" data-p="practice"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H11l-5 4v-4H4zM8 9h8M8 12h5"/></svg>अभ्यास<i id="nd" hidden></i></button>
-<button data-a="tab" data-p="stats"><svg viewBox="0 0 24 24"><path d="M5 20v-6M12 20V5M19 20v-9"/></svg>प्रगति</button>
+<claude-header><b data-t>365 दिन English</b><button id="cs" hidden></button><span id="hs"></span><span id="hx"></span></claude-header>
+<nav data-l aria-label="मुख्य">
+<button data-a="tab" data-p="today"><svg viewBox="0 0 24 24"><path d="M2 20 9 7l4 7 3-5 6 11z"/></svg><span data-t>आज</span></button>
+<button data-a="tab" data-p="path"><svg viewBox="0 0 24 24"><path d="M5 20c0-5 12-3 12-8S7 8 9 3M5 20h.01M9 3h5v4H9"/></svg><span data-t>पाठ</span></button>
+<button data-a="tab" data-p="practice"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H11l-5 4v-4H4zM8 9h8M8 12h5"/></svg><span data-t>अभ्यास</span><i id="nd" hidden></i></button>
+<button data-a="tab" data-p="stats"><svg viewBox="0 0 24 24"><path d="M5 20v-6M12 20V5M19 20v-9"/></svg><span data-t>प्रगति</span></button>
 </nav>
 
 <style>
@@ -65,7 +66,7 @@ nav button{display:flex;align-items:center;gap:8px;padding:8px 12px;font-size:16
 @media(min-width:760px){#hero .tx{flex:none;padding:14px 5vw 0}#hero .cta{padding:18px 5vw;flex:1}#hero .go,.ghost{width:auto;padding-inline:32px}#hero.new>svg.pic{height:100%}}
 </style>
 <section id="hero">
-<svg class="pic" viewBox="0 0 1200 620" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Lukla देखि Everest को टुप्पोसम्मको बाटो र तपाईं अहिले पुगेको ठाउँ">
+<svg class="pic" viewBox="0 0 1200 620" preserveAspectRatio="xMidYMax slice" role="img" data-l aria-label="Lukla देखि Everest को टुप्पोसम्मको बाटो र तपाईं अहिले पुगेको ठाउँ">
 <defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="var(--s1)"/><stop offset=".42" stop-color="var(--s2)"/><stop offset=".78" stop-color="var(--s3)"/></linearGradient></defs>
 <rect y="-600" width="1200" height="1220" fill="var(--s1)"/><rect width="1200" height="620" fill="url(#g)"/>
 <path fill="var(--m2)" opacity=".55" d="M0 430 90 400l70 25 90-55 80 40 90-35 100 50h360l90-60 80 30 80-45 90 50 80-20v240H0z"/>
@@ -83,7 +84,7 @@ nav button{display:flex;align-items:center;gap:8px;padding:8px 12px;font-size:16
 </svg>
 <svg class="lung" aria-hidden="true"><defs><pattern id="lp" width="260" height="40" patternUnits="userSpaceOnUse"><path d="M0 3q130 22 260 0" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="1.5"/><path fill="#5b9bff" d="m10 5 34 5-3 20-33-5z"/><path fill="#fff" d="m60 11 35 3-2 20-34-3z"/><path fill="#e8304e" d="m111 14 36 0-1 21h-35z"/><path fill="#27a658" d="m164 14 35-3 1 20-34 3z"/><path fill="#f7ca1e" d="m215 10 34-6 3 21-34 5z"/></pattern></defs><rect width="100%" height="40" fill="url(#lp)"/></svg>
 <div class="tx"><div class="num" id="hd">365 दिन</div><h1 id="ht">English सिक्ने बाटो</h1><p id="hp">एकछिन पर्खनुहोस्…</p></div>
-<div class="cta"><button class="go" id="hb" data-a="lesson" data-p="0">सुरुदेखि सिक्ने</button><button class="ghost" id="hb2" data-a="place" hidden>मलाई अलि-अलि आउँछ, जाँच गर्ने</button></div>
+<div class="cta"><button class="go" id="hb" data-a="lesson" data-p="0">सुरुदेखि सिक्ने</button><button class="ghost" id="hb2" data-a="place" data-t hidden>मलाई अलि-अलि आउँछ, जाँच गर्ने</button></div>
 </section>
 
 <style>
@@ -138,7 +139,7 @@ details.wk{border-bottom:1px solid var(--line)}.wk summary{cursor:pointer;paddin
 .mrow{display:grid;grid-template-columns:104px minmax(0,1fr) 26px;gap:12px;align-items:center;width:100%;text-align:left;border-bottom:1px solid var(--line);padding:12px 0;color:var(--mute);line-height:1.45}.mrow small{font-size:15px}.mrow b{display:block;font-size:20px;color:var(--ink)}.mrow svg{width:26px;height:26px;fill:none;stroke:var(--sky);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.tile.w{grid-column:1/-1;background:var(--sky);color:var(--bg)}.tile.w span{color:inherit}.tile.w svg{stroke:currentColor}
 .sen{padding:16px 0;border-bottom:1px solid var(--line)}.q .sen .big{margin:0;font:600 21px/1.4 Mukta,sans-serif}
 .act{position:sticky;bottom:0;display:flex;gap:10px;background:var(--bg);padding:14px 0 calc(14px + env(safe-area-inset-bottom,0px));margin-top:10px}.act .go{flex:1}.act .alt{flex:none}
-details.lv>summary{list-style:none;cursor:pointer;margin:14px 0 4px}details.lv>summary::-webkit-details-marker{display:none}details.lv[open]{padding-bottom:16px}details.lv>summary{position:relative;padding-right:90px}details.lv>summary::after{content:"खोल्ने";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-weight:700}details.lv[open]>summary::after{content:"लुकाउने"}
+details.lv>summary{list-style:none;cursor:pointer;margin:14px 0 4px}details.lv>summary::-webkit-details-marker{display:none}details.lv[open]{padding-bottom:16px}details.lv>summary{position:relative;padding-right:90px}details.lv>summary::after{content:var(--op);position:absolute;right:20px;top:50%;transform:translateY(-50%);font-weight:700}details.lv[open]>summary::after{content:var(--cl)}
 .hub{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}@media(min-width:700px){.hub{grid-template-columns:repeat(3,1fr)}}.tile{text-align:left;background:var(--tint);border-radius:18px;padding:18px 16px;line-height:1.35;display:flex;flex-direction:column}.tile svg{width:36px;height:36px;fill:none;stroke:var(--redink);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:12px}.tile b{font-size:19px}.tile span{color:var(--mute);font-size:15px;margin-top:4px}
 .ai small{display:block;font-size:15px;color:var(--mute);margin-top:4px}.ideas{display:grid;gap:8px;justify-items:end}.ideas .alt{text-align:left;background:none;border:2px solid var(--line)}
 .dv{display:block;font:500 17px/1.5 Mukta,"Noto Sans Devanagari",sans-serif;color:var(--mute);margin:2px 0}.huge .dv{font-size:22px}.opt .dv,.fb .dv,.cm .dv,.pl .dv{color:inherit}.mrow .dv{margin:0}
@@ -146,8 +147,12 @@ details.lv>summary{list-style:none;cursor:pointer;margin:14px 0 4px}details.lv>s
 .dots::after{content:"";animation:d 1.2s steps(4) infinite}@keyframes d{0%{content:""}25%{content:"."}50%{content:".."}75%{content:"..."}}
 </style>
 <main class="wrap" id="v"></main>
-<script src="lessons.js"></script>
-<script src="verbs.js"></script>
-<script src="app.js"></script>
+<style>
+#pick{border:0;padding:0;margin:auto;width:min(560px,100vw);max-width:none;max-height:100dvh;background:var(--bg);color:var(--ink);border-radius:24px}#pick::backdrop{background:#0c1a4ae6}@media(max-width:600px){#pick{width:100vw;height:100dvh;border-radius:0}}
+#pick>div{padding:max(28px,env(safe-area-inset-top,0px)) 20px 28px;display:grid;gap:14px;align-content:center;min-height:100%}#pick h2{font-size:34px;margin:0}#ph:focus{outline:0}#pick p{margin:-6px 0 10px;font-size:19px;color:var(--mute)}#pc{display:grid;gap:14px}
+#pc button{background:var(--k);color:#fff;border-radius:20px;padding:20px 22px;text-align:left;line-height:1.35}#pc b{display:block;font:800 clamp(27px,8vw,36px)/1.25 var(--disp)}#pc i{font-style:normal;opacity:.75}#pc span{font-size:18px}#pc [aria-current]{outline:4px solid var(--sky);outline-offset:3px}#pick.w #pc{opacity:.5;pointer-events:none}#px{justify-self:start;font-size:18px}#pe{color:var(--noink)!important}
+</style>
+<dialog id="pick" aria-labelledby="ph"><div><h2 id="ph" tabindex="-1">भाषा छान्नुहोस्</h2><p>Choose your language · भाषा चुनिए</p><div id="pc"></div><p id="pe" hidden>खुलेन, फेरि थिच्नुहोस् · Could not load, tap again</p><button class="lnk" id="px" hidden>✕ Close</button></div></dialog>
+<script src="start.js"></script>
 </body>
 </html>

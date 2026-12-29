@@ -1,7 +1,8 @@
 {
-const SITE = !!window.SITE; // true on the public website: no Claude there, so no AI parts, and the course ends at the last written day
+const CID = window.CID, SITE = !!window.SITE || CID !== 'ne-en', AC = new AbortController(), on = (e, f, t = document) => t.addEventListener(e, f, { signal: AC.signal }); let gone = false; // CID: the course picked in start.js
+// SITE: true on the public website: no Claude there, so no AI parts, and the course ends at the last written day
 const END = SITE ? DAYS.length : 365;
-const HC = window.COURSE === 'hi'; // the "Learn Hindi" course: Hindi written in English letters, DV holds the same sentence in Hindi script for the eye and the voice
+const HC = CID === 'en-hi'; // the "Learn Hindi" course: Hindi written in English letters, DV holds the same sentence in Hindi script for the eye and the voice
 const dv = t => DV[t] ? `<small class="dv" lang="hi">${DV[t]}</small>` : '';
 // ---------- course data ----------
 const PL = [ // camps on the climb: first day index, place, metres, level, Nepali description
@@ -79,7 +80,7 @@ const KEY = HC ? 'p365h' : 'p365', AIK = 'p365ai';
 const blank = () => ({ era: 0, day: 0, weeks: 0, lf: 0, log: {}, r: {}, k: {}, m: [], st: {}, done: {}, goal: 30, kr: 0, ts: 0 });
 let P = Object.assign(blank(), ls.get(KEY)), AI = ls.get(AIK) || {};
 if (P.week && !P.weeks) P.weeks = 1;
-let REF = null, UREF = null, where = 'local', wt = 0, writing = false;
+let off = null, REF = null, UREF = null, where = 'local', wt = 0, writing = false;
 function merge(a, b) { // joins two copies of the progress without losing either one's work
   b = Object.assign(blank(), b); if ((a.era || 0) !== (b.era || 0)) return (a.era || 0) > (b.era || 0) ? a : b;
   const [n, o] = a.ts >= b.ts ? [a, b] : [b, a], r = { ...o.r }, log = { ...o.log }, k = { ...o.k }, st = { ...o.st }, done = { ...o.done };
@@ -133,7 +134,7 @@ function local(t, slow) {
 }
 const spell = (t, slow) => 700 + t.length * 65 * (slow ? 1.5 : 1); // about how long a sentence takes to say, ms
 function say(t, slow, long) { // short items use the browser's own voice (instant); long texts use Claude's voice where offered
-  if (TT && !ttOff && (long || !enVoice())) { window.speechSynthesis?.cancel(); TT.speak(t, { language: 'en', rate: slow ? .7 : .95 }).catch(e => { if (e.code === 'not_granted') ttOff = true; else if (['rate_limited', 'unavailable', 'upstream_error'].includes(e.code)) local(t, slow) }) }
+  if (TT && !ttOff && (long || !enVoice())) { window.speechSynthesis?.cancel(); TT.speak(DV[t] || t, { language: HC ? 'hi' : 'en', rate: slow ? .7 : .95 }).catch(e => { if (e.code === 'not_granted') ttOff = true; else if (['rate_limited', 'unavailable', 'upstream_error'].includes(e.code)) local(t, slow) }) }
   else { TT?.active?.() && TT.stop().catch(() => {}); local(t, slow) }
 }
 const hush = () => { clearTimeout(vt); window.speechSynthesis?.cancel(); TT?.active?.() && TT.stop().catch(() => {}) };
@@ -292,7 +293,7 @@ function hero() {
   if (fin && P.lk) $('#hd').textContent = P.lk === 'd' ? `Day ${n}` : vnm(P.lk === 'f' ? LX + lf() - 1 : kr() - 1); // the lesson finished last
   if (oldFirst()) $('#ht').textContent = 'पहिले पुराना कुरा फेरि भनौं';
   const [lb, ac, p] = nextStep(), b = $('#hb'); b.textContent = fresh ? 'सुरुदेखि सिक्ने' : lb; b.dataset.a = ac; b.dataset.p = p;
-  $('#hb2').hidden = !fresh || !END; const lg = $('#lg'); if (lg && window.ALT) { lg.hidden = xpAll() > 0; lg.href = ALT[0][0]; lg.textContent = ALT[0][1] } $('#hero').classList.toggle('new', fresh);
+  $('#hb2').hidden = !fresh || !END; $('#hero').classList.toggle('new', fresh);
 }
 const myLevel = () => LVS[Math.min(band(Math.min(P.day, END - 1)), 3)];
 const X = {
@@ -440,7 +441,7 @@ const X = {
     <h2>कति सही हुन्छ</h2>${Object.keys(K).filter(k => END || k !== 'g').map(k => { const [r, t] = P.k[k] || [0, 0]; return `<div class="sk"><span>${K[k]}</span><div class="bar"><i style="width:${t ? r / t * 100 : 0}%;background:var(--sky)"></i></div><b>${t ? Math.round(r / t * 100) + '%' : '–'}</b></div>` }).join('')}</section>
     <section>${!END ? '' : `<h2>प्रश्नको तरिका</h2><div class="row">${pick('mode', 1, easy(), 'सजिलो: थिचेर')}${pick('mode', 0, !easy(), 'गाह्रो: type गरेर')}</div><p class="mute small" style="margin-top:8px">${easy() ? 'उत्तर छानेर वा शब्द मिलाएर दिने। गल्ती भएको प्रश्न फेरि आउँछ।' : 'वाक्य आफैं type गर्ने। पास हुन 80% चाहिन्छ।'}</p>`}
     <h2>दिनको लक्ष्य</h2><div class="row">${[15, 30, 60, 100].map(g => pick('goal', g, P.goal === g, g + ' अंक')).join('')}</div>
-    ${window.ALT ? `<h2>भाषा</h2><p>यही course अर्को भाषाबाट पनि सिक्न मिल्छ। प्रगति हराउँदैन।</p><div class="row">${ALT.map(a => `<a class="alt" style="color:inherit;text-decoration:none" href="${a[0]}">${a[1]}</a>`).join('')}</div>` : ''}
+    <h2>भाषा</h2><p>यही app मा अर्को भाषा पनि सिक्न मिल्छ। प्रगति हराउँदैन।</p><button class="alt" data-a="lang">भाषा फेर्ने</button>
     ${!END ? '' : '<h2>तह जाँच</h2><p>पाठ धेरै सजिलो लाग्यो भने test दिएर अगाडि बढ्नुहोस्।</p><button class="alt" data-a="place">Level test दिने</button>'}
     <h2>Save</h2><p>${where === 'acct' ? 'प्रगति तपाईंको Claude account मा save हुँदैछ।' : 'प्रगति यही phone वा computer को browser मा save हुन्छ।'}</p>${S.rs ? `<p><b>सबै दिन, अंक र शब्द हट्छन्। फर्काउन मिल्दैन।</b></p><div class="row"><button class="go" data-a="reset2">हो, सबै हटाउने</button><button class="alt" data-a="reset0">रद्द गर्ने</button></div>` : '<button class="lnk" data-a="reset1" style="color:var(--redink)">सुरुबाट फेरि थाल्ने</button>'}</section></div>
     <p class="mute small" style="margin-top:24px" ${END ? '' : 'hidden'}>तह CEFR (A1–C1) मा आधारित अनुमान हो, आधिकारिक प्रमाणपत्र होइन।</p>`;
@@ -482,6 +483,7 @@ function askV() {
 
 // ---------- drawing ----------
 function render(keep) {
+  if (gone) return;
   const y = scrollY; $('#hero').hidden = S.v !== 'today'; V.innerHTML = X[S.v]();
   const tab = { lesson: 'path', verb: 'path', conv: 'path', convs: 'practice', mach: 'practice', drill: '', drillend: '', story: 'path', run: '', result: '', review: 'practice', tutor: 'practice', dict: 'practice' }[S.v] ?? S.v;
   document.body.classList.toggle('foc', ['lesson', 'verb', 'conv', 'drill', 'drillend', 'run', 'result', 'story'].includes(S.v)); // one thing on screen: no tab bar
@@ -519,7 +521,7 @@ function finish() {
 
 // ---------- actions ----------
 const A = {
-  tab: p => go(p), view: p => go(p), open: p => go('tutor', { tab: p }),
+  lang: () => window.PICK?.(), tab: p => go(p), view: p => go(p), open: p => go('tutor', { tab: p }),
   lesson: n => go('lesson', { n: +n, said: {}, step: 0 }),
   verb: n => go('verb', { n: +n, step: 0 }), krx: n => { n = +n; start('kr', n, buildKr(n), vnm(n)) },
   conv: (n, cv) => { go('conv', { n: +n, ph: 0, li: 0, sv: 0, cv }); A.cvall() }, cvl: n => A.conv(n, 1),
@@ -628,26 +630,29 @@ const F = {
   }
 };
 
-document.addEventListener('click', e => { const b = e.target.closest('[data-a]'); if (b && !b.disabled) A[b.dataset.a]?.(b.dataset.p, b) });
-document.addEventListener('submit', e => { e.preventDefault(); F[e.target.dataset.f]?.() });
-document.addEventListener('input', e => {
+on('click', e => { const b = e.target.closest('[data-a]'); if (b && !b.disabled) A[b.dataset.a]?.(b.dataset.p, b) });
+on('submit', e => { e.preventDefault(); F[e.target.dataset.f]?.() });
+on('input', e => {
   const t = e.target, v = t.value;
   if (t.id === 'an') S.dr = v; else if (t.id === 'ci') S.ci = v; else if (t.id === 'qx') S.q.x = v;
   else if (t.id === 'wx') { S.wr.x = v; const n = v.trim() ? v.trim().split(/\s+/).length : 0; $('#wc').textContent = `${n} शब्द, ${WRI[S.wr.i][3]} जति लेख्नुहोस्`; const b = $('#wb'); if (b) b.disabled = !(aiOK() && n > 4) }
   else if (t.id === 'dq') { S.dq = v; $('#dic').innerHTML = dic() }
 });
-document.addEventListener('change', e => { const t = e.target; if (t.id === 'dl') { S.dl = t.value; $('#dic').innerHTML = dic() } if (t.id === 'wi') { S.wr = { i: +t.value, x: S.wr.x }; render(true) } });
-document.addEventListener('keydown', e => { if (S.v === 'run' && !e.metaKey && !e.ctrlKey && !e.altKey && /^[1-4]$/.test(e.key) && e.target.tagName !== 'INPUT') { const q = S.x.Q[S.x.i]; if (q.k === 'mc' && q.ok == null && q.o[e.key - 1] != null) answer(q.o[e.key - 1]) } });
+on('change', e => { const t = e.target; if (t.id === 'dl') { S.dl = t.value; $('#dic').innerHTML = dic() } if (t.id === 'wi') { S.wr = { i: +t.value, x: S.wr.x }; render(true) } });
+on('keydown', e => { if (S.v === 'run' && !e.metaKey && !e.ctrlKey && !e.altKey && /^[1-4]$/.test(e.key) && e.target.tagName !== 'INPUT') { const q = S.x.Q[S.x.i]; if (q.k === 'mc' && q.ok == null && q.o[e.key - 1] != null) answer(q.o[e.key - 1]) } });
 function deep() { const m = /^(dincharya|kriya|day|katha)-(\d+)$/.exec(location.hash.slice(1)), n = m && m[2] - 1; if (!m) return; if (m[1] === 'dincharya' && LIFE[n]) A.verb(LX + n); if (m[1] === 'kriya' && VERBS[n]) A.verb(n); if (m[1] === 'day' && getDay(n)) A.lesson(n); if (m[1] === 'katha' && STORIES[n]) A.story(n); return true }
-addEventListener('hashchange', () => { if (live) { live = false; return } if (deep()) return; const h = location.hash.slice(1); if (TABS.includes(h) && h !== S.v) go(h) });
+on('hashchange', () => { if (live) { live = false; return } if (deep()) return; const h = location.hash.slice(1); if (TABS.includes(h) && h !== S.v) go(h) }, window);
 
 // ---------- boot ----------
 function boot(d) {
+  if (gone) return; if (d && d.c !== CID) d = null;
   if (d?.S && X[d.S.v] && (d.S.v !== 'drill' || d.S.g?.Q)) S = { ...d.S, busy: false }; else { const h = location.hash.slice(1); if (TABS.includes(h)) S.v = h }
   render(); if (S.v === 'drill') play(); if (!d?.S) deep();
 }
-window.claude?.hot?.snapshot?.(() => ({ S: JSON.parse(JSON.stringify(S)) }));
-render(); if (window.claude?.hot?.ready) window.claude.hot.ready(boot); else boot(window.claude?.hot?.data);
+window.claude?.hot?.snapshot?.(() => ({ c: CID, S: JSON.parse(JSON.stringify(S)) }));
+const again = window.RAN; window.RAN = 1; // a course opened later on the same page starts fresh
+render(); if (!again && window.claude?.hot?.ready) window.claude.hot.ready(boot); else boot(again ? null : window.claude?.hot?.data);
+window.STOP = () => { gone = true; mic = null; AC.abort(); stopT(); hush(); ctl?.abort(); clearTimeout(wt); if (REF && wt) push(); off?.() }; // called before another course takes over the page
 
 const use = n => window.claude?.use ? window.claude.use(n).catch(() => null) : Promise.resolve(null);
 const soft = () => { if (S.v !== 'run' && S.v !== 'drill' && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName)) render(true) };
@@ -655,9 +660,9 @@ use('sample').then(s => { if (s) { AS = s; soft() } });
 use('tts').then(t => { TT = t });
 use('dictation').then(d => { if (!d) return; D = d; d.onPartial(({ text }) => micPaint((heard + ' ' + text).trim())); d.onFinal(({ text }) => { heard = (heard + ' ' + text).trim(); micPaint(heard); if (mic && mic !== 'chat') d.stop().catch(() => {}) }); d.onState(({ state }) => { if (state === 'idle' && mic) micEnd(mic) }); soft() });
 Promise.all([use('db'), use('user')]).then(async ([db, user]) => {
-  if (!db || !user) return; const id = await user.id(); if (!id) return;
-  UREF = db.collection('data/users/' + id); const ref = db.doc('data/users/' + id + '/progress');
-  ref.onSnapshot(s => { // the saved copy is joined with this browser's before anything is written
+  if (!db || !user) return; const id = await user.id(); if (!id || gone) return;
+  UREF = db.collection('data/users/' + id); const ref = db.doc('data/users/' + id + (HC ? '/progressh' : '/progress'));
+  off = ref.onSnapshot(s => { if (gone) return; // the saved copy is joined with this browser's before anything is written
     if (s.metadata?.fromCache && !s.exists) return; const first = !REF; let grew = first;
     if (s.exists) { const m = merge(P, JSON.parse(s.data().j)); grew = first || m.day !== P.day || m.kr !== P.kr || m.lf !== P.lf || xpOf(m) !== xpAll(); m.ts = Math.max(P.ts, m.ts); P = m; ls.set(KEY, P); where = 'acct' }
     if (!s.metadata?.fromCache) { REF = ref; if (first && (!s.exists ? P.ts : P.ts > (s.data().ts || 0))) push(); where = 'acct' } if (grew) soft();

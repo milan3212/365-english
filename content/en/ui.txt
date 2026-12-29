@@ -164,8 +164,9 @@ English वा नेपालीमा लेख्नुहोस् => Type i
 पछिल्ला 14 दिनको अंक => Points in the last 14 days
 कति सही हुन्छ => How often you are right
 दिनको लक्ष्य => Daily goal
-भाषा => Other courses
-यही course अर्को भाषाबाट पनि सिक्न मिल्छ। प्रगति हराउँदैन। => The same site also teaches English from Nepali and Hindi. Your progress here is kept.
+भाषा => Language
+यही app मा अर्को भाषा पनि सिक्न मिल्छ। प्रगति हराउँदैन। => You can learn another language in this same app. Your progress is kept.
+भाषा फेर्ने => Change language
 प्रगति यही phone वा computer को browser मा save हुन्छ। => Your progress is saved in this browser on this phone or computer.
 सबै दिन, अंक र शब्द हट्छन्। फर्काउन मिल्दैन। => All days, points and phrases will be removed. This can't be undone.
 हो, सबै हटाउने => Yes, remove everything
@@ -455,3 +456,6 @@ English शब्द नेपाली अर्थसहित, A देखि
 ~ यो पाना भेटिएन
 ~ ठेगाना फेरिएको हुन सक्छ।
 ~ सुरुको पानामा जाने
+~ भाषा छान्नुहोस्
+~ Choose your language · भाषा चुनिए
+~ खुलेन, फेरि थिच्नुहोस् · Could not load, tap again
