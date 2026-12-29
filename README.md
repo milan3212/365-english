@@ -9,6 +9,8 @@
 
 सबै पाठ `content/` भित्रका text file मा छन्। file सच्याएर save (commit) गरेपछि website 2 मिनेटजतिमा आफैं फेरिन्छ। कुनै line बिग्रियो भने पुरानो website जस्ताको तस्तै रहन्छ, र Actions tab मा के मिलेन लेखिएर आउँछ।
 
+GitHub मै सच्याउन: माथि `content` folder खोल्ने → file छान्ने → पेन्सिल (Edit) → सच्याउने → **Commit changes**। **Actions** मा हरियो आए भयो, रातो आए भित्र कुन line मिलेन लेखिएको हुन्छ।
+
 | नेपाली | हिन्दी | के छ |
 |---|---|---|
 | `content/daily.txt` | `content/hi/daily.txt` | दिनचर्या: उठेदेखि सुत्दासम्मका वाक्य र कुराकानी |
