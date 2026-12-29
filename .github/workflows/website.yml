@@ -1,28 +1,32 @@
+# Every change on main makes the pages again and puts them on the gh-pages branch, which GitHub Pages serves
 name: Website update
 on:
   push:
     branches: [main]
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
   pages: write
-  id-token: write
 concurrency:
-  group: pages
+  group: website
   cancel-in-progress: true
 jobs:
   website:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v6
       - name: Make the pages from content/
         run: node build.mjs
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v4
-        with:
-          path: docs
-      - id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Put them online
+        run: |
+          cd docs
+          git init -q -b gh-pages
+          git config user.name "website"
+          git config user.email "website@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Website from ${GITHUB_SHA::7}"
+          git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}" gh-pages
+          # a push by this token does not start a Pages build by itself, so ask for one
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds"
