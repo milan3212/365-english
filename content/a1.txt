@@ -1,0 +1,293 @@
+# I am / You are
+n: I am / you are / he is
+r: I सँग am, he/she/it सँग is, you/we/they सँग are आउँछ। नेपालीमा "म खुसी" मात्र भन्दा पनि बुझिन्छ, तर English मा am/is/are छुटाउन मिल्दैन।
+x: I happy. | I am happy.
+v: ready=तयार; friend=साथी; tired=थाकेको; teacher=शिक्षक; together=सँगै
+s: I am from Nepal. | म नेपालबाट हुँ।
+s: He is my friend. | ऊ मेरो साथी हो।
+s: We are ready. | हामी तयार छौं।
+s: She is a teacher. | उनी शिक्षिका हुन्।
+g: I ___ happy.|am|is|are|I सँग सधैं am।
+g: They ___ here.|are|is|am|They बहुवचन हो, त्यसैले are।
+g: She ___ busy.|is|are|am|he/she/it सँग is।
+g: My brother and I ___ tired.|are|am|is|My brother and I = we, त्यसैले are।
+
+# नकारात्मक र प्रश्न
+n: Negatives and questions with be
+r: नकारात्मकमा am/is/are पछि not राख्ने। प्रश्नमा am/is/are लाई वाक्यको अगाडि ल्याउने।
+x: You are ready? | Are you ready?
+v: busy=व्यस्त; cold=चिसो; bag=झोला; hungry=भोकाएको; student=विद्यार्थी
+s: I am not busy. | म व्यस्त छैन।
+s: Are you ready? | के तपाईं तयार हुनुहुन्छ?
+s: He is not here. | ऊ यहाँ छैन।
+s: Is this your bag? | के यो तपाईंको झोला हो?
+g: ___ you a student?|Are|Is|Am|you सँग Are।
+g: It ___ cold today.|is not|not is|are not|not सधैं is पछि आउँछ।
+g: ___ he at work?|Is|Are|Am|he सँग Is।
+g: They ___ hungry.|are not|not are|is not|they सँग are, अनि not।
+
+# This / That, a / an
+n: This, that, a and an
+r: नजिकको लागि this, टाढाको लागि that। बहुवचनमा these र those। a, e, i, o, u को आवाजबाट सुरु हुने शब्द अगाडि an।
+x: He is a honest man. | He is an honest man.
+v: apple=स्याउ; shop=पसल; hour=घण्टा; key=साँचो; umbrella=छाता
+s: This is a pen. | यो कलम हो।
+s: That is an apple. | त्यो स्याउ हो।
+s: This is my phone. | यो मेरो phone हो।
+s: That is a big shop. | त्यो ठूलो पसल हो।
+g: It is ___ orange.|an|a|are|orange स्वर आवाजबाट सुरु हुन्छ।
+g: She is ___ nurse.|a|an|are|nurse व्यञ्जन आवाजबाट सुरु हुन्छ।
+g: He waited ___ hour.|an|a|is|hour मा h सुनिँदैन, त्यसैले an।
+g: ___ are my keys.|These|This|That|keys बहुवचन हो, त्यसैले These।
+
+# Have / Has
+n: Have and has
+r: I/you/we/they सँग have, he/she/it सँग has। "मसँग छ" भन्न with me is होइन, I have भन्ने।
+x: With me is a car. | I have a car.
+v: job=जागिर; children=बच्चाहरू; question=प्रश्न; money=पैसा; meeting=बैठक
+s: I have a job. | मसँग जागिर छ।
+s: She has two children. | उनका दुई बच्चा छन्।
+s: We have time. | हामीसँग समय छ।
+s: He has a car. | ऊसँग car छ।
+g: He ___ a bike.|has|have|is|he सँग has।
+g: They ___ a house.|have|has|is|they सँग have।
+g: I ___ a question.|have|has|am|I सँग have।
+g: My sister ___ a meeting today.|has|have|are|My sister = she, त्यसैले has।
+
+# Simple present
+n: Simple present
+r: बानी वा सधैं हुने कुरा भन्न। he/she/it सँग verb मा s वा es थपिन्छ: work → works, go → goes।
+x: He work in a hotel. | He works in a hotel.
+v: work=काम गर्नु; drink=पिउनु; live=बस्नु; cook=खाना पकाउनु; every day=हरेक दिन
+s: I work in a shop. | म पसलमा काम गर्छु।
+s: He plays football. | ऊ football खेल्छ।
+s: She drinks tea. | उनी चिया पिउँछिन्।
+s: We live in Dubai. | हामी दुबईमा बस्छौं।
+g: She ___ to work by bus.|goes|go|going|she सँग go मा es थपिन्छ।
+g: They ___ rice every day.|eat|eats|eating|they सँग सादा verb।
+g: He ___ TV at night.|watches|watch|watchs|ch मा सकिने verb मा es।
+g: My parents ___ in Pokhara.|live|lives|living|parents बहुवचन हो।
+
+# Do / Does
+n: Do and does
+r: नकारात्मक र प्रश्नमा do/does लाग्छ। does आएपछि मुख्य verb मा s हुँदैन।
+x: He does not knows. | He does not know.
+v: smoke=चुरोट खानु; speak=बोल्नु; know=थाहा हुनु; drive=गाडी चलाउनु; understand=बुझ्नु
+s: I do not smoke. | म चुरोट खान्नँ।
+s: Do you speak English? | के तपाईं English बोल्नुहुन्छ?
+s: He does not know. | उसलाई थाहा छैन।
+s: Does she work here? | के उनी यहाँ काम गर्छिन्?
+g: ___ he drive?|Does|Do|Is|he सँग Does।
+g: I ___ like it.|do not|does not|am not|I सँग do not।
+g: She does not ___ coffee.|drink|drinks|drinking|does पछि सादा verb।
+g: ___ they understand you?|Do|Does|Are|they सँग Do।
+
+# Present continuous
+n: Present continuous
+r: अहिले भइरहेको कुरा: am/is/are + verb-ing। know, like, want जस्ता verb मा सामान्यतया -ing लगाइँदैन।
+x: I am knowing him. | I know him.
+v: learn=सिक्नु; wait=पर्खनु; now=अहिले; sleep=सुत्नु; rain=पानी पर्नु
+s: I am learning English. | म English सिक्दैछु।
+s: She is cooking. | उनी खाना पकाउँदैछिन्।
+s: They are waiting. | उनीहरू पर्खिरहेका छन्।
+s: What are you doing? | तपाईं के गर्दै हुनुहुन्छ?
+g: I am ___ now.|working|work|works|am पछि verb-ing।
+g: He ___ sleeping.|is|are|am|he सँग is।
+g: We are ___ lunch.|having|have|haves|are पछि verb-ing।
+g: Look! It ___ .|is raining|rains|rain|अहिले भइरहेको कुरा हो।
+
+# Was / Were
+n: Was and were
+r: बितेको कुरा: I/he/she/it सँग was, you/we/they सँग were।
+x: We was late. | We were late.
+v: yesterday=हिजो; late=ढिला; sick=बिरामी; happy=खुसी; last week=गत हप्ता
+s: I was at home. | म घरमा थिएँ।
+s: They were late. | उनीहरू ढिला थिए।
+s: She was happy. | उनी खुसी थिइन्।
+s: We were in Nepal. | हामी नेपालमा थियौं।
+g: He ___ sick yesterday.|was|were|are|he सँग was।
+g: We ___ busy last week.|were|was|are|we सँग were।
+g: ___ you there?|Were|Was|Did|you सँग Were; यहाँ अर्को verb छैन, त्यसैले Did आउँदैन।
+g: The food ___ good last night.|was|were|is|food एकवचन र कुरा हिजोको हो।
+
+# Simple past
+n: Simple past
+r: बितेर सकिएको काममा verb को past form: work → worked, go → went, buy → bought।
+x: I goed home. | I went home.
+v: buy=किन्नु; call=फोन गर्नु; eat=खानु; see=देख्नु; come=आउनु
+s: I went to work. | म काममा गएँ।
+s: He called me. | उसले मलाई call गर्‍यो।
+s: We ate rice. | हामीले भात खायौं।
+s: She bought a bag. | उनले झोला किनिन्।
+g: I ___ him yesterday.|saw|see|seen|see को past: saw।
+g: She ___ late yesterday.|came|come|comes|come को past: came।
+g: They ___ football last night.|played|play|plays|last night भएकाले past।
+g: He ___ a new phone last week.|bought|buyed|buys|buy को past: bought।
+
+# Did
+n: Did: past questions and negatives
+r: बितेको प्रश्न र नकारात्मकमा did लाग्छ। did ले नै past बताउँछ, त्यसैले verb सादा रूपमा रहन्छ।
+x: I did not went. | I did not go.
+v: finish=सक्नु; forget=बिर्सनु; send=पठाउनु; lose=हराउनु; find=भेट्टाउनु
+s: Did you eat? | के तपाईंले खानुभयो?
+s: I did not go. | म गइनँ।
+s: Did he call? | के उसले call गर्‍यो?
+s: She did not know. | उनलाई थाहा थिएन।
+g: Did you ___ it?|see|saw|seen|did पछि सादा verb।
+g: I did not ___ well.|sleep|slept|sleeping|did not पछि सादा verb।
+g: ___ she come?|Did|Was|Were|come मुख्य verb हो, त्यसैले Did।
+g: He didn't ___ the email.|send|sent|sends|didn't पछि सादा verb।
+
+# Will
+n: Will: future
+r: भविष्यको निर्णय, वाचा र अनुमान: will + सादा verb। he/she सँग पनि will नै।
+x: She will comes tomorrow. | She will come tomorrow.
+v: tomorrow=भोलि; help=सहयोग गर्नु; soon=चाँडै; promise=वाचा गर्नु; maybe=सायद
+s: I will call you. | म तपाईंलाई call गर्नेछु।
+s: She will come tomorrow. | उनी भोलि आउनेछिन्।
+s: We will not be late. | हामी ढिला हुने छैनौं।
+s: Will you help me? | के तपाईं मलाई सहयोग गर्नुहुन्छ?
+g: He will ___ here soon.|be|is|was|will पछि be।
+g: I will ___ it.|do|did|doing|will पछि सादा verb।
+g: ___ it rain tomorrow?|Will|Is|Did|भोलिको कुरा, सादा verb rain छ।
+g: I promise I ___ be late.|won't|don't|am not|won't = will not।
+
+# Can / Could
+n: Can and could
+r: सक्ने कुरामा can, विनम्र अनुरोधमा could। दुवै पछि सादा verb आउँछ।
+x: He can to swim. | He can swim.
+v: swim=पौडी खेल्नु; repeat=दोहोर्‍याउनु; sit=बस्नु; lift=उचाल्नु; borrow=सापट लिनु
+s: I can drive. | म गाडी चलाउन सक्छु।
+s: Can I sit here? | के म यहाँ बस्न सक्छु?
+s: Could you repeat that? | कृपया त्यो फेरि भन्न सक्नुहुन्छ?
+s: He cannot swim. | ऊ पौडी खेल्न सक्दैन।
+g: She can ___ English.|speak|speaks|speaking|can पछि सादा verb।
+g: ___ you please wait?|Could|Are|Did|विनम्र अनुरोध: Could you…?
+g: I ___ lift this. It is too heavy.|cannot|am not|not|नसक्ने: cannot।
+g: Can I ___ your pen?|borrow|borrows|to borrow|can पछि to आउँदैन।
+
+# There is / There are
+n: There is and there are
+r: कुनै ठाउँमा केही "छ" भन्न: एउटाका लागि there is, धेरैका लागि there are।
+x: In my room has a bed. | There is a bed in my room.
+v: problem=समस्या; water=पानी; bank=बैंक; people=मानिसहरू; seat=बस्ने ठाउँ
+s: There is a problem. | एउटा समस्या छ।
+s: There are five boxes. | पाँचवटा box छन्।
+s: Is there a bank here? | के यहाँ bank छ?
+s: There is no water. | पानी छैन।
+g: There ___ a shop near my house.|is|are|am|a shop एउटा हो।
+g: There ___ many people.|are|is|am|people बहुवचन हो।
+g: ___ there any seats?|Are|Is|Do|seats बहुवचन हो।
+g: There ___ some milk in the fridge.|is|are|am|milk गन्न मिल्दैन, त्यसैले is।
+
+# In / On / At
+n: In, on and at
+r: in: ठाउँभित्र, महिना, वर्ष। on: सतहमाथि, बार, मिति। at: ठ्याक्कै समय वा ठाउँ।
+x: I start on nine o'clock. | I start at nine o'clock.
+v: table=टेबल; Friday=शुक्रबार; birthday=जन्मदिन; morning=बिहान; at night=राति
+s: The key is on the table. | साँचो table माथि छ।
+s: I start at nine. | म नौ बजे सुरु गर्छु।
+s: He is in the store. | ऊ store भित्र छ।
+s: We meet on Friday. | हामी शुक्रबार भेट्छौं।
+g: Come ___ Monday.|on|in|at|बारसँग on।
+g: I was born ___ May.|in|on|at|महिनासँग in।
+g: Meet me ___ six o'clock.|at|in|on|घडीको समयसँग at।
+g: My birthday is ___ 5 June.|on|in|at|पूरा मितिसँग on।
+
+# My / Your / His / Her
+n: My, your, his, her
+r: "कसको" भन्न: my, your, his, her, our, their। केटाको his, केटीको her।
+x: She name is Sita. | Her name is Sita.
+v: name=नाम; manager=व्यवस्थापक; kind=दयालु; husband=श्रीमान्; wife=श्रीमती
+s: This is her desk. | यो उनको desk हो।
+s: What is your name? | तपाईंको नाम के हो?
+s: His shop is small. | उसको पसल सानो छ।
+s: Our manager is kind. | हाम्रो manager दयालु छन्।
+g: Sita is a nurse. ___ husband is a driver.|Her|His|She|Sita को = Her।
+g: They love ___ work.|their|they|them|they को = their।
+g: Ram sold ___ own car.|his|her|he|Ram को = his।
+g: We clean ___ room on Saturday.|our|us|we|we को = our।
+
+# Wh- प्रश्न
+n: Wh- questions
+r: what=के, where=कहाँ, when=कहिले, why=किन, who=को, how=कसरी। प्रश्न शब्दपछि do/does/did वा am/is/are आउँछ।
+x: Where you live? | Where do you live?
+v: where=कहाँ; why=किन; when=कहिले; toilet=शौचालय; because=किनभने
+s: Where do you live? | तपाईं कहाँ बस्नुहुन्छ?
+s: Why are you late? | तपाईं किन ढिला हुनुभयो?
+s: When will you come? | तपाईं कहिले आउनुहुन्छ?
+s: How did you know? | तपाईंले कसरी थाहा पाउनुभयो?
+g: ___ is the toilet? – Over there.|Where|When|Who|ठाउँ सोधेको: Where।
+g: ___ is your boss? – Mr Khan.|Who|Where|How|जवाफ मान्छेको नाम हो: Who।
+g: ___ old are you?|How|What|Why|उमेर सोध्दा How old।
+g: Where ___ he work?|does|do|is|he सँग does।
+
+# Much / Many
+n: Much and many
+r: गन्न मिल्नेमा many, नमिल्नेमा much। a few = केही (गन्न मिल्ने), a little = अलिकति (गन्न नमिल्ने)।
+x: How much boxes? | How many boxes?
+v: price=मूल्य; many=धेरै (गन्न मिल्ने); a little=अलिकति; item=सामान; enough=पर्याप्त
+s: How much is it? | यसको कति पर्छ?
+s: I have many friends. | मेरा धेरै साथी छन्।
+s: There is not much time. | धेरै समय छैन।
+s: How many boxes are there? | त्यहाँ कतिवटा box छन्?
+g: How ___ water do you need?|much|many|few|water गन्न मिल्दैन।
+g: How ___ items are in the box?|many|much|little|items गन्न मिल्छ।
+g: I have ___ money, so I can buy tea.|a little|a few|many|money गन्न मिल्दैन।
+g: Only ___ people came.|a few|a little|much|people गन्न मिल्छ।
+
+# Comparatives
+n: Comparatives and superlatives
+r: दुई कुरा तुलना: छोटो शब्दमा -er than, लामोमा more … than। सबैभन्दा भन्न the -est वा the most।
+x: This is more cheaper. | This is cheaper.
+v: cheap=सस्तो; tall=अग्लो; difficult=गाह्रो; expensive=महँगो; better=अझ राम्रो
+s: This is cheaper than that. | यो त्योभन्दा सस्तो छ।
+s: He is taller than me. | ऊ मभन्दा अग्लो छ।
+s: This job is more difficult. | यो काम बढी गाह्रो छ।
+s: She is the best worker. | उनी सबैभन्दा राम्रो कामदार हुन्।
+g: It is ___ than mine.|bigger|big|biggest|than अगाडि -er।
+g: This is ___ useful than that.|more|most|much|useful लामो शब्द: more … than।
+g: He is the ___ of all.|oldest|older|old|the … of all: -est।
+g: Today is ___ than yesterday.|hotter|more hot|hottest|hot → hotter।
+
+# विनम्र अनुरोध
+n: Polite requests
+r: Please, May I, Would you like, I would like प्रयोग गर्ने। I want भन्दा I would like विनम्र सुनिन्छ।
+x: Give me water. | Could I have some water, please?
+v: sign=सही गर्नु; day off=बिदा; excuse me=माफ गर्नुहोस् (ध्यान खिच्न); sorry=माफ गर्नुहोस्; please=कृपया
+s: May I come in? | के म भित्र आउन सक्छु?
+s: Please sign here. | कृपया यहाँ sign गर्नुहोस्।
+s: Would you like tea? | तपाईं चिया लिनुहुन्छ?
+s: I would like a day off. | मलाई एक दिन बिदा चाहिएको थियो।
+g: May I ___ you?|help|helps|helping|may पछि सादा verb।
+g: Would you ___ some water?|like|likes|liking|would पछि सादा verb।
+g: Please ___ down.|sit|sits|sitting|आदेश/अनुरोधमा सादा verb।
+g: I would like ___ a table.|to book|booking|book|would like पछि to + verb।
+
+# Present perfect
+n: Present perfect
+r: भइसकेको र अहिलेसम्म असर भएको काम: have/has + past participle (done, gone, eaten)।
+x: She has went home. | She has gone home.
+v: already=पहिले नै; just=भर्खर; start=सुरु गर्नु; arrive=आइपुग्नु; ever=कहिल्यै (प्रश्नमा)
+s: I have finished the work. | मैले काम सकिसकेको छु।
+s: She has gone home. | उनी घर गइसकिन्।
+s: Have you eaten? | के तपाईंले खाइसक्नुभयो?
+s: We have not started. | हामीले सुरु गरेका छैनौं।
+g: He has ___ it.|done|did|do|has पछि past participle: done।
+g: I have ___ Dubai.|seen|saw|see|have पछि seen।
+g: ___ she arrived?|Has|Have|Did|she सँग Has।
+g: Have you ever ___ sushi?|eaten|ate|eat|have पछि eaten।
+
+# काममा बोलिने कुरा
+n: English at work
+r: काममा छोटो, स्पष्ट र विनम्र वाक्य बोल्ने। नबुझे चुप नबस्ने: "Sorry, could you say that again?" भन्ने।
+x: I am understand. | I understand.
+v: break=छोटो विश्राम; stock=मौज्दात सामान; delivery=सामान डेलिभरी; customer=ग्राहक; shift=कामको पाली
+s: I will finish it today. | म यो आज सक्छु।
+s: Where should I keep this? | यो कहाँ राखूँ?
+s: I need some help. | मलाई केही सहयोग चाहियो।
+s: The stock is ready. | stock तयार छ।
+g: I need ___ help.|some|a|many|help गन्न मिल्दैन, some आउँछ।
+g: Where should I ___?|go|going|went|should पछि सादा verb।
+g: The boxes ___ ready.|are|is|am|boxes बहुवचन हो।
+g: The customer ___ waiting outside.|is|are|do|customer एकजना हो।

@@ -1,0 +1,71 @@
+# A new job
+e: Bikash is from Chitwan. He is twenty-four years old. He has a new job in a hotel in Dubai. He works in the kitchen. He starts at seven in the morning and finishes at four. His manager is from India. She is kind, but she is very busy. Bikash does not speak much English, so he learns five new words every day. Today his words are "plate", "knife", "clean", "hot" and "careful".
+q: Where does Bikash work?|In a hotel kitchen|In a shop|In a school
+q: What time does he finish?|At four|At seven|At five
+q: What does he do every day?|He learns five new words|He calls his manager|He goes to school
+
+# The wrong bus
+e: Yesterday Sunita was late for work. She got on a bus very quickly and did not look at the number. After ten minutes, she looked out of the window. The streets were not the same. She was on the wrong bus! She asked the driver, "Does this bus go to the city centre?" He said, "No, it goes to the airport." Sunita got off and took a taxi. It was expensive, but she arrived only fifteen minutes late. Now she always checks the number.
+q: Why was Sunita on the wrong bus?|She did not look at the number|The driver made a mistake|The bus had no number
+q: Where did the bus go?|To the airport|To the city centre|To her office
+q: How did she get to work?|By taxi|On foot|By train
+
+# Buying a phone
+e: Ramesh wants to buy a new phone. There are two phones in the shop. The first phone is cheaper, but its camera is not very good. The second phone is more expensive, and it has the best camera in the shop. Ramesh asks, "Could you give me a small discount?" The shopkeeper smiles and says, "I can give you a free cover." Ramesh thinks for a minute. He takes many photos for his family in Nepal, so he buys the second phone.
+q: What is wrong with the first phone?|Its camera is not very good|It is too expensive|It is broken
+q: What does the shopkeeper offer?|A free cover|A small discount|A second phone
+q: Why does Ramesh choose the second phone?|He takes many photos|It is cheaper|It is smaller
+
+# The night the lights went out
+e: Last winter, Anita was cooking dinner when the power went out. It was already dark, and she couldn't find a candle. While she was looking for one, someone knocked on the door. She was a little afraid. It was her new neighbour, Mr Thapa. He was holding two candles and a pot of soup. "I thought you might need these," he said. They had never spoken before, but they ended up eating together and talking for hours. Since that night, they have been good friends. Anita says it was the best power cut of her life.
+q: What was Anita doing when the power went out?|Cooking dinner|Eating soup|Looking for a candle
+q: Who knocked on the door?|A neighbour she had never spoken to|An old friend|The electrician
+q: Why was it "the best power cut of her life"?|She made a good friend|She found a candle|The lights came back quickly
+
+# Learning to say no
+e: Prakash has worked in the same restaurant for four years. He is hard-working and never complains, so everyone asks him for help. If a waiter is sick, Prakash takes the extra shift. If the kitchen is dirty, Prakash cleans it. Last month he became ill because he was too tired. The doctor told him that he needed more rest. Now, when someone asks for help, he sometimes says, "I'm sorry, I can't do it today, but I can help you on Thursday." At first it felt rude. However, nobody got angry. In fact, his manager said she respected him more.
+q: Why did Prakash become ill?|He was working too much|He ate bad food|He was angry
+q: What does he do now when he can't help?|He offers another day|He says nothing|He asks the manager
+q: How did people react to his "no"?|Nobody got angry|They were very angry|They stopped talking to him
+
+# The momo business
+e: Two years ago, Maya lost her job in an office. She didn't want to look for another one, so she decided to sell momo from a small cart near a college. In the first week, she sold only ten plates a day. Although she was disappointed, she didn't give up. She asked students what they wanted, and most of them said the same thing: something spicier and cheaper. She made a new chutney and reduced the size of the plate. Within three months, she was selling two hundred plates a day. Her small cart has now become a restaurant, and eight people are employed there.
+q: What did Maya do when sales were low?|She asked students what they wanted|She closed the cart|She returned to the office
+q: What did the students want?|Spicier and cheaper food|Bigger plates|A restaurant
+q: What has happened to the cart?|It has become a restaurant|It was sold|It moved to an office
+
+# Remote work: a dream or a trap?
+e: When companies closed their offices in 2020, many employees thought that working from home would be a dream. There was no traffic, no uniform and no boss standing behind them. For some, it has indeed been a success: they have more time for their families and get more done. Others, however, have found that the line between work and home has disappeared. They answer emails at midnight and eat lunch in front of a screen. Several companies are now trying a middle way, in which staff come to the office two or three days a week. It may not be perfect, but it seems to suit most people better than either extreme.
+q: What problem do some remote workers have?|Work and home time are no longer separate|They have too much traffic|They have no email
+q: What is the "middle way"?|Coming to the office two or three days a week|Closing the office for ever|Working only at midnight
+q: What is the writer's opinion of the middle way?|It suits most people, though it isn't perfect|It is a complete failure|It is worse than the office
+
+# The honest taxi driver
+e: If Mr Gurung hadn't checked the back seat that night, a young couple might have lost everything. He had driven them from the airport to their hotel and was on his way home when he noticed a small black bag. Inside there was an envelope containing nearly six thousand dollars. He could have kept it; nobody would have known. Instead, he drove forty minutes back to the hotel. The couple, who had been saving for their wedding for five years, burst into tears. They offered him a reward, but he refused it. "I wish people wouldn't be so surprised by honesty," he told a reporter later.
+q: What did Mr Gurung find?|A bag with a lot of money|A wedding ring|A passport
+q: What was the money for?|A wedding|A hotel bill|A taxi
+q: What did he say to the reporter?|He wished honesty were less surprising|He regretted going back|He wanted a bigger reward
+
+# Why we forget what we learn
+e: In the 1880s, a German psychologist called Hermann Ebbinghaus tested his own memory by learning lists of meaningless syllables. He discovered that most of what we learn is forgotten surprisingly quickly, often within a day or two. More usefully, he also found that each time we review something, we forget it more slowly. This is why studying for twenty minutes on six different days is generally more effective than studying for two hours on one. The secret, then, is not to study harder but to return to the material just as it is beginning to fade. Many modern language apps, including this one, are built on that idea.
+q: What did Ebbinghaus discover about reviewing?|It slows down forgetting|It makes us forget faster|It has no effect
+q: Which plan does the text recommend?|Short sessions on several days|One long session|Studying only at night
+q: When is the best time to review?|Just as the memory begins to fade|Immediately, many times|After a year
+
+# The price of a cheap shirt
+e: Rarely do we stop to ask why a shirt costs less than a sandwich. What makes such prices possible is a long supply chain in which each step is squeezed: cotton is grown with vast amounts of water, factories compete to offer the lowest bid, and workers are often paid barely enough to live on. Defenders of the industry argue that these jobs, however poorly paid, are better than none, and that they have lifted many families out of extreme poverty. Critics respond that this is a false choice, since doubling a sewing worker's wage would typically add only a small amount to the final price. Were shoppers better informed, they might well be willing to pay it.
+q: Why, according to critics, is it "a false choice"?|Higher wages would add little to the price|There are no other jobs|Shoppers already pay enough
+q: What do defenders of the industry say?|The jobs have reduced extreme poverty|The jobs are well paid|Cotton needs little water
+q: What does the last sentence suggest?|Informed shoppers might accept higher prices|Shoppers are already informed|Shirts will become cheaper
+
+# The meeting that changed nothing
+e: It had all the signs of a productive meeting: a printed agenda, twelve senior people and an expensive box of pastries. Two hours later, the only thing that had been agreed was the date of the next meeting. Anyone who has worked in a large organisation will recognise the scene. The problem is seldom laziness; it is that meetings reward talking rather than deciding. One company I advised introduced a simple rule: no meeting could be booked unless the organiser wrote down, in a single sentence, the decision it was meant to produce. Within a month, the number of meetings had fallen by almost half. Nobody, as far as I know, has asked for them back.
+q: What was the only result of the first meeting?|A date for another meeting|A new rule|A printed agenda
+q: What does the writer say is the real problem?|Meetings reward talking, not deciding|People are lazy|There are too few pastries
+q: What is the tone of the final sentence?|Dry and humorous|Angry|Sad and worried
+
+# What a second language does to you
+e: People often say that learning a language opens doors. What they mention less often is that it also changes the person walking through them. Speaking in a second language, you lose the easy fluency behind which you normally hide. You become slower, plainer and, at times, unintentionally funny. For some, this is humiliating; for others, it is strangely liberating. Stripped of clever phrases, you are obliged to say what you actually mean. Some studies suggest that people make cooler, less emotional decisions when reasoning in a foreign language, though researchers still disagree about how strong the effect is. Be that as it may, few learners who persist ever regret it. They set out to acquire a tool and end up acquiring another self.
+q: Why can speaking a second language be "liberating"?|It forces you to say what you really mean|It makes you sound clever|It is easier than your own language
+q: How does the writer treat the research?|Cautiously, noting disagreement|As completely proven|As worthless
+q: What does "another self" mean here?|A new side of your personality|A second passport|A different teacher

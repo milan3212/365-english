@@ -1,0 +1,24 @@
+come here|coming here|came here|यहाँ|आउन|आऊ|आउँछु|आउँदैछु|आएँ|म
+go home|going home|went home|घर|जान|जाऊ|जान्छु|जाँदैछु|गएँ|म
+wait here|waiting here|waited here|यहाँ|पर्खन|पर्ख|पर्खन्छु|पर्खँदैछु|पर्खेँ|मैले
+bring water|bringing water|brought water|पानी|ल्याउन|ल्याऊ|ल्याउँछु|ल्याउँदैछु|ल्याएँ|मैले
+take the bag|taking the bag|took the bag|झोला|लैजान|लैजाऊ|लैजान्छु|लैजाँदैछु|लगेँ|मैले
+give him money|giving him money|gave him money|उसलाई पैसा|दिन|देऊ|दिन्छु|दिँदैछु|दिएँ|मैले
+open the door|opening the door|opened the door|ढोका|खोल्न|खोल|खोल्छु|खोल्दैछु|खोलेँ|मैले
+close the door|closing the door|closed the door|ढोका बन्द|गर्न|गर|गर्छु|गर्दैछु|गरेँ|मैले
+clean the room|cleaning the room|cleaned the room|कोठा सफा|गर्न|गर|गर्छु|गर्दैछु|गरेँ|मैले
+wash the dishes|washing the dishes|washed the dishes|भाँडा|माझ्न|माझ|माझ्छु|माझ्दैछु|माझेँ|मैले
+eat rice|eating rice|ate rice|भात|खान|खाऊ|खान्छु|खाँदैछु|खाएँ|मैले
+drink tea|drinking tea|drank tea|चिया|पिउन|पिऊ|पिउँछु|पिउँदैछु|पिएँ|मैले
+cook dinner|cooking dinner|cooked dinner|बेलुकाको खाना|पकाउन|पकाऊ|पकाउँछु|पकाउँदैछु|पकाएँ|मैले
+start the work|starting the work|started the work|काम सुरु|गर्न|गर|गर्छु|गर्दैछु|गरेँ|मैले
+finish the work|finishing the work|finished the work|काम|सिध्याउन|सिध्याऊ|सिध्याउँछु|सिध्याउँदैछु|सिध्याएँ|मैले
+help him|helping him|helped him|उसलाई सहयोग|गर्न|गर|गर्छु|गर्दैछु|गरेँ|मैले
+carry the box|carrying the box|carried the box|box|बोक्न|बोक|बोक्छु|बोक्दैछु|बोकेँ|मैले
+get on the bus|getting on the bus|got on the bus|बस|चढ्न|चढ|चढ्छु|चढ्दैछु|चढेँ|म
+buy milk|buying milk|bought milk|दूध|किन्न|किन|किन्छु|किन्दैछु|किनेँ|मैले
+pay the bill|paying the bill|paid the bill|bill|तिर्न|तिर|तिर्छु|तिर्दैछु|तिरेँ|मैले
+call the manager|calling the manager|called the manager|manager लाई call|गर्न|गर|गर्छु|गर्दैछु|गरेँ|मैले
+send the photo|sending the photo|sent the photo|photo|पठाउन|पठाऊ|पठाउँछु|पठाउँदैछु|पठाएँ|मैले
+check the list|checking the list|checked the list|list|जाँच्न|जाँच|जाँच्छु|जाँच्दैछु|जाँचेँ|मैले
+wear gloves|wearing gloves|wore gloves|पन्जा|लगाउन|लगाऊ|लगाउँछु|लगाउँदैछु|लगाएँ|मैले

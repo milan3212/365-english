@@ -1,0 +1,120 @@
+come | Come inside. | भित्र आऊ। | Come tomorrow. | भोलि आऊ।
+go | Go upstairs. | माथि जाऊ। | Go to work. | काममा जाऊ।
+wait | Wait outside. | बाहिर पर्ख। | Wait for me. | मलाई पर्ख।
+stop | Stop here. | यहाँ रोकिऊ। | Stop talking. | कुरा गर्न छोड।
+sit | Sit here. | यहाँ बस। | Sit on the chair. | कुर्सीमा बस।
+stand | Stand here. | यहाँ उभिऊ। | Stand outside. | बाहिर उभिऊ।
+bring | Bring tea. | चिया ल्याऊ। | Bring the bag. | झोला ल्याऊ।
+take | Take the box. | box लैजाऊ। | Take your phone. | आफ्नो phone लैजाऊ।
+give | Give me the phone. | मलाई phone देऊ। | Give me some water. | मलाई अलि पानी देऊ।
+put | Put it there. | यो त्यहाँ राख। | Put it on the table. | यो टेबलमा राख।
+hold | Hold my bag. | मेरो झोला समात। | Hold my hand. | मेरो हात समात।
+keep | Keep the key. | साँचो आफूसँग राख। | Keep the bill. | bill आफूसँग राख।
+look | Look at me. | मलाई हेर। | Look over there. | त्यता हेर।
+listen | Listen to the teacher. | शिक्षकको कुरा सुन। | Listen carefully. | ध्यान दिएर सुन।
+show | Show me your ID. | मलाई आफ्नो ID देखाऊ। | Show me the way. | मलाई बाटो देखाऊ।
+tell | Tell me your name. | मलाई आफ्नो नाम बताऊ। | Tell him the price. | उसलाई मूल्य बताऊ।
+say | Say hello. | hello भन। | Say your name. | आफ्नो नाम भन।
+worry | Don't worry about me. | मेरो चिन्ता नगर। | Don't worry about work. | कामको चिन्ता नगर।
+open | Open the box. | box खोल। | Open your mouth. | मुख खोल।
+close | Close the window. | झ्याल बन्द गर। | Close your eyes. | आँखा बन्द गर।
+turn on | Turn on the fan. | पङ्खा चलाऊ। | Turn on the TV. | TV चलाऊ।
+turn off | Turn off the light. | बत्ती निभाऊ। | Turn off the gas. | gas बन्द गर।
+clean | Clean the floor. | भुइँ सफा गर। | Clean the kitchen. | भान्सा सफा गर।
+wash | Wash the car. | गाडी धोऊ। | Wash your face. | मुख धोऊ।
+eat | Eat the apple. | स्याउ खाऊ। | Eat slowly. | बिस्तारै खाऊ।
+drink | Drink your tea. | आफ्नो चिया पिऊ। | Drink the milk. | दूध पिऊ।
+cook | Cook the vegetables. | तरकारी पकाऊ। | Cook the meat. | मासु पकाऊ।
+cut | Cut the onion. | प्याज काट। | Cut the paper. | कागज काट।
+pour | Pour the water. | पानी खन्याऊ। | Pour the oil. | तेल खन्याऊ।
+serve | Serve the tea. | चिया पस्क। | Serve the rice. | भात पस्क।
+start | Start the car. | गाडी start गर। | Start the meeting. | meeting सुरु गर।
+finish | Finish your food. | आफ्नो खाना सिध्याऊ। | Finish it tomorrow. | यो भोलि सिध्याऊ।
+work | Work slowly. | बिस्तारै काम गर। | Work together. | सँगै काम गर।
+help | Help him. | उसलाई सहयोग गर। | Help the customer. | ग्राहकलाई सहयोग गर।
+do | Do it again. | यो फेरि गर। | Do it tomorrow. | यो भोलि गर।
+try | Try it once. | एक पटक प्रयास गर। | Try tomorrow. | भोलि प्रयास गर।
+lift | Lift the table. | टेबल उचाल। | Lift the chair. | कुर्सी उचाल।
+carry | Carry this box. | यो box बोक। | Carry the chair. | कुर्सी बोक।
+push | Push the door. | ढोका धकेल। | Push the car. | गाडी धकेल।
+pull | Pull the rope. | डोरी तान। | Pull the chair. | कुर्सी तान।
+pack | Pack your bag. | आफ्नो झोला प्याक गर। | Pack the clothes. | लुगा प्याक गर।
+load | Load the van. | van मा सामान राख। | Load the boxes. | box हरू लोड गर।
+get on | Get on the train. | train चढ। | Get on the bike. | bike चढ।
+get off | Get off the bus. | बसबाट ओर्ल। | Get off there. | त्यहाँ ओर्ल।
+leave | Leave the room. | कोठाबाट निस्क। | Leave at six. | छ बजे निस्क।
+drive | Drive carefully. | होसियारीसाथ चलाऊ। | Drive the truck. | truck चलाऊ।
+walk | Walk slowly. | बिस्तारै हिँड। | Walk with me. | मसँग हिँड।
+turn | Turn right. | दायाँ मोड। | Turn here. | यहाँ मोड।
+buy | Buy some rice. | चामल किन। | Buy two tickets. | दुईवटा ticket किन।
+sell | Sell the car. | गाडी बेच। | Sell the house. | घर बेच।
+pay | Pay now. | अहिले तिर। | Pay the rent. | भाडा तिर।
+count | Count the boxes. | box गन। | Count the people. | मान्छे गन।
+choose | Choose a colour. | एउटा रङ छान। | Choose this one. | यो चाहिँ छान।
+change | Change the colour. | रङ बदल। | Change your clothes. | लुगा फेर।
+call | Call me tomorrow. | भोलि मलाई call गर। | Call the doctor. | doctor लाई call गर।
+answer | Answer the question. | प्रश्नको जवाफ देऊ। | Answer me. | मलाई जवाफ देऊ।
+send | Send me the address. | मलाई ठेगाना पठाऊ। | Send me a message. | मलाई message पठाऊ।
+write | Write your number. | आफ्नो number लेख। | Write it here. | यो यहाँ लेख।
+read | Read this page. | यो पाना पढ। | Read it again. | यो फेरि पढ।
+use | Use this door. | यो ढोका प्रयोग गर। | Use my pen. | मेरो कलम प्रयोग गर।
+understand | I understand you. | म तिम्रो कुरा बुझ्छु। | I understand English. | म English बुझ्छु।
+know | I know her. | म उनलाई चिन्छु। | I know the way. | मलाई बाटो थाहा छ।
+ask | Ask the driver. | driver लाई सोध। | Ask him again. | उसलाई फेरि सोध।
+speak | Speak loudly. | ठूलो स्वरमा बोल। | Speak English. | English बोल।
+eat out | Eat out tomorrow. | भोलि बाहिर खाऊ। | Eat out with us. | हामीसँग बाहिर खाऊ।
+remember | Remember this number. | यो number याद राख। | Remember my face. | मेरो अनुहार याद राख।
+sleep | Sleep well. | राम्ररी सुत। | Sleep here. | यहाँ सुत।
+wake up | Wake up early. | सबेरै उठ। | Wake up at five. | पाँच बजे उठ।
+rest | Rest now. | अब आराम गर। | Rest at home. | घरमा आराम गर।
+live | I live in Nepal. | म नेपालमा बस्छु। | I live alone. | म एक्लै बस्छु।
+play | Play here. | यहाँ खेल। | Play with me. | मसँग खेल।
+watch | Watch the game. | खेल हेर। | Watch TV. | TV हेर।
+wear | Wear a mask. | mask लगाऊ। | Wear your shoes. | आफ्नो जुत्ता लगाऊ।
+take off | Take off your jacket. | jacket फुकाल। | Take off your gloves. | पन्जा फुकाल।
+iron | Iron the trousers. | पाइन्ट इस्त्री गर। | Iron my shirt. | मेरो shirt इस्त्री गर।
+fold | Fold the towel. | towel पट्याऊ। | Fold the paper. | कागज पट्याऊ।
+hang | Hang it here. | यो यहाँ झुन्ड्याऊ। | Hang the coat. | coat झुन्ड्याऊ।
+get ready | Get ready for work. | कामका लागि तयार होऊ। | Get ready quickly. | छिटो तयार होऊ।
+find | Find the key. | साँचो खोजेर निकाल। | Find a job. | काम खोज।
+look for | Look for my bag. | मेरो झोला खोज। | Look for a hotel. | hotel खोज।
+lose | Don't lose the key. | साँचो नहराऊ। | Don't lose your ticket. | आफ्नो ticket नहराऊ।
+forget | Don't forget me. | मलाई नबिर्स। | Don't forget your bag. | आफ्नो झोला नबिर्स।
+check | Check the price. | मूल्य जाँच। | Check it again. | यो फेरि जाँच।
+see | See you on Monday. | सोमबार भेटौंला। | See you later. | पछि भेटौंला।
+touch | Don't touch the wire. | तार नछोऊ। | Don't touch my phone. | मेरो phone नछोऊ।
+move | Move the chair. | कुर्सी सार। | Move forward. | अगाडि सर।
+fall | Don't fall asleep. | ननिदाऊ। | Don't fall off the chair. | कुर्सीबाट नलड।
+break | Don't break the glass. | गिलास नफुटाऊ। | Don't break the rules. | नियम नतोड।
+burn | Don't burn the rice. | भात नडढाऊ। | Don't burn your hand. | हात नपोल।
+cover | Cover your mouth. | मुख छोप। | Cover the hole. | प्वाल छोप।
+fix | Fix the door. | ढोका मर्मत गर। | Fix my phone. | मेरो phone मर्मत गर।
+press | Press the red button. | रातो button थिच। | Press it again. | यो फेरि थिच।
+measure | Measure the room. | कोठा नाप। | Measure the table. | टेबल नाप।
+connect | Connect the wire. | तार जोड। | Connect the charger. | charger जोड।
+paint | Paint the room. | कोठामा रङ लगाऊ। | Paint the gate. | गेटमा रङ लगाऊ।
+tighten | Tighten the bolt. | bolt कस। | Tighten the rope. | डोरी कस।
+order | Order some tea. | चिया मगाऊ। | Order two plates. | दुई plate मगाऊ।
+book | Book a table. | टेबल बुक गर। | Book a ticket. | ticket बुक गर।
+deliver | Deliver it tomorrow. | यो भोलि पुर्‍याऊ। | Deliver the box. | box पुर्‍याऊ।
+return | Return the key. | साँचो फर्काऊ। | Return my money. | मेरो पैसा फर्काऊ।
+wrap | Wrap the box. | box बेर। | Wrap the food. | खाना बेर।
+add | Add some water. | अलि पानी थप। | Add more rice. | अझै भात थप।
+want | I want coffee. | मलाई coffee चाहियो। | I want a job. | मलाई जागिर चाहियो।
+need | I need water. | मलाई पानी चाहियो। | I need more time. | मलाई अझै समय चाहियो।
+like | I like this song. | मलाई यो गीत मन पर्छ। | I like my job. | मलाई मेरो काम मन पर्छ।
+think | Think again. | फेरि सोच। | Think carefully. | राम्ररी सोच।
+feel | I feel tired. | मलाई थकाइ लाग्यो। | I feel happy. | मलाई खुसी लाग्यो।
+mean | I mean the red one. | मैले रातो चाहिँ भनेको। | I mean tomorrow. | मैले भोलि भनेको।
+meet | Meet me outside. | मलाई बाहिर भेट। | Meet me tomorrow. | मलाई भोलि भेट।
+talk | Talk to him. | ऊसँग कुरा गर। | Talk to the manager. | manager सँग कुरा गर।
+invite | Invite your family. | आफ्नो परिवारलाई निम्तो देऊ। | Invite the neighbours. | छिमेकीलाई निम्तो देऊ।
+thank | Thank her. | उनलाई धन्यवाद देऊ। | Thank the driver. | driver लाई धन्यवाद देऊ।
+join | Join the team. | team मा सहभागी होऊ। | Join the game. | खेलमा सहभागी होऊ।
+stay | Stay at home. | घरमै बस। | Stay with me. | मसँग बस।
+sign | Sign there. | त्यहाँ सही गर। | Sign this paper. | यो कागजमा सही गर।
+report | Report the accident. | दुर्घटनाको जानकारी देऊ। | Report it to the office. | office मा यो जानकारी देऊ।
+fill in | Fill in your name. | आफ्नो नाम भर। | Fill in this page. | यो पाना भर।
+learn | Learn English. | English सिक। | Learn this word. | यो शब्द सिक।
+teach | Teach me this song. | मलाई यो गीत सिकाऊ। | Teach him English. | उसलाई English सिकाऊ।
+earn | Earn more money. | बढी पैसा कमाऊ। | Earn your own money. | आफ्नै पैसा कमाऊ।

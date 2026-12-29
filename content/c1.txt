@@ -1,0 +1,314 @@
+# Inversion: जोड दिने
+n: Inversion for emphasis
+r: Never, Rarely, Not only, No sooner, Under no circumstances वाक्यको सुरुमा आए सहायक verb कर्ता अगाडि आउँछ, प्रश्नजस्तै। भाषण र औपचारिक लेखाइमा प्रयोग हुन्छ।
+x: Never I have seen such a view. | Never have I seen such a view.
+v: dedication=समर्पण; circumstance=परिस्थिति; disclose=खुलासा गर्नु; barely=मुस्किलले; astonishing=आश्चर्यजनक
+s: Never have I seen such an astonishing view. | मैले कहिल्यै यस्तो आश्चर्यजनक दृश्य देखेको छैन।
+s: Not only did he lie, but he also blamed others. | उसले झुट मात्र बोलेन, अरूलाई दोष पनि लगायो।
+s: Under no circumstances should you share your password. | कुनै पनि हालतमा password बाँड्नु हुँदैन।
+s: No sooner had we sat down than the phone rang. | हामी बस्ने बित्तिकै phone बज्यो।
+s: Only then did I understand the problem. | त्यसपछि मात्र मैले समस्या बुझेँ।
+g: Rarely ___ such dedication.|do we see|we see|we do see|Rarely पछि सहायक verb पहिले।
+g: Not only ___ late, but he also forgot the files.|was he|he was|did he|be verb: was he late।
+g: No sooner had I arrived ___ it started to rain.|than|when|that|no sooner … than।
+g: Hardly had she spoken ___ everyone laughed.|when|than|that|hardly … when।
+
+# Cleft sentences
+n: Cleft sentences
+r: एउटा भागमा जोड दिन वाक्य चिर्ने: It was Ram who…, What I need is…, The reason why … is that…। बोल्दा धेरै प्रभावकारी हुन्छ।
+x: What I need it is more time. | What I need is more time.
+v: matter=महत्त्व राख्नु; crucial=अत्यन्त महत्त्वपूर्ण; attitude=मनोवृत्ति; motivate=उत्प्रेरित गर्नु; precisely=ठ्याक्कै
+s: What I need is a clear answer. | मलाई चाहिएको स्पष्ट जवाफ हो।
+s: It was his attitude that annoyed me. | मलाई झर्को लागेको उसको मनोवृत्ति नै हो।
+s: What matters most is how we treat people. | सबैभन्दा महत्त्वपूर्ण कुरा हामी मान्छेसँग कस्तो व्यवहार गर्छौं भन्ने हो।
+s: The reason I called is that I need your advice. | मैले call गर्नुको कारण तपाईंको सल्लाह चाहिएर हो।
+s: All I want is a chance to prove myself. | म चाहन्छु त केवल आफूलाई साबित गर्ने मौका।
+g: ___ I like about her is her honesty.|What|That|Which|What I like … is …।
+g: It was in 2015 ___ the earthquake struck Nepal.|that|when that|what|It was … that …।
+g: What he did ___ call the police.|was|did|has|What he did was + verb।
+g: All we can do ___ wait.|is|are|do|All we can do is।
+
+# Mixed conditionals
+n: Mixed conditionals
+r: बितेको कारणले अहिलेको नतिजा: If I had studied medicine, I would be a doctor now. अहिलेको स्वभावले बितेको नतिजा: If I were braver, I would have spoken.
+x: If I had taken that job, I would have been rich now. | If I had taken that job, I would be rich now.
+v: consequence=परिणाम; ambitious=महत्त्वाकांक्षी; hesitate=हिचकिचाउनु; invest=लगानी गर्नु; settle=बसोबास गर्नु
+s: If I had saved more, I wouldn't be in debt now. | मैले बढी बचत गरेको भए अहिले ऋणमा हुने थिइनँ।
+s: If she were more ambitious, she would have applied. | उनी बढी महत्त्वाकांक्षी भएको भए आवेदन दिने थिइन्।
+s: If we had left on time, we would be there by now. | समयमै निस्केको भए हामी अहिलेसम्म पुगिसक्थ्यौं।
+s: If he hadn't moved abroad, he would still be teaching. | विदेश नगएको भए ऊ अझै पढाइरहेको हुने थियो।
+s: I would have hesitated if I didn't trust you. | तपाईंलाई विश्वास नगर्ने भए म हिचकिचाउने थिएँ।
+g: If I ___ harder at school, I would have a better job now.|had worked|worked have|would work|बितेको कारण: had worked।
+g: If he had taken the medicine, he ___ better now.|would feel|would have felt|will feel|अहिलेको नतिजा: would + verb।
+g: If I were taller, I ___ joined the team last year.|would have|will have|had|बितेको नतिजा: would have + pp।
+g: We ___ lost now if we had brought the map.|wouldn't be|won't be|hadn't been|अहिलेको नतिजा: wouldn't be।
+
+# Hedging: होसियारीसाथ दाबी
+n: Hedging
+r: शैक्षिक र व्यावसायिक भाषामा ठाडो दाबी गरिँदैन: tends to, appears to, is likely to, may well, to some extent। यसले तपाईंलाई विश्वसनीय बनाउँछ।
+x: Social media destroys young people. | Social media may have a negative effect on some young people.
+v: tend to=प्रवृत्ति हुनु; likely=सम्भावना भएको; suggest=संकेत गर्नु; to some extent=केही हदसम्म; seemingly=देखिनमा
+s: The results suggest that the method works. | नतिजाले यो विधिले काम गर्छ भन्ने संकेत गर्छ।
+s: Prices are likely to rise next year. | अर्को वर्ष मूल्य बढ्ने सम्भावना छ।
+s: Younger users tend to prefer short videos. | कम उमेरका प्रयोगकर्ताले छोटा video रुचाउने प्रवृत्ति छ।
+s: This may well be the main cause. | मुख्य कारण यही हुन सक्ने राम्रो सम्भावना छ।
+s: To some extent, both sides are right. | केही हदसम्म दुवै पक्ष सही छन्।
+g: It ___ that demand is falling.|appears|appears to|is appeared|It appears that…।
+g: He is ___ to win the election.|likely|probably|maybe|be likely to।
+g: People tend ___ overestimate their skills.|to|–|in|tend to + verb।
+g: The evidence ___ that sleep affects memory.|suggests|proves maybe|is suggesting to|प्रमाणले संकेत गर्छ: suggests that।
+
+# Nominalisation: औपचारिक लेखाइ
+n: Nominalisation
+r: verb लाई noun बनाएर लेख्दा भाषा औपचारिक र घना हुन्छ: They decided quickly → Their quick decision। तर धेरै गरे वाक्य गह्रौं हुन्छ।
+x: Because the company expanded, there were more jobs. (सही तर अनौपचारिक) | The expansion of the company led to more jobs.
+v: expansion=विस्तार; reduction=कटौती; failure=असफलता; implement=लागू गर्नु; lead to=निम्त्याउनु
+s: The expansion of the company led to more jobs. | company को विस्तारले थप रोजगारी सिर्जना गर्‍यो।
+s: The failure to respond caused serious problems. | जवाफ नदिनुले गम्भीर समस्या निम्त्यायो।
+s: There has been a reduction in public spending. | सार्वजनिक खर्चमा कटौती भएको छ।
+s: The implementation of the plan took two years. | योजना लागू गर्न दुई वर्ष लाग्यो।
+s: Her refusal to compromise ended the talks. | उनले सम्झौता गर्न नमान्दा वार्ता टुङ्गियो।
+g: The ___ of the airport took five years.|construction|construct|constructing of|verb construct को noun।
+g: His ___ to help surprised us.|refusal|refuse|refusing of|refuse को noun: refusal।
+g: The changes led ___ higher profits.|to|for|in|lead to।
+g: There was a sharp ___ in demand.|decline|declining of|declined|decline noun पनि हो।
+
+# Subjunctive: suggest that he be
+n: Subjunctive
+r: suggest, recommend, insist, demand, It is vital that पछि सबै कर्तासँग सादा verb: that he go, that she be। s वा was आउँदैन।
+x: I suggest that he goes there. | I suggest that he go there.
+v: recommend=सिफारिस गर्नु; insist=जिद्दी/जोड गर्नु; vital=अति आवश्यक; propose=प्रस्ताव गर्नु; attend=उपस्थित हुनु
+s: I suggest that he see a specialist. | उसले विशेषज्ञलाई देखाओस् भन्ने मेरो सुझाव छ।
+s: It is vital that everyone be on time. | सबैजना समयमै आउनु अति आवश्यक छ।
+s: They insisted that she attend the meeting. | उनीहरूले उनी meeting मा उपस्थित हुनैपर्ने जोड दिए।
+s: I recommend that we postpone the launch. | launch पर सारौं भन्ने मेरो सिफारिस छ।
+s: The board proposed that the salary be increased. | board ले तलब बढाउने प्रस्ताव गर्‍यो।
+g: It is essential that he ___ the truth.|know|to know|knowing|that पछि सादा verb।
+g: She demanded that the money ___ returned.|be|is|to be|passive subjunctive: be returned।
+g: I recommend ___ early.|leaving|to leave|leaves|that नभए recommend + -ing।
+g: They insist that he not ___ alone.|travel|travels|to travel|नकारात्मक: not + सादा verb।
+
+# उच्च तहका connector
+n: Advanced connectors
+r: nevertheless = तैपनि, whereas = जबकि, hence = त्यसकारण, provided that = यदि … भने मात्र, despite + noun/-ing। despite पछि of आउँदैन।
+x: Despite of the rain, we went out. | Despite the rain, we went out.
+v: nevertheless=तैपनि; whereas=जबकि; hence=त्यसकारण; despite=का बाबजुद; provided that=यस सर्तमा कि
+s: Despite the rain, the event was a success. | पानी परे पनि कार्यक्रम सफल भयो।
+s: Some people love cities, whereas others prefer villages. | कोही सहर मन पराउँछन् भने कोही गाउँ रुचाउँछन्।
+s: The task was hard. Nevertheless, we finished it. | काम गाह्रो थियो। तैपनि हामीले सक्यौं।
+s: You can go provided that you come back by ten. | दस बजेसम्म फर्कने सर्तमा तपाईं जान सक्नुहुन्छ।
+s: He is experienced and hence better paid. | ऊ अनुभवी छ, त्यसैले उसको तलब राम्रो छ।
+g: ___ being tired, she continued working.|Despite|Although|However|-ing अगाडि Despite।
+g: I like tea, ___ my wife prefers coffee.|whereas|despite|hence|तुलना/विपरीत: whereas।
+g: In spite ___ the delay, we arrived on time.|of|–|to|in spite of, तर despite।
+g: The data was wrong. ___, the results are invalid.|Consequently|Nevertheless|Whereas|नतिजा: Consequently।
+
+# Ellipsis: दोहोर्‍याउन नपर्ने
+n: Ellipsis
+r: प्राकृतिक English मा थाहा भइसकेको शब्द हटाइन्छ: I'd love to (come). I think so. If so, If not। दोहोर्‍याए अस्वाभाविक सुनिन्छ।
+x: Will it rain? – I think it. | Will it rain? – I think so.
+v: suppose=मान्नु, लाग्नु; intend=मनसाय राख्नु; if so=यदि त्यसो हो भने; afraid=डर; the former=पहिलो चाहिँ
+s: I haven't finished, but Sita has. | मैले सकेको छैन, तर सीताले सकिन्।
+s: You can stay if you want to. | चाहनुहुन्छ भने बस्न सक्नुहुन्छ।
+s: Are you free? If so, call me. | फुर्सद छ? छ भने call गर्नुहोस्।
+s: I'm afraid not. | माफ गर्नुहोस्, त्यस्तो होइन।
+s: He promised to help, but he didn't. | उसले सहयोग गर्छु भन्यो, तर गरेन।
+g: Is she coming? – I hope ___.|so|it|that|I hope so।
+g: Did he pass? – I'm afraid ___.|not|no|don't|नकारात्मक: I'm afraid not।
+g: I'd like to go, but I'm not able ___.|to|to it|for|to राखेर verb हटाइन्छ।
+g: She works harder than I ___.|do|am|work do|work को सट्टा do।
+
+# बोलाइका discourse markers
+n: Discourse markers
+r: सोच्ने समय लिन र कुरा जोड्न: Well, Actually, The thing is, Having said that, Speaking of which, Anyway। चुप लाग्नु वा "aaa" भन्नु भन्दा राम्रो।
+x: By the way, in conclusion I agree. | Anyway, to sum up, I agree.
+v: to be honest=इमानदार भएर भन्दा; having said that=यसो भने पनि; basically=मूलतः; by the way=अँ साँच्ची; to sum up=सारांशमा
+s: To be honest, I don't have an opinion on that. | साँच्चै भन्दा, त्यसमा मेरो कुनै राय छैन।
+s: The thing is, we don't have enough money. | कुरा के भने, हामीसँग पर्याप्त पैसा छैन।
+s: It's a great city. Having said that, it's expensive. | त्यो राम्रो सहर हो। यसो भने पनि महँगो छ।
+s: That's a good question. Let me think for a second. | राम्रो प्रश्न। एकछिन सोच्न दिनुहोस्।
+s: Speaking of food, have you had lunch? | खानाको कुरा गर्दा, lunch खानुभयो?
+g: ___, how is your mother doing?|By the way|To sum up|In contrast|नयाँ कुरा सुरु: By the way।
+g: He's strict. ___ said that, he's fair.|Having|To|Have|having said that।
+g: To ___ honest, I forgot.|be|being|is|to be honest।
+g: What I'm trying to ___ is that we need help.|say|tell|speak|What I'm trying to say is…।
+
+# शब्दको मिहीन अर्थ
+n: Shades of meaning
+r: नजिकको अर्थ भए पनि भाव फरक: slim (राम्रो) / skinny (नराम्रो), cheap (कमसल पनि) / affordable, childish / childlike। लेख्नुअघि भाव सोच्ने।
+x: Our company sells cheap products of high quality. | Our company sells affordable, high-quality products.
+v: affordable=किन्न सकिने मूल्यको; stubborn=जिद्दी; determined=दृढ; curious=जिज्ञासु; nosy=अरूको कुरामा चासो राख्ने
+s: She is determined, not stubborn. | उनी दृढ छिन्, जिद्दी होइनन्।
+s: The hotel offers affordable rooms. | hotel ले किन्न सकिने मूल्यमा कोठा दिन्छ।
+s: He is curious about other cultures. | ऊ अरू संस्कृतिबारे जिज्ञासु छ।
+s: My neighbour is rather nosy. | मेरो छिमेकी अरूको कुरामा अलि बढी चासो राख्छ।
+s: It was a challenging but rewarding job. | त्यो चुनौतीपूर्ण तर सन्तोषजनक काम थियो।
+g: Which is a compliment?|You look slim.|You look skinny.|You look bony.|slim सकारात्मक, अरू नकारात्मक।
+g: He is careful with money. (सकारात्मक)|thrifty|stingy|greedy|thrifty = किफायती, stingy = कन्जुस।
+g: A more formal word for "get" is ___.|obtain|grab|pick|obtain औपचारिक हो।
+g: She is very ___. She never gives up. (सकारात्मक)|persistent|pushy|stubborn|persistent = लागिरहने।
+
+# Idioms र रूपक
+n: Idioms and metaphors
+r: समाचार, meeting र film मा धेरै सुनिने: the tip of the iceberg, a blessing in disguise, the ball is in your court। एउटै कुराकानीमा धेरै नराख्ने।
+x: The ball is in your side. | The ball is in your court.
+v: the tip of the iceberg=समस्याको सानो देखिने भाग; a blessing in disguise=सुरुमा नराम्रो तर पछि राम्रो भएको कुरा; bite the bullet=गाह्रो काम आँट गरेर गर्नु; once in a blue moon=विरलै; sit on the fence=कुनै पक्ष नलिनु
+s: Losing that job was a blessing in disguise. | त्यो जागिर गुम्नु पछि गएर राम्रै भयो।
+s: These complaints are just the tip of the iceberg. | यी गुनासा त समस्याको सानो भाग मात्र हुन्।
+s: I've made my offer. The ball is in your court. | मैले offer दिइसकेँ। अब निर्णय तपाईंको हातमा छ।
+s: He visits us once in a blue moon. | ऊ हामीलाई भेट्न विरलै आउँछ।
+s: Stop sitting on the fence and decide. | दोधारमा बस्न छोडेर निर्णय गर्नुहोस्।
+g: I hate dentists, but I'll have to bite the ___.|bullet|stone|gun|bite the bullet।
+g: We only see the tip of the ___.|iceberg|mountain|ice|tip of the iceberg।
+g: He won't choose a side. He's sitting on the ___.|fence|wall|chair|sit on the fence।
+g: It seemed bad at first, but it was a blessing in ___.|disguise|surprise|secret|a blessing in disguise।
+
+# Negotiation: मोलतोल
+n: Negotiation
+r: सर्त राखेर दिने: If you could…, we would be prepared to…। "No" को सट्टा "I'm afraid that's a little beyond our budget"।
+x: Your price is too much. Reduce it! | I'm afraid that's beyond our budget. Is there any flexibility on the price?
+v: budget=बजेट; compromise=सम्झौता, बीचको बाटो; flexible=लचिलो; terms=सर्तहरू; discount=छुट
+s: Is there any flexibility on the price? | मूल्यमा केही मिलाउन सकिन्छ?
+s: If you ordered more, we could offer a discount. | बढी order गर्नुभए हामी छुट दिन सक्थ्यौं।
+s: I'm afraid that's beyond our budget. | माफ गर्नुहोस्, त्यो हाम्रो budget भन्दा बाहिर छ।
+s: Let's try to meet halfway. | दुवैले अलिअलि छोडेर मिलौं।
+s: We would be prepared to sign today on those terms. | ती सर्तमा हामी आजै sign गर्न तयार हुने थियौं।
+g: We'd be prepared ___ pay in advance.|to|for|on|prepared to + verb।
+g: Could we meet ___ on the price?|halfway|middle|center|meet halfway।
+g: If you lowered the price, we ___ order more.|would|will have|did|second conditional: would।
+g: Both sides had to ___ to reach a deal.|compromise|promise|comply on|सम्झौता गर्नु: compromise।
+
+# Presentation दिने
+n: Giving a presentation
+r: सुरुमा बाटो देखाउने: I'll begin by…, then I'll move on to…। बीचमा: As you can see…। प्रश्न नआए: That's a great question. Let me get back to you on that.
+x: Now I will discuss about the results. | Now I will discuss the results.
+v: outline=रूपरेखा; highlight=मुख्य कुरा देखाउनु; audience=श्रोता; summarise=सारांश दिनु; remarkable=उल्लेखनीय
+s: I'll begin by outlining the problem. | म समस्याको रूपरेखाबाट सुरु गर्छु।
+s: As you can see from this chart, sales are growing. | यो chart मा देखिएझैँ बिक्री बढिरहेको छ।
+s: That brings me to my next point. | यसले मलाई अर्को बुँदामा लैजान्छ।
+s: Let me highlight three key points. | म तीनवटा मुख्य बुँदा देखाउन चाहन्छु।
+s: I'd be happy to take any questions. | कुनै प्रश्न भए खुसीसाथ जवाफ दिन्छु।
+g: Let's move ___ to the next slide.|on|up|in|move on to।
+g: I'd like to ___ the main risks.|discuss|discuss about|talk|discuss पछि about आउँदैन।
+g: To ___ up, we need more staff.|sum|end|total|to sum up।
+g: I'll start ___ introducing the team.|by|with to|from|start by + -ing।
+
+# कूटनीतिक feedback
+n: Diplomatic feedback
+r: पहिले राम्रो पक्ष, अनि सुधार: The report is well structured. It might be worth adding…। slightly, a bit, perhaps ले कडापन घटाउँछ।
+x: Your report is bad. | The report is a good start, but it could be clearer in places.
+v: constructive=रचनात्मक; clarify=स्पष्ट पार्नु; slightly=अलिकति; impressive=प्रभावशाली; room for improvement=सुधारको ठाउँ
+s: It might be worth adding a few examples. | केही उदाहरण थप्नु राम्रो हुन सक्छ।
+s: There is still some room for improvement. | अझै केही सुधारको ठाउँ छ।
+s: Could you clarify what you mean by this? | यसको मतलब के हो स्पष्ट पारिदिनुहुन्छ?
+s: The design is impressive, though the text is slightly long. | design प्रभावशाली छ, तर text अलि लामो छ।
+s: Perhaps we could try a different approach. | सायद हामी अर्को तरिका अपनाउन सक्छौं।
+g: It might be worth ___ the title.|changing|to change|change|be worth + -ing।
+g: There's room ___ improvement.|for|of|to|room for improvement।
+g: You ___ want to check the figures again.|might|must to|are|विनम्र सुझाव: You might want to।
+g: I'm not entirely ___ about the second part.|convinced|convincing|convince|म विश्वस्त छैन: convinced।
+
+# Academic argument
+n: Academic argument
+r: दाबी → प्रमाण → व्याख्या → विपरीत तर्क। भाषा: It is often argued that…, Critics point out that…, This implies that…। I think कम प्रयोग गर्ने।
+x: I think that phones are bad because everybody knows it. | It is often argued that excessive phone use harms concentration.
+v: argue=तर्क गर्नु; benefit=फाइदा; critic=आलोचक; imply=संकेत गर्नु; excessive=अत्यधिक
+s: It is often argued that technology isolates people. | प्रविधिले मान्छेलाई एक्लो बनाउँछ भन्ने तर्क प्रायः गरिन्छ।
+s: Critics point out that the study was small. | अध्ययन सानो थियो भनेर आलोचकहरू औंल्याउँछन्।
+s: This implies that education alone is not enough. | यसले शिक्षा मात्र पर्याप्त छैन भन्ने संकेत गर्छ।
+s: There is little evidence to support this claim. | यो दाबीलाई समर्थन गर्ने प्रमाण कमै छ।
+s: On balance, the benefits outweigh the risks. | समग्रमा, फाइदा जोखिमभन्दा बढी छन्।
+g: The benefits ___ the costs.|outweigh|overweight|outweight|outweigh = बढी महत्त्व हुनु।
+g: ___ is no evidence for this claim.|There|It|That|There is no evidence।
+g: The author ___ that taxes should rise.|argues|discusses|talks|argue that; discuss पछि that आउँदैन।
+g: ___ the one hand, it creates jobs.|On|In|At|on the one hand।
+
+# Paraphrasing
+n: Paraphrasing
+r: एउटै कुरा अर्कै शब्द र संरचनामा भन्ने: समानार्थी शब्द, active ↔ passive, verb ↔ noun, clause क्रम बदल्ने। IELTS Writing र Speaking मा अति उपयोगी।
+x: Many people think… (हरेक पटक उही) | It is widely believed that… / A common view is that…
+v: widely=व्यापक रूपमा; common=साझा, सामान्य; majority=बहुमत; in other words=अर्को शब्दमा; equivalent=समान अर्थको
+s: It is widely believed that exercise reduces stress. | व्यायामले तनाव घटाउँछ भन्ने व्यापक विश्वास छ।
+s: The majority of people live in cities. | बहुमत मान्छे सहरमा बस्छन्।
+s: In other words, we are losing money. | अर्को शब्दमा, हामी घाटामा छौं।
+s: The number of cars has doubled in ten years. | दस वर्षमा car को संख्या दोब्बर भएको छ।
+s: Those who smoke are more likely to fall ill. | चुरोट खानेहरू बिरामी पर्ने सम्भावना बढी हुन्छ।
+g: "Many people" = ___|a large number of people|a large amount of people|a big people|people गन्न मिल्छ: number।
+g: "She can't come because she's ill." = Her ___ prevents her from coming.|illness|ill|illed|noun रूप: illness।
+g: "It's possible that he forgot." = He ___ forgotten.|may have|must|should have|सम्भावना: may have + pp।
+g: "They built it in 1990." = It ___ in 1990.|was built|has built|built|active → passive।
+
+# शक्तिशाली adverb जोडी
+n: Strong adverb pairs
+r: very लाई मात्र भर नपर्ने: highly recommended, deeply concerned, strongly disagree, bitterly cold, fully aware। यी जोडी सँगै सम्झने।
+x: I very recommend this book. | I highly recommend this book.
+v: highly=अत्यधिक; deeply=गहिरो रूपमा; strongly=दृढतापूर्वक; fully aware=पूर्ण रूपमा जानकार; virtually=लगभग
+s: I highly recommend this restaurant. | म यो restaurant को जोडदार सिफारिस गर्छु।
+s: We are deeply concerned about the delay. | हामी ढिलाइप्रति गहिरो चिन्तित छौं।
+s: I strongly disagree with that decision. | म त्यो निर्णयसँग दृढ रूपमा असहमत छु।
+s: It is virtually impossible to finish today. | आज सक्नु लगभग असम्भव छ।
+s: She is fully aware of the risks. | उनी जोखिमबारे पूर्ण रूपमा जानकार छिन्।
+g: I ___ agree with you.|completely|highly|bitterly|completely agree।
+g: He was ___ injured in the accident.|seriously|strongly|highly|seriously injured।
+g: It is ___ unlikely that they will win.|highly|strongly|bitterly|highly unlikely।
+g: It was ___ cold last night.|bitterly|deeply|strongly|bitterly cold।
+
+# Informal → Formal
+n: Informal to formal
+r: कुराकानीमा phrasal verb, औपचारिक लेखाइमा एक शब्द: find out → discover, put off → postpone, look into → investigate, go up → increase।
+x: The committee will look into the problem and put off the vote. (अनौपचारिक) | The committee will investigate the problem and postpone the vote.
+v: postpone=पर सार्नु; thoroughly=राम्ररी, पूर्ण रूपमा; tolerate=सहनु; eliminate=हटाउनु; require=आवश्यक पर्नु
+s: The meeting has been postponed until further notice. | अर्को सूचना नआएसम्म meeting पर सारिएको छ।
+s: We will investigate the matter thoroughly. | हामी यो विषयको राम्ररी छानबिन गर्नेछौं।
+s: The company requires all staff to attend. | company ले सबै कर्मचारी उपस्थित हुनुपर्ने भनेको छ।
+s: Such behaviour will not be tolerated. | यस्तो व्यवहार सहिने छैन।
+s: The new system eliminates human error. | नयाँ प्रणालीले मानवीय गल्ती हटाउँछ।
+g: "put off" (formal) = ___|postpone|cancel|reject|put off = postpone।
+g: "look into" (formal) = ___|investigate|inspire|observe|look into = investigate।
+g: "put up with" (formal) = ___|tolerate|construct|support|put up with = tolerate।
+g: "get rid of" (formal) = ___|eliminate|obtain|release|get rid of = eliminate।
+
+# प्रभावकारी कथन
+n: Powerful storytelling
+r: "I was scared" नभनी देखाउने: My hands were shaking. कथा जीवन्त बनाउन छोटो वाक्य, इन्द्रियका विवरण र बीचमा एउटा प्रश्न राख्ने।
+x: It was very bad and I was very afraid. | My hands were shaking, and I could hardly breathe.
+v: tremble=काँप्नु; whisper=साउती गर्नु; glance=झट्ट हेर्नु; silence=मौनता; relief=राहत
+s: My hands were trembling as I opened the letter. | चिठी खोल्दा मेरा हात काँपिरहेका थिए।
+s: She glanced at me and whispered something. | उनले मलाई झट्ट हेरिन् र केही साउती गरिन्।
+s: The silence seemed to last forever. | त्यो मौनता कहिल्यै नसकिने जस्तो लाग्यो।
+s: To my relief, everyone was safe. | मलाई राहत भयो, सबै सुरक्षित थिए।
+s: Little did I know that my life was about to change. | मेरो जीवन बदलिन लागेको छ भन्ने मलाई थाहै थिएन।
+g: Little ___ I know what was coming.|did|do had|was|Little ले inversion ल्याउँछ: did I।
+g: He opened the door as ___ as he could.|quietly|quiet|quietness|verb को व्याख्या: adverb।
+g: I could ___ believe my eyes.|hardly|hard|not hardly|hardly = मुस्किलले, आफैं नकारात्मक।
+g: The sun was setting ___ the hills.|behind|among to|between|पहाड पछाडि: behind।
+
+# Debate: बहस
+n: Debate
+r: जवाफ दिने ढाँचा: Acknowledge → Counter → Evidence। "While I accept that…, the fact remains that…"। मान्छेलाई होइन, तर्कलाई जवाफ दिने।
+x: You are stupid because that is false. | I'm afraid that claim doesn't stand up to scrutiny.
+v: counterargument=विपरीत तर्क; assumption=मान्यता, अनुमान; flaw=कमजोरी, त्रुटि; overlook=नदेख्नु, छुटाउनु; concede=(हार/कुरा) स्वीकार्नु
+s: While I accept that point, it overlooks the cost. | त्यो कुरा मान्छु, तर त्यसले खर्चलाई बिर्सेको छ।
+s: Your argument is based on a false assumption. | तपाईंको तर्क गलत मान्यतामा आधारित छ।
+s: The fact remains that many people cannot afford it. | धेरै मान्छेले किन्न सक्दैनन् भन्ने सत्य यथावत् छ।
+s: Let me address your first concern. | पहिले तपाईंको पहिलो चिन्ताको जवाफ दिन्छु।
+s: I would go even further and say it is dangerous. | म त अझ अगाडि बढेर यो खतरनाक छ भन्छु।
+g: ___ I accept your point, I still disagree.|While|Despite|However|clause अगाडि While/Although।
+g: That argument has a serious ___.|flaw|flow|floor|flaw = कमजोरी।
+g: The fact ___ that we need more data.|remains|stays on|remain|the fact remains that।
+g: You seem to have ___ an important detail.|overlooked|looked over it|oversee|overlook = छुटाउनु।
+
+# आफ्नो परिचय: professional
+n: Professional introduction
+r: ६० सेकेन्डको परिचय: को हुँ → के गर्छु → एउटा उपलब्धि → अब के चाहन्छु। रटेको जस्तो नसुनियोस्, तर संरचना तयार राख्ने।
+x: Myself Ramesh and I am working as supervisor since 2019. | I'm Ramesh, and I've been working as a supervisor since 2019.
+v: background=पृष्ठभूमि; specialise in=विशेषज्ञता राख्नु; achievement=उपलब्धि; passionate=उत्साही; contribute=योगदान दिनु
+s: I've been working as a supervisor since 2019. | म 2019 देखि supervisor को रूपमा काम गरिरहेको छु।
+s: I specialise in warehouse management. | मेरो विशेषज्ञता warehouse management मा छ।
+s: My biggest achievement was training forty new employees. | मेरो सबैभन्दा ठूलो उपलब्धि चालीस नयाँ कर्मचारीलाई तालिम दिनु थियो।
+s: I'm now looking for a role where I can contribute more. | अब म बढी योगदान दिन सक्ने भूमिका खोज्दैछु।
+s: What drew me to this company was its reputation. | मलाई यो company तर्फ तान्ने कुरा यसको प्रतिष्ठा थियो।
+g: I specialise ___ digital marketing.|in|on|at|specialise in।
+g: I have a background ___ engineering.|in|of|on|a background in।
+g: I'm passionate ___ teaching.|about|for|of|passionate about।
+g: I've been in this field ___ over a decade.|for|since|from|अवधि: for।

@@ -1,0 +1,314 @@
+# Past continuous
+n: Past continuous
+r: बितेको कुनै बेला भइरहेको काम: was/were + verb-ing। लामो काम चल्दाचल्दै छोटो काम भयो भने when + simple past।
+x: I was cook when he called. | I was cooking when he called.
+v: suddenly=अचानक; while=गरिरहेको बेला; accident=दुर्घटना; notice=याद गर्नु, देख्नु; power cut=बत्ती जानु
+s: I was sleeping when you called. | तपाईंले call गर्दा म सुतिरहेको थिएँ।
+s: It was raining all night. | रातभरि पानी परिरहेको थियो।
+s: What were you doing at eight? | आठ बजे तपाईं के गर्दै हुनुहुन्थ्यो?
+s: They were eating when the power went out. | बत्ती जाँदा उनीहरू खाँदै थिए।
+s: I noticed him while I was waiting. | पर्खिरहेको बेला मैले उसलाई देखेँ।
+g: I ___ TV when the guests arrived.|was watching|watched already|am watching|चलिरहेको लामो काम: was watching।
+g: While she was driving, her phone ___.|rang|was ring|rings|छोटो काम simple past मा।
+g: ___ you working at ten last night?|Were|Did|Was|you सँग Were + -ing।
+g: He was running when he ___ his leg.|broke|was breaking|breaks|अचानक भएको छोटो काम।
+
+# Used to
+n: Used to
+r: पहिले गरिन्थ्यो, अहिले गरिँदैन: used to + verb। प्रश्न र नकारात्मकमा did आएकाले use to हुन्छ।
+x: I didn't used to like tea. | I didn't use to like tea.
+v: childhood=बाल्यकाल; village=गाउँ; anymore=अब उप्रान्त; quit=छोड्नु; habit=बानी
+s: I used to live in a village. | म पहिले गाउँमा बस्थेँ।
+s: He used to smoke, but he quit. | ऊ पहिले चुरोट खान्थ्यो, तर छोड्यो।
+s: We used to walk to school. | हामी पहिले हिँडेर school जान्थ्यौं।
+s: Did you use to play football? | तपाईं पहिले football खेल्नुहुन्थ्यो?
+s: She doesn't work here anymore. | उनी अब यहाँ काम गर्दिनन्।
+g: I ___ long hair, but I cut it.|used to have|use to have|am used have|पहिले थियो, अहिले छैन।
+g: Did she ___ to work here?|use|used|using|did पछि use।
+g: He ___ use to like spicy food.|didn't|wasn't|hasn't|नकारात्मक: didn't use to।
+g: They used to ___ in Butwal.|live|living|lived|used to पछि सादा verb।
+
+# Going to / Will
+n: Going to and will
+r: पहिले नै सोचिसकेको योजनामा going to, बोल्दाबोल्दै गरेको निर्णयमा will। भेट्ने समय तय भइसकेको छ भने present continuous।
+x: The phone is ringing. I am going to answer it now! | The phone is ringing. I'll answer it!
+v: plan=योजना; decide=निर्णय गर्नु; weekend=सप्ताहन्त; visit=भेट्न जानु; save money=पैसा बचाउनु
+s: I am going to learn to drive this year. | म यो वर्ष गाडी चलाउन सिक्ने योजनामा छु।
+s: We are going to visit my parents. | हामी मेरा आमाबुबालाई भेट्न जाँदैछौं।
+s: Don't worry, I'll help you. | चिन्ता नगर्नुहोस्, म सहयोग गर्छु।
+s: I am meeting the manager at three. | म तीन बजे manager लाई भेट्दैछु।
+s: Look at the clouds. It's going to rain. | बादल हेर्नुहोस्। पानी पर्ने भयो।
+g: We bought the tickets. We ___ to Pokhara on Friday.|are going|will to go|goes|टिकट किनिसकेको, योजना तय छ।
+g: This bag is heavy. – I ___ it for you.|will carry|am carry|carried|भर्खरै गरेको निर्णय: will।
+g: She is going to ___ a business.|start|starts|starting|going to पछि सादा verb।
+g: What are you ___ to do after work?|going|will|go|are you going to…?
+
+# Must / Have to / Should
+n: Must, have to and should
+r: must र have to = गर्नैपर्छ, should = गर्दा राम्रो (सल्लाह)। mustn't = गर्नै हुँदैन, don't have to = गर्नु जरुरी छैन।
+x: You must to wear a helmet. | You must wear a helmet.
+v: rule=नियम; advice=सल्लाह; safety=सुरक्षा; necessary=आवश्यक; allowed=अनुमति भएको
+s: You must wear a helmet. | तपाईंले helmet लगाउनैपर्छ।
+s: I have to wake up early. | मलाई सबेरै उठ्नुपर्छ।
+s: You should see a doctor. | तपाईंले doctor लाई देखाउनुपर्छ।
+s: You mustn't smoke here. | यहाँ चुरोट खान मिल्दैन।
+s: You don't have to pay today. | आज पैसा तिर्नु पर्दैन।
+g: It's a holiday. You ___ come to work.|don't have to|mustn't|shouldn't to|जरुरी छैन: don't have to।
+g: You look tired. You ___ rest.|should|should to|have|सल्लाह: should + verb।
+g: This is a hospital. You ___ make noise.|mustn't|don't have to|haven't|मनाही: mustn't।
+g: She ___ to finish it by five.|has|must|should|to अगाडि has/have मात्र आउँछ।
+
+# Some / Any / Nothing
+n: Some, any and nothing
+r: सकारात्मकमा some, प्रश्न र नकारात्मकमा any। nobody, nothing, nowhere आफैं नकारात्मक हुन्, त्यसैले फेरि not लगाउँदैनौं।
+x: I don't know nothing. | I don't know anything.
+v: anyone=कोही पनि; nobody=कोही पनि होइन; everywhere=जताततै; somewhere=कतै; empty=खाली
+s: There is nobody in the office. | office मा कोही छैन।
+s: I have something for you. | मसँग तपाईंका लागि केही छ।
+s: Is anyone at home? | घरमा कोही हुनुहुन्छ?
+s: We looked everywhere, but we found nothing. | हामीले जताततै हेर्‍यौं, तर केही भेटेनौं।
+s: I don't have any questions. | मेरो कुनै प्रश्न छैन।
+g: I didn't see ___ there.|anyone|no one|nobody|didn't छ, त्यसैले any-।
+g: There isn't ___ milk left.|any|some|no|नकारात्मकमा any।
+g: ___ knows the answer. It's a secret.|Nobody|Anybody|Not anybody|"कसैलाई थाहा छैन": Nobody।
+g: Everyone ___ here.|is|are|be|everyone लाई एकवचन मानिन्छ।
+
+# कति पटक र कसरी
+n: Adverbs of frequency and manner
+r: always, usually, sometimes, never मुख्य verb अगाडि तर am/is/are पछि आउँछन्। "कसरी" भन्न adjective मा -ly: slow → slowly; तर good → well, fast → fast।
+x: She speaks English very good. | She speaks English very well.
+v: usually=प्रायः; rarely=विरलै; carefully=होसियारीसाथ; well=राम्ररी; once a week=हप्ताको एक पटक
+s: I usually get up at six. | म प्रायः छ बजे उठ्छु।
+s: He is never late. | ऊ कहिल्यै ढिला हुँदैन।
+s: Please drive carefully. | कृपया होसियारीसाथ गाडी चलाउनुहोस्।
+s: She speaks English well. | उनी राम्रो English बोल्छिन्।
+s: We go to the market once a week. | हामी हप्ताको एक पटक बजार जान्छौं।
+g: He ___ late for work.|is always|always is been|always be|always am/is/are पछि।
+g: She sings ___.|beautifully|beautiful|beauty|verb को व्याख्या: -ly।
+g: They work very ___.|hard|hardly|hardy|hard नै adverb हो; hardly = मुस्किलले।
+g: I ___ eat meat. Maybe once a year.|rarely|usually|always|वर्षमा एक पटक = विरलै।
+
+# Phrasal verbs: दैनिक जीवन
+n: Phrasal verbs for daily life
+r: verb + सानो शब्द मिलेर नयाँ अर्थ बन्छ: turn on = खोल्नु/बाल्नु, put on = लगाउनु, look for = खोज्नु। it वा them बीचमा राखिन्छ: turn it off।
+x: Turn off it. | Turn it off.
+v: turn on=बाल्नु, खोल्नु; put on=(लुगा) लगाउनु; look for=खोज्नु; pick up=उठाउनु, लिन जानु; give up=हार मान्नु, छोड्नु
+s: Please turn off the lights. | कृपया बत्ती निभाउनुहोस्।
+s: I am looking for my keys. | म मेरो साँचो खोज्दैछु।
+s: Put on your jacket. It's cold. | jacket लगाउनुहोस्। जाडो छ।
+s: Can you pick me up at six? | छ बजे मलाई लिन आउन सक्नुहुन्छ?
+s: Don't give up now. | अहिले हार नमान्नुहोस्।
+g: It's dark. Please turn ___ the light.|on|off|up|अँध्यारो छ, बाल्ने: turn on।
+g: I lost my wallet. I'm looking ___ it.|for|at|after|खोज्नु: look for।
+g: The music is loud. Please turn ___.|it down|down it|it on|it बीचमा; आवाज घटाउनु: turn down।
+g: He gave ___ smoking last year.|up|on|off|छोड्नु: give up।
+
+# Present perfect / Simple past
+n: Present perfect or simple past
+r: कहिले भयो भन्ने समय दिएमा simple past; समय नदिई अनुभव वा नतिजा भनेमा present perfect। yesterday, last year, ago सँग have/has आउँदैन।
+x: I have seen him yesterday. | I saw him yesterday.
+v: ago=अघि; experience=अनुभव; abroad=विदेश; twice=दुई पटक; recently=हालसालै
+s: I have been to Qatar twice. | म दुई पटक Qatar गएको छु।
+s: I went there two years ago. | म दुई वर्षअघि त्यहाँ गएको थिएँ।
+s: She has lost her passport. | उनको passport हराएको छ।
+s: Have you ever worked in a hotel? | तपाईंले कहिल्यै hotel मा काम गर्नुभएको छ?
+s: He sent the money last night. | उसले हिजो राति पैसा पठायो।
+g: We ___ this house in 2020.|bought|have bought|buy|2020 मा: सकिएको समय।
+g: I ___ never flown before.|have|did|was|अहिलेसम्मको अनुभव: have never।
+g: ___ you see her last week?|Did|Have|Were|last week छ: Did।
+g: Look! Someone ___ the window.|has broken|has broke|breaks|नतिजा अहिले देखिन्छ।
+
+# For / Since / Yet / Already
+n: For, since, yet and already
+r: for + अवधि (two years), since + सुरु भएको बेला (2022, Monday)। already = पहिले नै, yet = अझै/अहिलेसम्म (प्रश्न र नकारात्मकमा, वाक्यको अन्त्यमा)।
+x: I have lived here since five years. | I have lived here for five years.
+v: since=देखि; yet=अझै, अहिलेसम्म; still=अझै पनि; for ages=निकै लामो समयदेखि; both=दुवै
+s: I have worked here for three years. | मैले यहाँ तीन वर्षदेखि काम गरेको छु।
+s: She has been sick since Monday. | उनी सोमबारदेखि बिरामी छिन्।
+s: I haven't finished yet. | मैले अझै सकेको छैन।
+s: We have already eaten. | हामीले पहिले नै खाइसक्यौं।
+s: How long have you known him? | तपाईंले उसलाई कहिलेदेखि चिन्नुभएको छ?
+g: He has been here ___ 2022.|since|for|from|सुरु भएको बेला: since।
+g: They have been married ___ ten years.|for|since|ago|अवधि: for।
+g: Have you called her ___?|yet|already not|since|प्रश्नको अन्त्यमा yet।
+g: How long ___ you lived in Malaysia?|have|did|are|अहिलेसम्म चलिरहेको: have।
+
+# First conditional
+n: First conditional
+r: भविष्यमा साँच्चै हुन सक्ने कुरा: If + simple present, will + verb। if भएको भागमा will आउँदैन।
+x: If it will rain, we will stay home. | If it rains, we will stay home.
+v: if=यदि; miss=छुटाउनु; hurry=हतार गर्नु; pass=पास हुनु; unless=नभएसम्म, नगरेमा
+s: If it rains, we will stay home. | पानी पर्‍यो भने हामी घरमै बस्छौं।
+s: If you hurry, you will catch the bus. | हतार गर्नुभयो भने bus भेट्नुहुन्छ।
+s: I will call you if I need help. | सहयोग चाहियो भने म call गर्छु।
+s: What will you do if you fail? | fail हुनुभयो भने के गर्नुहुन्छ?
+s: We will be late unless we leave now. | अहिले ननिस्के हामी ढिला हुन्छौं।
+g: If she ___, I will tell her.|calls|will call|called|if पछि simple present।
+g: If you study hard, you ___ pass.|will|are|did|नतिजा: will।
+g: I won't go ___ you come with me.|unless|if not|because|नआएसम्म: unless।
+g: If they don't pay, we ___ start the work.|won't|didn't|aren't|नतिजा नकारात्मक: won't।
+
+# When / Zero conditional
+n: When and zero conditional
+r: सधैं सत्य हुने कुरा: If/When + simple present, simple present। भविष्यमा पनि when, before, after, as soon as पछि will आउँदैन।
+x: I will call you when I will arrive. | I will call you when I arrive.
+v: boil=उम्लनु; as soon as=हुनेबित्तिकै; heat=तताउनु; before=भन्दा पहिले; until=सम्म
+s: If you heat ice, it melts. | बरफ तताउनुभयो भने पग्लिन्छ।
+s: When I am tired, I listen to music. | थाकेको बेला म music सुन्छु।
+s: I will text you as soon as I land. | उत्रिनेबित्तिकै म message गर्छु।
+s: Wait here until I come back. | म नफर्कुन्जेल यहीँ पर्खनुहोस्।
+s: Check the bill before you pay. | तिर्नुअघि bill जाँच्नुहोस्।
+g: Water ___ if you heat it to 100 degrees.|boils|will boiling|boiled|सधैं सत्य: simple present।
+g: I'll tell him when I ___ him.|see|will see|saw|when पछि will आउँदैन।
+g: Wash your hands ___ you eat.|before|until|as soon|खानुभन्दा पहिले।
+g: As soon as the rain ___, we will leave.|stops|will stop|stopped|as soon as पछि simple present।
+
+# Gerund / Infinitive
+n: Gerund and infinitive
+r: enjoy, finish, avoid, mind पछि verb-ing। want, decide, hope, need, plan पछि to + verb। at, for, without जस्ता preposition पछि सधैं -ing।
+x: I enjoy to cook. | I enjoy cooking.
+v: enjoy=रमाउनु; avoid=टाढा रहनु, नगर्नु; hope=आशा गर्नु; mind=आपत्ति मान्नु; agree=सहमत हुनु
+s: I enjoy cooking for my family. | मलाई परिवारका लागि खाना पकाउन रमाइलो लाग्छ।
+s: She decided to change her job. | उनले जागिर बदल्ने निर्णय गरिन्।
+s: Would you mind opening the window? | झ्याल खोलिदिनुहुन्छ?
+s: Thank you for helping me. | मलाई सहयोग गर्नुभएकोमा धन्यवाद।
+s: He left without saying goodbye. | ऊ बिदा नभनी गयो।
+g: I finished ___ the report.|writing|to write|write|finish + -ing।
+g: They want ___ a bigger house.|to buy|buying|buy|want + to।
+g: He is good at ___ problems.|solving|solve|to solve|preposition पछि -ing।
+g: We hope ___ you soon.|to see|seeing|see|hope + to।
+
+# Who / Which / That
+n: Who, which and that
+r: मान्छेका लागि who, वस्तुका लागि which, दुवैका लागि that। ठाउँका लागि where। यसले दुई वाक्य एउटा बनाउँछ।
+x: The man which called you is here. | The man who called you is here.
+v: neighbour=छिमेकी; owner=मालिक; restaurant=भोजनालय; repair=मर्मत गर्नु; invite=निम्त्याउनु
+s: The man who called you is my uncle. | तपाईंलाई call गर्ने मान्छे मेरो काका हुनुहुन्छ।
+s: This is the phone that I bought yesterday. | मैले हिजो किनेको phone यही हो।
+s: The restaurant where we met is closed. | हामी भेटेको restaurant बन्द भएको छ।
+s: I know someone who can repair it. | यो मर्मत गर्न सक्ने मान्छे म चिन्छु।
+s: Everything that he said was true. | उसले भनेको सबै कुरा साँचो थियो।
+g: The woman ___ lives next door is a doctor.|who|which|where|मान्छे: who।
+g: This is the town ___ I grew up.|where|which|who|ठाउँ जहाँ: where।
+g: I like films ___ make me laugh.|that|who|where|वस्तु: that।
+g: The boy ___ bike was stolen is crying.|whose|who|which|"जसको": whose।
+
+# Phrasal verbs: काममा
+n: Phrasal verbs at work
+r: काममा धेरै सुनिने: fill in = फारम भर्नु, carry on = जारी राख्नु, find out = पत्ता लगाउनु, put off = पर सार्नु, set up = सुरु/जडान गर्नु।
+x: We must find it the reason. | We must find out the reason.
+v: find out=पत्ता लगाउनु; fill in=(फारम) भर्नु; put off=पर सार्नु; set up=स्थापना गर्नु, मिलाउनु; run out of=सकिनु
+s: Please fill in this form. | कृपया यो फारम भर्नुहोस्।
+s: We have run out of paper. | हाम्रो paper सकिएको छ।
+s: They put off the meeting until Monday. | उनीहरूले meeting सोमबारसम्म पर सारे।
+s: I need to find out what happened. | के भयो मैले पत्ता लगाउनुपर्छ।
+s: He set up his own company. | उसले आफ्नै company स्थापना गर्‍यो।
+g: We ran out ___ time.|of|from|off|run out of।
+g: Can you find ___ who called?|out|on|up|पत्ता लगाउनु: find out।
+g: Don't put it ___ any longer. Do it today.|off|on|up|पर सार्नु: put off।
+g: Sorry to interrupt. Please carry ___.|on|out|off|जारी राख्नु: carry on।
+
+# The / a / केही नराख्ने
+n: A, an and the
+r: पहिलो पटक भन्दा a, दुवैलाई थाहा भएको वा एउटै मात्र हुने कुरामा the। सामान्य रूपमा भन्दा (life, water, dogs), देश, भाषा र खानासँग प्रायः केही लाग्दैन।
+x: The life is short. | Life is short.
+v: sun=घाम, सूर्य; nature=प्रकृति; government=सरकार; university=विश्वविद्यालय; same=उही
+s: I saw a dog. The dog was hungry. | मैले एउटा कुकुर देखेँ। त्यो कुकुर भोको थियो।
+s: The sun rises in the east. | सूर्य पूर्वबाट उदाउँछ।
+s: Life is beautiful. | जीवन सुन्दर छ।
+s: She plays the guitar well. | उनी राम्रो guitar बजाउँछिन्।
+s: He works at a university in the USA. | ऊ USA को एउटा विश्वविद्यालयमा काम गर्छ।
+g: ___ moon looks beautiful tonight.|The|A|An|एउटै मात्र हुने: the moon।
+g: I had ___ breakfast at seven.|–|the|a|खानाको नाम अगाडि केही लाग्दैन।
+g: Kathmandu is ___ capital of Nepal.|the|a|an|एउटै राजधानी: the।
+g: He is ___ engineer.|an|the|–|पेसा भन्दा a/an।
+
+# Too / Enough / So / Such
+n: Too, enough, so and such
+r: too + adjective = चाहिनेभन्दा बढी (नराम्रो), adjective + enough = पर्याप्त। so + adjective, such a + adjective + noun।
+x: It is too much expensive. | It is too expensive.
+v: heavy=गह्रौं; crowded=भिडभाड भएको; strong=बलियो; narrow=साँघुरो; amazing=अचम्मको राम्रो
+s: This bag is too heavy for me. | यो झोला मेरा लागि धेरै नै गह्रौं छ।
+s: He is not old enough to vote. | उसको vote हाल्ने उमेर पुगेको छैन।
+s: The bus was so crowded that I couldn't sit. | bus मा यति भिड थियो कि म बस्न सकिनँ।
+s: It was such a good film. | त्यो कति राम्रो film थियो।
+s: We don't have enough chairs. | हामीसँग पर्याप्त कुर्सी छैन।
+g: The tea is ___ hot to drink.|too|enough|such|पिउनै नमिल्ने गरी तातो: too।
+g: She isn't tall ___ to reach it.|enough|too|so|adjective पछि enough।
+g: It was ___ a beautiful day.|such|so|too|a + noun अगाडि such।
+g: I was ___ tired that I slept at seven.|so|such|enough|so + adjective + that।
+
+# Question tags र छोटो जवाफ
+n: Question tags
+r: "होइन र?" भन्न question tag। वाक्य सकारात्मक भए tag नकारात्मक, वाक्य नकारात्मक भए tag सकारात्मक। सहमत हुँदा So do I / Neither do I।
+x: You are Nepali, isn't it? | You are Nepali, aren't you?
+v: agree with=सँग सहमत हुनु; neither=पनि होइन; actually=वास्तवमा; weather=मौसम; of course=अवश्य
+s: You are from Nepal, aren't you? | तपाईं नेपालबाट हो, होइन र?
+s: She doesn't eat meat, does she? | उनी मासु खाँदिनन्, हो नि?
+s: It's cold today, isn't it? | आज जाडो छ, हैन?
+s: I love momo. So do I. | मलाई momo मन पर्छ। मलाई पनि।
+s: I don't smoke. Neither do I. | म चुरोट खान्नँ। म पनि खान्नँ।
+g: He works here, ___?|doesn't he|isn't he|does he|works छ, tag मा doesn't।
+g: You haven't paid, ___?|have you|haven't you|did you|नकारात्मक वाक्य, सकारात्मक tag।
+g: I'm tired. – So ___ I.|am|do|have|am सँग So am I।
+g: I can't swim. – ___ can I.|Neither|So|Either|नकारात्मकमा सहमति: Neither।
+
+# Passive voice
+n: Passive voice
+r: कसले गर्‍यो भन्दा के भयो महत्त्वपूर्ण भए: be + past participle। हाल is/are made, भूत was/were made, भविष्य will be made।
+x: This house built in 1990. | This house was built in 1990.
+v: build=बनाउनु; steal=चोर्नु; deliver=पुर्‍याउनु; include=समावेश गर्नु; damage=बिगार्नु, क्षति
+s: This bridge was built in 1990. | यो पुल 1990 मा बनाइएको थियो।
+s: My phone was stolen on the bus. | मेरो phone bus मा चोरियो।
+s: Breakfast is included in the price. | मूल्यमा breakfast समावेश छ।
+s: The order will be delivered tomorrow. | order भोलि पुर्‍याइनेछ।
+s: English is spoken all over the world. | संसारभरि English बोलिन्छ।
+g: These shoes ___ in Nepal.|are made|are make|made is|be + past participle।
+g: The window ___ last night.|was broken|was broke|is break|हिजो: was + broken।
+g: The letter was written ___ my boss.|by|from|with|गर्ने मान्छे अगाडि by।
+g: You will ___ in cash.|be paid|paid|be pay|will be + past participle।
+
+# Because / Although / However
+n: Because, although and however
+r: because = किनभने, so = त्यसैले, although = भए तापनि, however = तर (नयाँ वाक्यको सुरुमा, पछि comma)। although सँग but एकै वाक्यमा राखिँदैन।
+x: Although he is rich, but he is unhappy. | Although he is rich, he is unhappy.
+v: although=भए तापनि; however=तर, यद्यपि; reason=कारण; instead=त्यसको सट्टा; result=नतिजा
+s: I stayed home because I was sick. | म बिरामी भएकाले घरमै बसेँ।
+s: Although it was late, we kept working. | ढिला भए पनि हामीले काम गरिरह्यौं।
+s: The room is small. However, it is clean. | कोठा सानो छ। तर सफा छ।
+s: I was tired, so I went to bed early. | म थाकेको थिएँ, त्यसैले चाँडै सुतेँ।
+s: He didn't call. He sent a message instead. | उसले call गरेन। बरु message पठायो।
+g: ___ the test was hard, she passed.|Although|Because|So|विपरीत कुरा: Although।
+g: He was late ___ of the traffic.|because|although|so|noun अगाडि because of।
+g: The food was good. ___, it was expensive.|However|Because|Although|नयाँ वाक्यमा विपरीत: However।
+g: I lost my key, ___ I couldn't open the door.|so|because|although|नतिजा: so।
+
+# Phone र online meeting
+n: Phone calls and online meetings
+r: phone मा आफ्नो परिचय This is … भनेर दिने, I am … होइन। नसुनिए "You're breaking up" वा "Could you speak up, please?" भन्ने।
+x: Hello, I am Ramesh speaking from Kathmandu. | Hello, this is Ramesh calling from Kathmandu.
+v: hold on=एकछिन पर्खनु; message=सन्देश; available=उपलब्ध; share=बाँड्नु, देखाउनु; mute=आवाज बन्द गर्नु
+s: Hello, this is Ramesh speaking. | Hello, म रमेश बोल्दैछु।
+s: Could I speak to Ms Lee, please? | के म Ms Lee सँग कुरा गर्न सक्छु?
+s: Hold on a moment, please. | कृपया एकछिन पर्खनुहोस्।
+s: Sorry, you are on mute. | माफ गर्नुहोस्, तपाईंको आवाज बन्द छ।
+s: Can everyone see my screen? | सबैले मेरो screen देख्नुभयो?
+g: Can I take a ___?|message|speak|calling|सन्देश लिनु: take a message।
+g: She isn't available. Could you call ___ later?|back|again back|return|फेरि call गर्नु: call back।
+g: I can't hear you. Could you speak ___?|up|on|over|ठूलो स्वरमा: speak up।
+g: Hello, ___ is Sita from the bank.|this|I|here|phone मा This is …।
+
+# कथा भन्ने तरिका
+n: Telling a story
+r: घटना क्रमले भन्ने: First, Then, After that, Suddenly, Finally। पृष्ठभूमिमा past continuous, मुख्य घटनामा simple past।
+x: Then he is running and I shouted. | Then he ran and I shouted.
+v: finally=अन्त्यमा; realise=थाहा पाउनु, बुझ्नु; shout=कराउनु; return=फर्काउनु, फर्कनु; luckily=भाग्यवश
+s: Last year I was travelling to Mustang. | गत वर्ष म मुस्ताङ जाँदै थिएँ।
+s: Suddenly, the bus stopped. | अचानक bus रोकियो।
+s: After that, we walked for two hours. | त्यसपछि हामी दुई घण्टा हिँड्यौं।
+s: Luckily, a driver helped us. | भाग्यवश एक जना driver ले सहयोग गरे।
+s: Finally, we reached the hotel at midnight. | अन्त्यमा हामी मध्यरातमा hotel पुग्यौं।
+g: I was walking home when I ___ a noise.|heard|was hear|hear|मुख्य घटना: simple past।
+g: ___, I realised that my bag was missing.|Suddenly|Although|Until|अचानक थाहा भयो।
+g: First we ate. ___ that, we went out.|After|Finally|While|त्यसपछि: After that।
+g: In the ___, everything was fine.|end|last|final|अन्त्यमा: In the end।

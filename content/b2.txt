@@ -1,0 +1,314 @@
+# Present perfect continuous
+n: Present perfect continuous
+r: सुरु भएर अझै चलिरहेको काम वा त्यसको असर देखिँदा: have/has been + verb-ing। "कति भइसक्यो/कति जना" भन्दा have done, "कति समयदेखि" भन्दा have been doing।
+x: I am waiting here since two hours. | I have been waiting here for two hours.
+v: improve=सुधार गर्नु; lately=हिजोआज, हालै; apply for=आवेदन दिनु; exhausted=अत्यन्तै थाकेको; constantly=निरन्तर
+s: I have been waiting for an hour. | म एक घण्टादेखि पर्खिरहेको छु।
+s: She has been studying all day, so she is exhausted. | उनी दिनभर पढिरहेकी छिन्, त्यसैले अत्यन्तै थाकेकी छिन्।
+s: How long have you been learning English? | तपाईं कहिलेदेखि English सिक्दै हुनुहुन्छ?
+s: My English has been improving lately. | हिजोआज मेरो English सुध्रिँदै गएको छ।
+s: He has been applying for jobs since March. | ऊ मार्चदेखि जागिरका लागि आवेदन दिइरहेको छ।
+g: Your eyes are red. Have you ___?|been crying|cried since|being crying|असर देखिएको, चलिरहेको काम।
+g: I have ___ three emails this morning.|written|been writing|wrote|कति वटा सकियो: have written।
+g: It has been raining ___ morning.|since|for|from|सुरु भएको बेला: since।
+g: They ___ been working here long.|haven't|aren't|don't|have/has been को नकारात्मक।
+
+# Past perfect
+n: Past perfect
+r: बितेका दुई घटनामध्ये पहिले भएको कुरा: had + past participle। क्रम स्पष्ट देखाउन after, before, by the time, already सँग आउँछ।
+x: When I arrived, the bus already left. | When I arrived, the bus had already left.
+v: by the time=त्यो बेलासम्म; witness=प्रत्यक्ष देख्नु; previously=यसअघि; leave behind=छोडेर आउनु; expect=अपेक्षा गर्नु
+s: When I arrived, the bus had already left. | म पुग्दा bus पहिले नै गइसकेको थियो।
+s: She realised she had left her wallet behind. | उनले आफ्नो wallet छोडेर आएको थाहा पाइन्।
+s: I had never seen snow before that day. | त्यो दिनअघि मैले कहिल्यै हिउँ देखेको थिइनँ।
+s: By the time we got there, the shop had closed. | हामी पुग्दासम्म पसल बन्द भइसकेको थियो।
+s: The film was better than I had expected. | film मैले सोचेभन्दा राम्रो थियो।
+g: He was nervous because he had never ___ before.|flown|flew|fly|had पछि past participle।
+g: I couldn't pay because I ___ my card at home.|had left|leave|have left|तिर्न नसक्नुअघि नै छोडेको: had left।
+g: By the time the police came, the thief ___.|had escaped|escapes|has escaped|पहिले भएको घटना।
+g: She told me she ___ the film twice.|had seen|has saw|sees|भन्नुअघि नै हेरिसकेको।
+
+# Second conditional
+n: Second conditional
+r: अहिलेको अवास्तविक वा कल्पनाको कुरा: If + past, would + verb। औपचारिक भाषामा सबै कर्तासँग were: If I were you…
+x: If I would have money, I would travel. | If I had money, I would travel.
+v: imagine=कल्पना गर्नु; opportunity=अवसर; complain=गुनासो गर्नु; resign=राजीनामा दिनु; wealthy=धनी
+s: If I had more time, I would learn French. | मसँग बढी समय भए म French सिक्थेँ।
+s: If I were you, I would accept the offer. | म तपाईंको ठाउँमा भए त्यो offer स्वीकार्थेँ।
+s: What would you do if you lost your job? | जागिर गुम्यो भने तपाईं के गर्नुहुन्थ्यो?
+s: He would be happier if he resigned. | राजीनामा दिए ऊ बढी खुसी हुन्थ्यो।
+s: If it weren't so expensive, I would buy it. | त्यति महँगो नभए म किन्थेँ।
+g: If I ___ her number, I would call her.|knew|know|would know|अवास्तविक वर्तमान: past form।
+g: I ___ do that if I were you.|wouldn't|won't|didn't|सल्लाह: I wouldn't … if I were you।
+g: If he ___ here, he would help us.|were|is|would be|अवास्तविक: were।
+g: Where would you live if you ___ choose anywhere?|could|can|will|कल्पना: could।
+
+# Reported speech
+n: Reported speech
+r: कसैले भनेको कुरा सुनाउँदा verb एक तह पछाडि सर्छ: is → was, will → would, have → had। today → that day, tomorrow → the next day।
+x: He said me that he is busy. | He told me that he was busy.
+v: claim=दाबी गर्नु; mention=उल्लेख गर्नु; explain=व्याख्या गर्नु; admit=स्वीकार गर्नु; the next day=भोलिपल्ट
+s: She said that she was tired. | उनले आफू थाकेको बताइन्।
+s: He told me he would call the next day. | उसले भोलिपल्ट call गर्छु भन्यो।
+s: They said they had finished the project. | उनीहरूले project सकिसकेको बताए।
+s: The manager mentioned that sales were falling. | manager ले बिक्री घटिरहेको उल्लेख गरे।
+s: He admitted that he had made a mistake. | उसले गल्ती गरेको स्वीकार गर्‍यो।
+g: She ___ me that she was leaving.|told|said|spoke|मान्छे (me) आएपछि told।
+g: He said he ___ help us the next day.|would|will|is|will → would।
+g: "I have lost it." → He said he ___ it.|had lost|has lose|loses|have → had।
+g: She explained ___ me how it worked.|to|for|–|explain something to someone।
+
+# Reported questions र requests
+n: Reported questions and requests
+r: प्रश्न सुनाउँदा शब्दक्रम सामान्य वाक्यजस्तो हुन्छ र do/does/did हट्छ। yes/no प्रश्नमा if वा whether। आदेशमा tell/ask + someone + to + verb।
+x: He asked me where did I live. | He asked me where I lived.
+v: whether=हो कि होइन; wonder=मनमा खेल्नु; request=अनुरोध गर्नु; warn=चेतावनी दिनु; order=आदेश दिनु
+s: She asked me where I worked. | उनले म कहाँ काम गर्छु भनेर सोधिन्।
+s: He wanted to know if I was married. | ऊ म विवाहित हुँ कि होइन जान्न चाहन्थ्यो।
+s: The doctor told me to drink more water. | doctor ले मलाई बढी पानी पिउन भने।
+s: They warned us not to swim there. | उनीहरूले त्यहाँ नपौडिन चेतावनी दिए।
+s: I wonder whether they will come. | उनीहरू आउँछन् कि आउँदैनन् होला।
+g: She asked me what ___.|my name was|was my name|is my name|सुनाइएको प्रश्नमा सामान्य शब्दक्रम।
+g: He asked ___ I could drive.|if|that|do|yes/no प्रश्न: if/whether।
+g: My boss told me ___ be late again.|not to|don't|to not to|नकारात्मक आदेश: not to + verb।
+g: They asked us ___ outside.|to wait|wait|waited|ask someone to + verb।
+
+# Have something done
+n: Have something done
+r: अरूलाई लगाएर काम गराउँदा: have/get + वस्तु + past participle। "मैले कपाल काटेँ" (आफैँले) र "कपाल कटाएँ" फरक हुन्।
+x: I cut my hair at the salon. | I had my hair cut at the salon.
+v: paint=रङ लगाउनु; service=servicing गराउनु; install=जडान गर्नु; decorate=सजाउनु; tailor=दर्जी
+s: I had my hair cut yesterday. | मैले हिजो कपाल कटाएँ।
+s: We are having our house painted. | हामी घर रङ लगाउन लगाइरहेका छौं।
+s: You should get your car serviced. | तपाईंले car को servicing गराउनुपर्छ।
+s: She got her phone repaired for free. | उनले phone सित्तैमा मर्मत गराइन्।
+s: Where did you have this suit made? | तपाईंले यो suit कहाँ सिलाउनुभयो?
+g: I need to have my passport ___.|renewed|renew|renewing|have + वस्तु + past participle।
+g: He ___ his teeth checked every year.|has|does|is|have something done।
+g: They got the AC ___ last week.|installed|install|to install|get + वस्तु + past participle।
+g: I made him ___ the work again.|do|to do|done|make + मान्छे + सादा verb।
+
+# Collocations: make, do, take, have
+n: Collocations: make, do, take, have
+r: कुन verb कुन noun सँग जोडिन्छ, त्यो सम्झनुपर्छ: make a decision, do business, take a risk, have a conversation। शब्दशः अनुवाद गर्दा प्रायः बिग्रिन्छ।
+x: I did a mistake. | I made a mistake.
+v: make an effort=प्रयास गर्नु; take a risk=जोखिम लिनु; do research=अनुसन्धान गर्नु; take responsibility=जिम्मेवारी लिनु; have an impact=असर पार्नु
+s: We need to make a decision today. | हामीले आज निर्णय गर्नुपर्छ।
+s: He never takes responsibility for his mistakes. | ऊ आफ्नो गल्तीको जिम्मेवारी कहिल्यै लिँदैन।
+s: Let's take a break and have some tea. | एकछिन आराम गरौं र चिया पिऔं।
+s: Doing business abroad is not easy. | विदेशमा व्यापार गर्न सजिलो छैन।
+s: The decision had a huge impact on us. | त्यो निर्णयले हामीलाई ठूलो असर पार्‍यो।
+g: Could you ___ me a favour?|do|make|take|do someone a favour।
+g: They are ___ progress.|making|doing|having|make progress।
+g: She ___ a lot of effort into the project.|put|did|took|put effort into।
+g: Please ___ attention to the details.|pay|give to|make|pay attention।
+
+# Third conditional
+n: Third conditional
+r: बितिसकेको र बदल्न नसकिने कुराको कल्पना: If + had + past participle, would have + past participle। प्रायः पछुतो वा राहत देखाउँछ।
+x: If I would have known, I would have come. | If I had known, I would have come.
+v: regret=पछुताउनु; crash=ठोक्किनु; position=अवस्था, स्थान; otherwise=नत्र; in time=समयमै
+s: If I had known, I would have come earlier. | थाहा भएको भए म चाँडै आउने थिएँ।
+s: If you had asked me, I would have helped you. | सोध्नुभएको भए म सहयोग गर्ने थिएँ।
+s: We would have missed the flight if the taxi had been late. | taxi ढिला भएको भए हाम्रो flight छुट्ने थियो।
+s: She wouldn't have failed if she had studied. | पढेको भए उनी fail हुने थिइनन्।
+s: What would you have done in my position? | मेरो ठाउँमा भए तपाईंले के गर्नुहुने थियो?
+g: If he ___ slower, he wouldn't have crashed.|had driven|would drive|drove been|if भागमा had + past participle।
+g: I would have ___ you if I had had your number.|called|call|calling|would have + past participle।
+g: If we ___ left earlier, we would have arrived in time.|had|have|would|बितेको कल्पना: had left।
+g: They wouldn't ___ lost if they had used a map.|have got|had got|get|wouldn't have + past participle।
+
+# Wish / If only
+n: Wish and if only
+r: अहिलेको अपूर्ण इच्छामा wish + past, बितेको पछुतोमा wish + had done, अरूको झर्को लाग्ने बानीमा wish + would।
+x: I wish I can speak better. | I wish I could speak better.
+v: fluently=फरर (बोल्नु); annoying=झर्को लाग्दो; confident=आत्मविश्वासी; grateful=आभारी; pity=दुःखको कुरा
+s: I wish I could speak English fluently. | म फरर English बोल्न सके हुन्थ्यो।
+s: I wish I had studied harder at school. | school मा बढी मेहनत गरेको भए हुन्थ्यो।
+s: If only we had more time. | हामीसँग बढी समय भए हुन्थ्यो।
+s: I wish he would stop shouting. | ऊ कराउन छोडे हुन्थ्यो।
+s: She wishes she were more confident. | उनी बढी आत्मविश्वासी हुन चाहन्थिन्।
+g: I wish I ___ taller.|were|am|will be|अहिलेको अवास्तविक इच्छा: were।
+g: I wish I ___ that email. It caused trouble.|hadn't sent|don't send|haven't sent|बितेको पछुतो: hadn't + past participle।
+g: I wish you ___ leave your shoes there!|wouldn't|won't|don't|झर्को लाग्ने बानी: would।
+g: If only I ___ the answer now.|knew|know|have known|अहिलेको इच्छा: past form।
+
+# Must be / Might be / Can't be
+n: Must be, might be and can't be
+r: प्रमाण हेरेर अड्कल: must be = पक्कै होला, might/could be = हुन सक्छ, can't be = हुनै सक्दैन। यहाँ mustn't प्रयोग हुँदैन।
+x: He mustn't be at home. The lights are off. | He can't be at home. The lights are off.
+v: evidence=प्रमाण; certain=निश्चित; obvious=प्रस्ट; possibly=सम्भवतः; confused=अलमलिएको
+s: You must be tired after the long journey. | लामो यात्रापछि तपाईं पक्कै थाक्नुभएको होला।
+s: He might be in a meeting. | ऊ meeting मा हुन सक्छ।
+s: That can't be true. | त्यो साँचो हुनै सक्दैन।
+s: She could be stuck in traffic. | उनी traffic मा परेकी हुन सक्छिन्।
+s: They must be waiting for us. | उनीहरू पक्कै हामीलाई पर्खिरहेका होलान्।
+g: She has three cars. She ___ be rich.|must|can't|mustn't|बलियो प्रमाण: must be।
+g: He just ate a big lunch. He ___ be hungry.|can't|must|has to|हुनै नसक्ने: can't be।
+g: I'm not sure, but it ___ rain later.|might|must|can't|निश्चित छैन: might।
+g: There's no answer. They must ___ sleeping.|be|to be|been|must + be + -ing।
+
+# Should have / Must have
+n: Should have and must have
+r: बितेको कुरा: should have done = गर्नुपर्थ्यो (तर गरिएन), must have done = पक्कै गर्‍यो होला, could have done = गर्न सकिन्थ्यो।
+x: You should called me. | You should have called me.
+v: apologise=माफी माग्नु; misunderstand=गलत बुझ्नु; fault=दोष; careless=लापरवाह; instead of=को सट्टा
+s: You should have told me earlier. | तपाईंले मलाई पहिले नै भन्नुपर्थ्यो।
+s: I must have left my phone in the taxi. | मैले पक्कै taxi मा phone छोडेँ होला।
+s: He could have been killed. | ऊ मर्न पनि सक्थ्यो।
+s: She may have misunderstood you. | उनले तपाईंलाई गलत बुझेकी हुन सक्छिन्।
+s: We shouldn't have trusted him. | हामीले उसलाई विश्वास गर्नु हुँदैनथ्यो।
+g: The ground is wet. It must ___ rained.|have|had|has|must have + past participle।
+g: I'm sorry. I shouldn't have ___ that.|said|say|saying|shouldn't have + past participle।
+g: He isn't here yet. He ___ have missed the train.|might|should|can|सम्भावना: might have।
+g: You ___ have told me! I was worried.|should|must|can|गर्नुपर्थ्यो तर गरिएन।
+
+# Future continuous / Future perfect
+n: Future continuous and future perfect
+r: भविष्यको कुनै बेला चलिरहेको: will be + -ing। त्यो बेलासम्म सकिसकेको: will have + past participle, प्रायः by सँग।
+x: By next year I will finish my course already. | By next year I will have finished my course.
+v: deadline=अन्तिम समय; graduate=स्नातक हुनु; complete=पूरा गर्नु; by then=त्यति बेलासम्म; retire=अवकाश लिनु
+s: This time tomorrow, I will be flying to Doha. | भोलि यही बेला म Doha उड्दै हुनेछु।
+s: By December, we will have completed the project. | डिसेम्बरसम्ममा हामीले project पूरा गरिसकेका हुनेछौं।
+s: Will you be using the car tonight? | आज राति तपाईं car प्रयोग गर्दै हुनुहुन्छ?
+s: She will have graduated by then. | त्यति बेलासम्म उनी स्नातक भइसकेकी हुनेछिन्।
+s: I won't be working next Friday. | अर्को शुक्रबार म काममा हुने छैन।
+g: At nine tonight I will ___ dinner.|be having|have had been|having|त्यो बेला चलिरहेको।
+g: By 2030 he will ___ retired.|have|be|has|will have + past participle।
+g: Don't call at eight. I ___ a meeting.|will be attending|will attended|attending|त्यो बेला चलिरहेको काम।
+g: We will have finished ___ Friday.|by|until|since|"सम्ममा": by।
+
+# Indirect questions
+n: Indirect questions
+r: सीधा प्रश्नभन्दा विनम्र: Could you tell me…, Do you know…, I was wondering if…। पछिल्लो भागमा शब्दक्रम सामान्य हुन्छ, do/does/did आउँदैन।
+x: Could you tell me where is the bank? | Could you tell me where the bank is?
+v: cancel=रद्द गर्नु; polite=विनम्र; department=विभाग; reception=स्वागत कक्ष; approximately=करिब
+s: Could you tell me where the station is? | station कहाँ छ भनिदिनुहुन्छ?
+s: Do you know what time it starts? | यो कति बजे सुरु हुन्छ थाहा छ?
+s: I was wondering if you could help me. | मलाई सहयोग गर्न सक्नुहुन्छ कि भनेर सोध्न खोजेको।
+s: Can you explain how this works? | यसले कसरी काम गर्छ बुझाइदिन सक्नुहुन्छ?
+s: I'd like to know why my order was cancelled. | मेरो order किन cancel भयो जान्न चाहन्छु।
+g: Do you know where ___?|she lives|does she live|lives she|सामान्य शब्दक्रम।
+g: Could you tell me how much ___?|this costs|does this cost|costs this|do/does हट्छ।
+g: I was wondering ___ I could leave early.|if|that|do|yes/no कुरा: if/whether।
+g: Do you have any idea who ___ this?|wrote|did write|write|who नै कर्ता हो, did चाहिँदैन।
+
+# Idioms: काममा
+n: Idioms at work
+r: Idiom को अर्थ शब्दशः निस्किँदैन। औपचारिक लेखाइमा कम, कुराकानीमा धेरै प्रयोग हुन्छ। अरूले बोल्दा बुझ्नु पहिलो लक्ष्य राख्ने।
+x: Let's call it one day. | Let's call it a day.
+v: call it a day=आजलाई काम टुङ्ग्याउनु; on the same page=एउटै बुझाइमा हुनु; cut corners=छोटो बाटो अपनाएर कमसल काम गर्नु; get the hang of=(तरिका) जान्दै जानु; think outside the box=नयाँ ढंगले सोच्नु
+s: It's late. Let's call it a day. | ढिला भयो। आजलाई यत्ति गरौं।
+s: I want to make sure we're on the same page. | हाम्रो बुझाइ एउटै छ भन्ने पक्का गर्न चाहन्छु।
+s: You'll soon get the hang of it. | तपाईंलाई चाँडै यसको तरिका आउँछ।
+s: We can't cut corners on safety. | सुरक्षामा हेलचेक्र्याइँ गर्न मिल्दैन।
+s: Keep me in the loop. | मलाई जानकारी दिइरहनुहोस्।
+g: The new software is hard, but I'm getting the ___ of it.|hang|hand|hold|get the hang of it।
+g: Don't cut ___ just to save money.|corners|edges|sides|cut corners।
+g: We've done enough. Let's call it a ___.|day|night time|work|call it a day।
+g: Are we all on the same ___?|page|paper|book|on the same page।
+
+# थप जानकारी दिने which / who
+n: Which and who for extra information
+r: थप जानकारी मात्र दिने वाक्यांश comma बीचमा राखिन्छ र त्यहाँ that आउँदैन। पूरै वाक्यलाई जनाउन पनि which आउँछ।
+x: My boss, that is Indian, speaks Nepali. | My boss, who is Indian, speaks Nepali.
+v: colleague=सहकर्मी; headquarters=मुख्यालय; surprising=अचम्मलाग्दो; branch=शाखा; founder=संस्थापक
+s: My brother, who lives in Japan, is a chef. | मेरो भाइ, जो जापानमा बस्छ, chef हो।
+s: The office, which opened last year, is already too small. | गत वर्ष खुलेको office अहिले नै सानो भइसक्यो।
+s: He passed the exam, which surprised everyone. | ऊ exam मा पास भयो, जसले सबैलाई अचम्मित बनायो।
+s: Pokhara, where I was born, is famous for its lakes. | म जन्मेको पोखरा तालका लागि प्रसिद्ध छ।
+s: She has two sons, both of whom are doctors. | उनका दुई छोरा छन्, दुवै doctor हुन्।
+g: Our manager, ___ joined in May, is leaving.|who|that|which|comma पछि मान्छेमा who।
+g: The train was late, ___ was annoying.|which|that|what|पूरै वाक्य जनाउन which।
+g: I have five colleagues, most of ___ are Filipino.|whom|who|them|of पछि whom।
+g: The founder, ___ daughter runs the company now, retired.|whose|who|whom|"जसकी": whose।
+
+# -ing / -ed बाट वाक्य छोट्याउने
+n: Participle clauses
+r: एउटै कर्ता भए वाक्य छोट्याउन सकिन्छ: Because I felt tired, I left → Feeling tired, I left. कर्म भएको अर्थमा past participle: Built in 1900, the house…
+x: Walking home, the rain started. | Walking home, I got caught in the rain.
+v: located=अवस्थित; inspire=प्रेरित गर्नु; silent=मौन; ignore=वास्ता नगर्नु; surround=घेर्नु
+s: Feeling tired, she went home early. | थकाइ लागेकाले उनी चाँडै घर गइन्।
+s: Built in 1920, the house needs repairs. | 1920 मा बनेको यो घरलाई मर्मत चाहिन्छ।
+s: The man standing by the door is my boss. | ढोकानेर उभिएको मान्छे मेरो boss हो।
+s: Having finished the work, we went out for dinner. | काम सकेपछि हामी dinner खान बाहिर गयौं।
+s: Not knowing what to say, he stayed silent. | के भन्ने थाहा नभएर ऊ चुप बस्यो।
+g: ___ in the mountains, the village is very quiet.|Located|Locating|Locate|passive अर्थ: Located।
+g: ___ the email, she called her manager.|Having read|Have read|Being read|पहिले पढेपछि: Having + past participle।
+g: The people ___ next door are noisy.|living|lived are|lives|who live → living।
+g: ___ by a bus, he was taken to hospital.|Hit|Hitting|Hits|passive अर्थ: Hit।
+
+# Passive: उच्च तह
+n: Advanced passive
+r: चलिरहेको: is being done, सकिएको: has been done, modal: must be done। समाचार र report मा: It is said that…, He is believed to…
+x: The road is repairing now. | The road is being repaired now.
+v: investigate=छानबिन गर्नु; approve=स्वीकृत गर्नु; announce=घोषणा गर्नु; submit=बुझाउनु; launch=सार्वजनिक/सुरु गर्नु
+s: The road is being repaired this week. | यो हप्ता सडक मर्मत भइरहेको छ।
+s: Your application has been approved. | तपाईंको आवेदन स्वीकृत भएको छ।
+s: The form must be submitted by Friday. | फारम शुक्रबारसम्ममा बुझाउनुपर्छ।
+s: He is believed to have left the country. | उसले देश छोडिसकेको विश्वास गरिन्छ।
+s: It is expected that prices will rise. | मूल्य बढ्ने अपेक्षा गरिएको छ।
+g: The case is ___ investigated by the police.|being|been|be|अहिले चलिरहेको: is being + pp।
+g: The results have not ___ announced yet.|been|being|be|have been + pp।
+g: The new model ___ launched next month.|will be|will|is being been|भविष्य passive: will be + pp।
+g: She is said ___ very wealthy.|to be|being|that is|is said to be।
+
+# सभ्य असहमति
+n: Polite disagreement
+r: असहमत हुँदा पहिले अरूको कुरा मान्ने, अनि आफ्नो कुरा राख्ने: I see your point, but… "You are wrong" को सट्टा "I'm not sure I agree"।
+x: I am not agree with you. | I don't agree with you.
+v: opinion=राय; point of view=दृष्टिकोण; convince=विश्वस्त पार्नु; partly=आंशिक रूपमा; valid=जायज
+s: I see your point, but I'm not convinced. | तपाईंको कुरा बुझेँ, तर म विश्वस्त भइनँ।
+s: That's a valid argument. However, it costs too much. | त्यो जायज तर्क हो। तर त्यसमा धेरै खर्च लाग्छ।
+s: From my point of view, we should wait. | मेरो विचारमा हामीले पर्खनुपर्छ।
+s: I partly agree with what you said. | तपाईंले भनेको कुरासँग म आंशिक सहमत छु।
+s: Wouldn't it be better to ask the customer first? | पहिले ग्राहकलाई सोध्दा राम्रो हुँदैन र?
+g: I'm afraid I ___ with that.|disagree|am disagree|not agree|agree/disagree आफैं verb हुन्।
+g: ___ my opinion, it's too risky.|In|On|From|in my opinion।
+g: I see what you ___, but I think differently.|mean|are meaning|means|I see what you mean।
+g: As far as I'm ___, the plan is fine.|concerned|concern|concerning|as far as I'm concerned।
+
+# औपचारिक email
+n: Formal email
+r: सुरु: Dear Ms Lee, उद्देश्य: I am writing to…, अन्त्य: I look forward to hearing from you. Kind regards। औपचारिकमा छोटकरी (I'm, can't) कम गर्ने।
+x: I look forward to hear from you. | I look forward to hearing from you.
+v: attach=साथमा राख्नु; regarding=सम्बन्धमा; convenient=अनुकूल; inform=जानकारी दिनु; at your earliest convenience=सकेसम्म चाँडो
+s: I am writing to apply for the position of supervisor. | म supervisor पदका लागि आवेदन दिन यो email लेख्दैछु।
+s: Please find my CV attached. | मेरो CV साथमा राखेको छु।
+s: I look forward to hearing from you. | तपाईंको जवाफको प्रतीक्षामा छु।
+s: I would be grateful if you could reply by Friday. | शुक्रबारसम्म जवाफ दिनुभए आभारी हुनेछु।
+s: Please let me know if the date is convenient. | मिति अनुकूल छ कि छैन जानकारी दिनुहोस्।
+g: I am writing ___ ask about my order.|to|for|about|I am writing to + verb।
+g: I look forward to ___ you.|meeting|meet|met|look forward to + -ing।
+g: Thank you ___ your prompt reply.|for|of|to|thank you for।
+g: Please do not hesitate ___ me.|to contact|contacting|contact|hesitate to + verb।
+
+# Job interview
+n: Job interview
+r: जवाफ STAR ढाँचामा दिने: Situation, Task, Action, Result। "I am hardworking" मात्र होइन, प्रमाण दिने: "I reduced delivery time by 20%"।
+x: I have five years experience on sales. | I have five years' experience in sales.
+v: strength=बलियो पक्ष; weakness=कमजोर पक्ष; achieve=हासिल गर्नु; responsible for=जिम्मेवार; reliable=भरपर्दो
+s: I have five years' experience in customer service. | मसँग customer service मा पाँच वर्षको अनुभव छ।
+s: I was responsible for a team of ten people. | म दस जनाको team को जिम्मेवार थिएँ।
+s: One of my strengths is staying calm under pressure. | दबाबमा शान्त रहनु मेरो एउटा बलियो पक्ष हो।
+s: I managed to reduce costs by ten percent. | मैले खर्च दस प्रतिशत घटाउन सफल भएँ।
+s: What are the next steps in the process? | अबको प्रक्रिया के हुन्छ?
+g: I'm good at ___ under pressure.|working|work|to work|at पछि -ing।
+g: I was responsible ___ training new staff.|for|of|to|responsible for।
+g: I ___ to increase sales by 15%.|managed|succeeded|could|manage to + verb।
+g: I'm currently looking ___ a new challenge.|for|at|after|look for।
+
+# Data र trend वर्णन
+n: Describing data and trends
+r: noun र verb दुवै रूप सिक्ने: rose sharply = a sharp rise। by = कति फरक, to = कहाँ पुग्यो, from … to = कहाँबाट कहाँ।
+x: Sales increased to 10%, from 100 to 110. | Sales increased by 10%, from 100 to 110.
+v: increase=वृद्धि; decline=गिरावट; significant=उल्लेखनीय; steady=स्थिर गतिको; peak=उच्च बिन्दु
+s: Sales rose by twenty percent last year. | गत वर्ष बिक्री बीस प्रतिशतले बढ्यो।
+s: The number of visitors fell sharply in April. | अप्रिलमा आगन्तुकको संख्या ह्वात्तै घट्यो।
+s: Prices have remained stable since June. | जुनदेखि मूल्य स्थिर रहेको छ।
+s: There was a significant increase in demand. | मागमा उल्लेखनीय वृद्धि भयो।
+s: Profits reached a peak in the third quarter. | नाफा तेस्रो त्रैमासिकमा उच्च बिन्दुमा पुग्यो।
+g: The price rose ___ $5, from $20 to $25.|by|to|at|फरक देखाउन by।
+g: There was a ___ fall in sales.|sharp|sharply|sharpen|noun अगाडि adjective।
+g: Unemployment has fallen ___ since 2020.|steadily|steady|steadiness|verb को व्याख्या: -ly।
+g: Exports went from 40% ___ 55%.|to|by|at|from … to।

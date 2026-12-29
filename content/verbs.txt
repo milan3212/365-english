@@ -1,0 +1,239 @@
+# आउने र जाने
+p: क्रिया मात्र
+e: English मा एउटै क्रियाले पूरा वाक्य बन्छ। Come. भन्यो भने "आऊ" भन्ने बुझिन्छ। पछाडि एउटा शब्द थपे झन् प्रस्ट हुन्छ।
+come=आउनु | Come here. | यहाँ आऊ। | *Come* with me. | मसँग आऊ।
+go=जानु | Go home. | घर जाऊ। | *Go* straight. | सीधा जाऊ।
+wait=पर्खनु | Wait here. | यहाँ पर्ख। | *Wait* a minute. | एकछिन पर्ख।
+stop=रोक्नु, रोकिनु | Stop there. | त्यहीँ रोकिऊ। | *Stop* the car. | गाडी रोक।
+sit=बस्नु | Sit down. | बस। | *Sit* next to me. | मेरो छेउमा बस।
+stand=उभिनु | Stand up. | उठ। | *Stand* in line. | लाइनमा उभिऊ।
+q: साथी टाढा छ, आफूतिर बोलाउनु छ।|Come here.|Go home.|Sit down.
+q: साथी हिँड्न लाग्यो, तपाईंलाई एकछिन समय चाहियो।|Wait a minute.|Stand up.|Go straight.
+
+# दिने र लिने
+p: Please + क्रिया
+e: Please थप्नेबित्तिकै आदेश विनम्र अनुरोध बन्छ। Company, पसल वा नचिनेको मान्छेसँग सधैं Please भन्ने बानी गर्नुहोस्।
+bring=ल्याउनु | Bring water. | पानी ल्याऊ। | Please *bring* the bill. | कृपया bill ल्याउनुहोस्।
+take=लिनु, लैजानु | Take this. | यो लैजाऊ। | Please *take* a seat. | कृपया बस्नुहोस्।
+give=दिनु | Give me the key. | मलाई साँचो देऊ। | Please *give* me a pen. | कृपया मलाई एउटा कलम दिनुहोस्।
+put=राख्नु | Put it here. | यो यहाँ राख। | Please *put* the box down. | कृपया box तल राख्नुहोस्।
+hold=समात्नु | Hold this. | यो समात। | Please *hold* the door. | कृपया ढोका समात्नुहोस्।
+keep=आफूसँग राख्नु | Keep the change. | फिर्ता पैसा तिमी नै राख। | Please *keep* this safe. | कृपया यो सुरक्षित राख्नुहोस्।
+q: Restaurant मा खाना सकियो, अब पैसा तिर्ने।|Please bring the bill.|Please hold the door.|Put it here.
+q: पाहुना आउनुभयो, बस्न भन्नु छ।|Please take a seat.|Keep the change.|Give me the key.
+
+# हेर्ने र सुन्ने
+p: Don't + क्रिया
+e: क्रिया अगाडि Don't राख्दा "नगर" भन्ने अर्थ आउँछ। क्रिया फेर्नु पर्दैन: say → Don't say.
+look=हेर्नु | Look at this. | यो हेर। | Don't *look* down. | तल नहेर।
+listen=ध्यान दिएर सुन्नु | Listen to me. | मेरो कुरा सुन। | Don't *listen* to him. | उसको कुरा नसुन।
+show=देखाउनु | Show me the photo. | मलाई photo देखाऊ। | Don't *show* anyone. | कसैलाई नदेखाऊ।
+tell=बताउनु | Tell me the truth. | मलाई साँचो कुरा बताऊ। | Don't *tell* anyone. | कसैलाई नबताऊ।
+say=भन्नु | Say it again. | फेरि भन। | Don't *say* that. | त्यसो नभन।
+worry=चिन्ता गर्नु | Don't worry. | चिन्ता नगर। | Don't *worry* about money. | पैसाको चिन्ता नगर।
+q: साथी धेरै आत्तिएको छ।|Don't worry.|Don't look down.|Show me the photo.
+q: साथीले भनेको कुरा सुनिएन।|Say it again.|Don't say that.|Look at this.
+
+# घरको काम
+p: Can you + क्रिया?
+e: "गरिदिन सक्छौ?" भनेर सोध्न Can you … ? भन्ने। काम लगाउँदा सिधै आदेश दिनुभन्दा यो राम्रो सुनिन्छ।
+open=खोल्नु | Open the door. | ढोका खोल। | Can you *open* the window? | झ्याल खोल्न सक्छौ?
+close=बन्द गर्नु | Close the door. | ढोका बन्द गर। | Can you *close* the shop? | पसल बन्द गर्न सक्छौ?
+turn on=बाल्नु, चलाउनु | Turn on the light. | बत्ती बाल। | Can you *turn on* the AC? | AC चलाउन सक्छौ?
+turn off=निभाउनु, बन्द गर्नु | Turn off the fan. | पङ्खा बन्द गर। | Can you *turn off* the TV? | TV बन्द गर्न सक्छौ?
+clean=सफा गर्नु | Clean the table. | टेबल सफा गर। | Can you *clean* the room? | कोठा सफा गर्न सक्छौ?
+wash=धुनु | Wash your hands. | हात धोऊ। | Can you *wash* the dishes? | भाँडा माझ्न सक्छौ?
+q: कोठामा धेरै गर्मी छ, AC बन्द छ।|Can you turn on the AC?|Can you turn off the TV?|Can you close the shop?
+q: बच्चा माटोमा खेलेर आयो, अब खाना खाने।|Wash your hands.|Clean the table.|Turn off the fan.
+
+# खाने र पकाउने
+p: Let's + क्रिया
+e: "हामी सँगै गरौं" भन्न Let's … भन्ने। साथीलाई बोलाउन धेरै काम लाग्छ।
+eat=खानु | Eat your food. | आफ्नो खाना खाऊ। | Let's *eat* together. | सँगै खाऔं।
+drink=पिउनु | Drink some water. | अलि पानी पिऊ। | Let's *drink* tea. | चिया पिऔं।
+cook=पकाउनु | Cook the rice. | भात पकाऊ। | Let's *cook* dinner. | बेलुकाको खाना पकाऔं।
+cut=काट्नु | Cut the vegetables. | तरकारी काट। | Let's *cut* the cake. | cake काटौं।
+pour=खन्याउनु | Pour the milk. | दूध खन्याऊ। | Let's *pour* the tea. | चिया खन्याऔं।
+serve=पस्कनु | Serve the food. | खाना पस्क। | Let's *serve* the guests. | पाहुनालाई खाना दिऔं।
+q: साथीलाई आफूसँगै खाना खान बोलाउने।|Let's eat together.|Let's cut the cake.|Cook the rice.
+q: घाममा काम गरेर साथीलाई तिर्खा लाग्यो।|Drink some water.|Cut the vegetables.|Serve the food.
+
+# काम सुरु र अन्त्य
+p: I will + क्रिया
+e: "म गर्छु" भनेर भर दिन I will … भन्ने। बोल्दा छोटो I'll सुनिन्छ। Boss लाई जवाफ दिन सबैभन्दा काम लाग्ने ढाँचा यही हो।
+start=सुरु गर्नु | Start the work. | काम सुरु गर। | I will *start* now. | म अहिले सुरु गर्छु।
+finish=सिध्याउनु | Finish it today. | यो आज सिध्याऊ। | I will *finish* it tomorrow. | म यो भोलि सिध्याउँछु।
+work=काम गर्नु | Work carefully. | होसियारीसाथ काम गर। | I will *work* on Sunday. | म आइतबार काम गर्छु।
+help=सहयोग गर्नु | Help me. | मलाई सहयोग गर। | I will *help* you. | म तिमीलाई सहयोग गर्छु।
+do=गर्नु | Do it now. | यो अहिले गर। | I will *do* it later. | म यो पछि गर्छु।
+try=प्रयास गर्नु | Try again. | फेरि प्रयास गर। | I will *try* my best. | म सकेसम्म प्रयास गर्छु।
+q: Boss ले सोध्यो: यो काम कहिले सकिन्छ?|I will finish it tomorrow.|I will help you.|Try again.
+q: साथीले एक्लै काम गर्न सकेको छैन।|I will help you.|I will start now.|Do it now.
+
+# सामान बोक्ने
+p: I can / I can't + क्रिया
+e: सक्ने कुरामा I can, नसक्ने कुरामा I can't। नसक्ने काममा चुप नबसी I can't भन्नुहोस्, चोट लाग्नबाट बचिन्छ।
+lift=उचाल्नु | Lift the box. | box उचाल। | I can't *lift* this. | म यो उचाल्न सक्दिनँ।
+carry=बोक्नु | Carry this bag. | यो झोला बोक। | I can *carry* two boxes. | म दुईवटा box बोक्न सक्छु।
+push=धकेल्नु | Push the trolley. | trolley धकेल। | I can't *push* it alone. | म एक्लै यो धकेल्न सक्दिनँ।
+pull=तान्नु | Pull the door. | ढोका तान। | I can *pull* the rope. | म डोरी तान्न सक्छु।
+pack=प्याक गर्नु | Pack the goods. | सामान प्याक गर। | I can *pack* it quickly. | म यो छिटो प्याक गर्न सक्छु।
+load=(गाडीमा) सामान राख्नु | Load the truck. | truck मा सामान राख। | I can't *load* it today. | म आज यो लोड गर्न सक्दिनँ।
+q: Box धेरै नै गह्रौं छ।|I can't lift this.|I can pack it quickly.|Pull the door.
+q: ग्राहकको झोला गाडीसम्म पुर्‍याउन साथीलाई भन्ने।|Carry this bag.|Load the truck.|Pull the door.
+
+# बस र बाटो
+p: I am + क्रिया-ing
+e: "म गर्दैछु" भन्न I am पछि क्रियामा ing थप्ने: walk → walking, drive → driving।
+get on=चढ्नु | Get on the bus. | बस चढ। | I am *getting on* the bus. | म बस चढ्दैछु।
+get off=ओर्लनु | Get off here. | यहाँ ओर्ल। | I am *getting off* now. | म अब ओर्लँदैछु।
+leave=निस्कनु, छोड्नु | Leave now. | अहिले निस्क। | I am *leaving* the office. | म office बाट निस्कँदैछु।
+drive=गाडी चलाउनु | Drive slowly. | बिस्तारै चलाऊ। | I am *driving* to work. | म गाडी चलाएर काममा जाँदैछु।
+walk=हिँड्नु | Walk fast. | छिटो हिँड। | I am *walking* home. | म हिँडेर घर जाँदैछु।
+turn=मोड्नु, मोडिनु | Turn left. | बायाँ मोड। | I am *turning* right. | म दायाँ मोडिँदैछु।
+q: बस आयो, साथीलाई चढ्न भन्नु छ।|Get on the bus.|Get off here.|Walk fast.
+q: Taxi लाई बायाँतिर जान भन्ने।|Turn left.|Leave now.|Drive slowly.
+
+# किनमेल
+p: I want to + क्रिया
+e: "म … चाहन्छु" भन्न I want to … भन्ने। to छुटाउन हुँदैन: I want buy होइन, I want to buy।
+buy=किन्नु | Buy some milk. | दूध किन। | I want to *buy* a phone. | म phone किन्न चाहन्छु।
+sell=बेच्नु | Sell the old one. | पुरानो चाहिँ बेच। | I want to *sell* my bike. | म मेरो bike बेच्न चाहन्छु।
+pay=तिर्नु | Pay here. | यहाँ तिर। | I want to *pay* by card. | म card बाट तिर्न चाहन्छु।
+count=गन्नु | Count the money. | पैसा गन। | I want to *count* it again. | म यो फेरि गन्न चाहन्छु।
+choose=छान्नु | Choose one. | एउटा छान। | I want to *choose* the colour. | म रङ छान्न चाहन्छु।
+change=साट्नु, बदल्नु | Change the size. | size बदल। | I want to *change* this shirt. | म यो shirt साट्न चाहन्छु।
+q: Phone पसलमा पसलेले सोध्यो: के चाहियो?|I want to buy a phone.|I want to sell my bike.|Count the money.
+q: तपाईंसँग cash छैन, card छ।|I want to pay by card.|I want to count it again.|Choose one.
+
+# Phone मा
+p: Can I + क्रिया?
+e: अनुमति माग्न Can I … ? भन्ने। Can you = तिमी गर्न सक्छौ? Can I = म गरूँ?
+call=फोन गर्नु | Call me tonight. | आज राति मलाई call गर। | Can I *call* you back? | म तपाईंलाई पछि call गरूँ?
+answer=जवाफ दिनु, उठाउनु | Answer the phone. | phone उठाऊ। | Can I *answer* this call? | म यो call उठाऊँ?
+send=पठाउनु | Send me the photo. | मलाई photo पठाऊ। | Can I *send* it by email? | म यो email बाट पठाऊँ?
+write=लेख्नु | Write your name. | आफ्नो नाम लेख। | Can I *write* it here? | म यो यहाँ लेखूँ?
+read=पढ्नु | Read this message. | यो message पढ। | Can I *read* it first? | म यो पहिले पढूँ?
+use=प्रयोग गर्नु | Use this charger. | यो charger प्रयोग गर। | Can I *use* your phone? | म तपाईंको phone प्रयोग गरूँ?
+q: तपाईंको phone को battery सकियो, साथीको चाहियो।|Can I use your phone?|Can I write it here?|Answer the phone.
+q: अहिले व्यस्त हुनुहुन्छ, पछि फोन गर्ने।|Can I call you back?|Can I read it first?|Send me the photo.
+
+# बुझ्ने र सोध्ने
+p: I don't + क्रिया
+e: "म गर्दिनँ" भन्न I don't … भन्ने। I am not understand होइन, I don't understand।
+understand=बुझ्नु | Try to understand. | बुझ्ने कोसिस गर। | I don't *understand*. | मैले बुझिनँ।
+know=थाहा हुनु, चिन्नु | I know him. | म उसलाई चिन्छु। | I don't *know* the way. | मलाई बाटो थाहा छैन।
+ask=सोध्नु | Ask the manager. | manager लाई सोध। | I don't *ask* many questions. | म धेरै प्रश्न सोध्दिनँ।
+speak=बोल्नु | Speak slowly. | बिस्तारै बोल। | I don't *speak* Arabic. | म Arabic बोल्दिनँ।
+eat out=बाहिर खानु | Eat out tonight. | आज राति बाहिर खाऊ। | I don't *eat out* every day. | म हरेक दिन बाहिर खान्नँ।
+remember=सम्झनु, याद हुनु | Remember my name. | मेरो नाम याद राख। | I don't *remember* his name. | मलाई उसको नाम याद छैन।
+q: Boss ले छिटो English बोल्यो, अर्थ लागेन।|I don't understand.|I don't speak Arabic.|Remember my name.
+q: साथीले सोधेको कुरा तपाईंलाई थाहा छैन, तर manager लाई थाहा छ।|Ask the manager.|Speak slowly.|Try to understand.
+
+# बानी र आराम
+p: Do you + क्रिया?
+e: बानीबारे सोध्न Do you … ? भन्ने। जवाफ छोटो: Yes, I do. वा No, I don't.
+sleep=सुत्नु | Sleep early. | चाँडै सुत। | Do you *sleep* well? | तिमी राम्ररी सुत्छौ?
+wake up=ब्युँझनु, उठ्नु | Wake up now. | अब उठ। | Do you *wake up* early? | तिमी सबेरै उठ्छौ?
+rest=आराम गर्नु | Rest for an hour. | एक घण्टा आराम गर। | Do you *rest* on Friday? | तिमी शुक्रबार आराम गर्छौ?
+live=बसोबास गर्नु | I live in Dubai. | म दुबईमा बस्छु। | Do you *live* near here? | तिमी यहाँ नजिकै बस्छौ?
+play=खेल्नु | Play outside. | बाहिर खेल। | Do you *play* cricket? | तिमी cricket खेल्छौ?
+watch=हेर्नु (TV, खेल) | Watch this video. | यो video हेर। | Do you *watch* films? | तिमी film हेर्छौ?
+q: साथी सुतिरहेको छ, काममा ढिला हुँदैछ।|Wake up now.|Sleep early.|Play outside.
+q: नयाँ साथीको घर कता हो जान्न मन छ।|Do you live near here?|Do you play cricket?|Rest for an hour.
+
+# लुगा र तयारी
+p: have to + क्रिया
+e: "गर्नुपर्छ" भन्न I have to … वा You have to … भन्ने। काम र सुरक्षाको नियम बताउन यही चाहिन्छ।
+wear=लगाउनु | Wear a helmet. | helmet लगाऊ। | You have to *wear* gloves. | तिमीले पन्जा लगाउनुपर्छ।
+take off=फुकाल्नु | Take off your shoes. | जुत्ता फुकाल। | You have to *take off* your cap. | तिमीले टोपी फुकाल्नुपर्छ।
+iron=इस्त्री गर्नु | Iron the shirt. | shirt इस्त्री गर। | I have to *iron* my uniform. | मैले uniform इस्त्री गर्नुपर्छ।
+fold=पट्याउनु | Fold the clothes. | लुगा पट्याऊ। | I have to *fold* the towels. | मैले towel पट्याउनुपर्छ।
+hang=झुन्ड्याउनु | Hang it there. | यो त्यहाँ झुन्ड्याऊ। | I have to *hang* the picture. | मैले तस्बिर झुन्ड्याउनुपर्छ।
+get ready=तयार हुनु | Get ready now. | अब तयार होऊ। | I have to *get ready* for work. | म कामका लागि तयार हुनुपर्छ।
+q: Site मा साथीले टाउको जोगाउने केही लगाएको छैन।|Wear a helmet.|Fold the clothes.|Hang it there.
+q: पाहुना जुत्तासहित कोठाभित्र पस्न लाग्यो।|Take off your shoes.|Get ready now.|Iron the shirt.
+
+# खोज्ने र जाँच्ने
+p: Did you + क्रिया?
+e: "गर्‍यौ?" भनेर बितेको कुरा सोध्न Did you … ? भन्ने। Did आएपछि क्रिया सादा रहन्छ: Did you find, found होइन।
+find=भेट्टाउनु | Find a seat. | बस्ने ठाउँ खोज। | Did you *find* it? | तिमीले यो भेट्टायौ?
+look for=खोज्नु | Look for the exit. | बाहिर निस्कने बाटो खोज। | Did you *look for* the key? | तिमीले साँचो खोज्यौ?
+lose=हराउनु | Don't lose it. | यो नहराऊ। | Did you *lose* your card? | तिमीले आफ्नो card हरायौ?
+forget=बिर्सनु | Don't forget. | नबिर्स। | Did you *forget* something? | तिमीले केही बिर्स्यौ?
+check=जाँच्नु | Check the list. | list जाँच। | Did you *check* the stock? | तिमीले stock जाँच्यौ?
+see=देख्नु, भेट्नु | See you tomorrow. | भोलि भेटौंला। | Did you *see* him? | तिमीले उसलाई देख्यौ?
+q: काम सकियो, साथीसँग छुट्टिँदै हुनुहुन्छ।|See you tomorrow.|Don't lose it.|Look for the exit.
+q: साथीको phone हराएको थियो। भेटियो कि सोध्ने।|Did you find it?|Did you see him?|Did you check the stock?
+
+# सुरक्षा र दुर्घटना
+p: I + बितेको क्रिया
+e: भइसकेको कुरा भन्न धेरै क्रियामा ed थपिन्छ: touch → touched। केही क्रिया फेरिन्छन्: break → broke, fall → fell।
+touch=छुनु | Don't touch it. | यो नछोऊ। | I *touched* the wire. | मैले तार छोएँ।
+move=सार्नु, हट्नु | Move back. | पछाडि सर। | I *moved* the table. | मैले टेबल सारेँ।
+fall=लड्नु, खस्नु | Don't fall. | नलड। | He *fell* from the ladder. | ऊ भर्‍याङबाट लड्यो।
+break=फुटाउनु, भाँच्नु | Don't break it. | यो नफुटाऊ। | I *broke* a glass. | मैले गिलास फुटाएँ।
+burn=डढाउनु, पोल्नु | Don't burn the food. | खाना नडढाऊ। | I *burned* my hand. | मैले हात पोलेँ।
+cover=छोप्नु | Cover the food. | खाना छोप। | I *covered* the machine. | मैले machine छोपेँ।
+q: साथी बिजुलीको नाङ्गो तारतिर हात लैजाँदैछ।|Don't touch it.|Cover the food.|Don't burn the food.
+q: हातबाट गिलास खसेर फुट्यो, manager लाई भन्ने।|I broke a glass.|I moved the table.|He fell from the ladder.
+
+# मर्मत र औजार
+p: I didn't + क्रिया
+e: "मैले गरिनँ" भन्न I didn't … भन्ने। didn't आएपछि क्रिया सादा: I didn't press, pressed होइन।
+fix=मर्मत गर्नु | Fix the tap. | धारा मर्मत गर। | I didn't *fix* it. | मैले यो मर्मत गरिनँ।
+press=थिच्नु | Press the button. | button थिच। | I didn't *press* anything. | मैले केही थिचिनँ।
+measure=नाप्नु | Measure the wall. | भित्ता नाप। | I didn't *measure* the door. | मैले ढोका नापिनँ।
+connect=जोड्नु | Connect the pipe. | pipe जोड। | I didn't *connect* the wire. | मैले तार जोडिनँ।
+paint=रङ लगाउनु | Paint the door. | ढोकामा रङ लगाऊ। | I didn't *paint* the wall. | मैले भित्तामा रङ लगाइनँ।
+tighten=कस्नु | Tighten the screw. | पेच कस। | I didn't *tighten* the bolt. | मैले bolt कसिनँ।
+q: Machine आफैं बन्द भयो, boss ले तपाईंलाई सोध्यो।|I didn't press anything.|I didn't paint the wall.|Measure the wall.
+q: पेच खुकुलो छ, साथीलाई मिलाउन भन्ने।|Tighten the screw.|Paint the door.|Press the button.
+
+# ग्राहकसँग
+p: Should I + क्रिया?
+e: "म गरूँ कि?" भनेर सल्लाह वा आदेश माग्न Should I … ? भन्ने। नसोधी गर्नुभन्दा सोध्दा गल्ती कम हुन्छ।
+order=मगाउनु | Order some food. | खाना मगाऊ। | Should I *order* now? | म अहिले मगाऊँ कि?
+book=बुक गर्नु | Book a room. | कोठा बुक गर। | Should I *book* a taxi? | म taxi बुक गरूँ कि?
+deliver=पुर्‍याउनु | Deliver it today. | यो आज पुर्‍याऊ। | Should I *deliver* it now? | म यो अहिले पुर्‍याऊँ कि?
+return=फर्काउनु | Return the book. | किताब फर्काऊ। | Should I *return* the money? | म पैसा फर्काऊँ कि?
+wrap=बेर्नु | Wrap the gift. | उपहार बेर। | Should I *wrap* it? | म यो बेरूँ कि?
+add=थप्नु | Add some salt. | अलि नुन थप। | Should I *add* sugar? | म चिनी थपूँ कि?
+q: ग्राहकले साथीलाई दिने उपहार किन्यो।|Should I wrap it?|Should I order now?|Should I add sugar?
+q: पाहुनाका लागि चिया बनाउँदै हुनुहुन्छ।|Should I add sugar?|Should I book a taxi?|Return the book.
+
+# मनको कुरा
+p: What do you + क्रिया?
+e: What = के, Where = कहाँ, How = कसरी/कस्तो। यी शब्दपछि do you र क्रिया आउँछ।
+want=चाहनु | I want tea. | मलाई चिया चाहियो। | What do you *want*? | तिमीलाई के चाहियो?
+need=आवश्यक पर्नु | I need help. | मलाई सहयोग चाहियो। | What do you *need*? | तिमीलाई के आवश्यक छ?
+like=मन पराउनु | I like momo. | मलाई momo मन पर्छ। | What do you *like*? | तिमीलाई के मन पर्छ?
+think=सोच्नु, लाग्नु | Think about it. | यसबारे सोच। | What do you *think*? | तिमीलाई के लाग्छ?
+feel=महसुस गर्नु | I feel cold. | मलाई जाडो लाग्यो। | How do you *feel*? | तिमीलाई कस्तो छ?
+mean=भन्न खोज्नु, अर्थ हुनु | I mean this one. | मैले यो चाहिँ भनेको। | What do you *mean*? | तिमी के भन्न खोजेको?
+q: साथीले भनेको कुराको अर्थ प्रस्ट भएन।|What do you mean?|What do you like?|I like momo.
+q: काम एक्लैले सकिँदैन।|I need help.|I want tea.|I feel cold.
+
+# मान्छेसँग भेट
+p: I'd like to + क्रिया
+e: I want to कै विनम्र रूप I'd like to हो। Office, hotel र नयाँ मान्छेसँग यही भन्नुहोस्।
+meet=भेट्नु | Meet me at six. | मलाई छ बजे भेट। | I'd like to *meet* the manager. | म manager लाई भेट्न चाहन्छु।
+talk=कुरा गर्नु | Talk to me. | मसँग कुरा गर। | I'd like to *talk* to you. | म तपाईंसँग कुरा गर्न चाहन्छु।
+invite=निम्तो दिनु | Invite your friends. | आफ्ना साथीलाई निम्तो देऊ। | I'd like to *invite* you. | म तपाईंलाई निम्तो दिन चाहन्छु।
+thank=धन्यवाद दिनु | Thank him. | उसलाई धन्यवाद देऊ। | I'd like to *thank* everyone. | म सबैलाई धन्यवाद दिन चाहन्छु।
+join=सहभागी हुनु | Join the meeting. | meeting मा सहभागी होऊ। | I'd like to *join* the team. | म team मा सहभागी हुन चाहन्छु।
+stay=रहनु, बस्नु | Stay here. | यहीँ बस। | I'd like to *stay* two nights. | म दुई रात बस्न चाहन्छु।
+q: तपाईं office मा manager लाई भेट्न आउनुभयो।|I'd like to meet the manager.|I'd like to stay two nights.|Talk to me.
+q: Hotel को reception मा कोठा चाहियो।|I'd like to stay two nights.|I'd like to invite you.|Join the meeting.
+
+# Company मा
+p: He / She + क्रिया-s
+e: ऊ वा उनीबारे भन्दा क्रियामा s वा es थपिन्छ: learn → learns, teach → teaches। I र you सँग थपिँदैन।
+sign=सही गर्नु | Sign here. | यहाँ सही गर। | She *signs* the papers. | उनी कागजमा सही गर्छिन्।
+report=जानकारी दिनु | Report the problem. | समस्याको जानकारी देऊ। | He *reports* to the manager. | ऊ manager लाई जानकारी दिन्छ।
+fill in=(फारम) भर्नु | Fill in the form. | फारम भर। | She *fills in* the form. | उनी फारम भर्छिन्।
+learn=सिक्नु | Learn one new word. | एउटा नयाँ शब्द सिक। | He *learns* quickly. | ऊ छिटो सिक्छ।
+teach=सिकाउनु | Teach me English. | मलाई English सिकाऊ। | She *teaches* new staff. | उनी नयाँ कर्मचारीलाई सिकाउँछिन्।
+earn=कमाउनु | Earn some money. | केही पैसा कमाऊ। | He *earns* well. | ऊ राम्रो कमाउँछ।
+q: कागजमा साथीको दस्तखत चाहियो।|Sign here.|Teach me English.|Earn some money.
+q: Machine बिग्रियो, साथीलाई office मा खबर गर्न भन्ने।|Report the problem.|Learn one new word.|Sign here.
