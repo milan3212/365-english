@@ -1,6 +1,6 @@
 # अब थप्ने पाठको सूची
 
-हरेक दिन माथिबाट एउटा पाठ बनाउने: नेपाली `content/daily.txt` को अन्त्यमा, हिन्दी `content/hi/daily.txt` को अन्त्यमा। बनेपछि त्यो line यहाँबाट हटाएर तल "भइसकेको" मा राख्ने।
+हरेक दिन माथिबाट एउटा पाठ बनाउने: नेपाली `content/daily.txt` को अन्त्यमा, हिन्दी `content/hi/daily.txt` को अन्त्यमा, English टिपोट `content/en/daily.txt` को अन्त्यमा। बनेपछि त्यो line यहाँबाट हटाएर तल "भइसकेको" मा राख्ने।
 
 - [ ] कपाल काट्न जाँदा (at the barber: have a haircut, wait for my turn, cut it short, wash my hair, shave my beard, pay the barber)
 - [ ] Bank मा (open an account, fill in the form, show my ID, stand in line, use the ATM, check my balance)

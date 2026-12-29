@@ -1,0 +1,457 @@
+"Learn Hindi" भागका बटन र पानाका शब्द। बायाँ नेपाली, दायाँ English। "~" भएका त्यहाँ देखिँदैनन्।
+बिस्तारै सुन्ने => Listen slowly
+सुन्ने => Listen
+बिस्तारै => Slowly
+दिनचर्या => Daily
+क्रिया => Verbs
+मिल्ने शब्द छान्नुहोस् => Choose the right words
+मिल्ने क्रिया छान्नुहोस् => Choose the right verb
+शब्द मिलाएर वाक्य बनाउनुहोस् => Put the words in order
+English मा कसरी भन्ने? => How do you say it in Hindi?
+सुनेको कुराको अर्थ के हो? => What does it mean?
+यस्तो बेला के भन्ने? => What would you say?
+बिस्तारै सुन्नुहोस्… => Listen slowly…
+सुन्नुहोस्… => Listen…
+अब तपाईं भन्नुहोस्! => Now you say it!
+राम्रो! ३ पटक भयो। => Good! That was 3 times.
+सुरुवाती => Beginner
+मध्यम => Middle
+राम्रो => Good
+उच्च => Advanced
+दिन लगातार => day streak
+अंक => points
+पहिले हिजोको दोहोर्‍याउने => First, repeat the old ones
+अब आजको दोहोर्‍याउने => Now repeat today's
+पनि पढ्ने => as well
+सुरु गर्ने => – start
+सबै पाठ हेर्ने => See all lessons
+अहिलेसम्मका सबै पाठ पूरा! => All lessons so far are done!
+आजको पाठ पूरा भयो! => Today's lesson is done!
+नयाँ पाठ थपिँदै जान्छन्। अहिले सिकेका कुरा दोहोर्‍याउनुहोस्। => New lessons keep coming. For now, repeat what you have learned.
+दिनको करिब 10 मिनेट। तलको बटन थिच्नुहोस्, बाँकी app ले देखाउँछ। => About 10 minutes a day. Press the button below and the app shows you the rest.
+मध्ये => in all,
+रोजका वाक्य सिकिसक्नुभयो => everyday phrases learned
+उठेदेखि सुत्दासम्म रोज बोलिने वाक्य, कुराकानीसहित => What people say every day, from waking up to bedtime, with conversations
+क्रिया सिकिसक्नुभयो => verbs learned
+अब काम लाग्ने क्रिया, छोटा-छोटा पाठमा => Now useful verbs, in short lessons
+पहिले पुराना कुरा फेरि भनौं => First, let's say the old ones again
+सुरुदेखि सिक्ने => Start learning
+पूरा => Done
+आजको पाठ => Today's lesson
+चाहनुहुन्छ भने अर्को पनि पढ्न सकिन्छ => You can do another one if you like
+दोहोर्‍याउने => Repeat
+पुराना => Repeat
+वटा, बिर्सनुअघि => old ones before you forget them
+आज => Today
+पटक बोल्नुभयो => times spoken
+सिकेका कुरा फेरि भन्ने => Say again what you have learned
+पहिलो पाठपछि खुल्छ => Opens after the first lesson
+आजका ३ काम => 3 things for today
+कथा पढ्ने => Read a story
+यो हप्ता => This week
+, लक्ष्य पूरा भयो! => , goal reached!
+, लक्ष्य => , goal
+सबै पाठ => All lessons
+रातो रङको पाठ अहिले पढ्ने हो। हरियो पूरा भइसकेको। => The red lesson is the one to do now. Green ones are done.
+पाठ, उठेदेखि सुत्दासम्म रोज बोलिने कुरा => lessons: what people say from morning to night
+पाठ, => lessons,
+काम लाग्ने क्रिया => useful verbs
+✕ बन्द गर्ने => ✕ Close
+वाक्य => Phrases
+अभ्यास => Practice
+पछाडि => Back
+अब दोहोर्‍याएर बोल्ने => Now say them out loud
+ढाँचा => Pattern
+कुराकानी => Talk
+थिचेर सुन्नुहोस् र सँगै भन्नुहोस्। => Tap to listen, and say it along.
+एक-एक वटा ठूलो स्वरमा भन्नुहोस्। => Say each one out loud.
+अर्को: वाक्यको ढाँचा => Next: the pattern
+कति पूरा भयो => How much is done
+सुन्नुहोस् र ३ पटक भन्नुहोस् => Listen and say it 3 times
+३ पटक ठूलो स्वरमा भन्नुहोस् => Say it out loud 3 times
+अर्को => Next
+फेरि ३ पटक => 3 more times
+यसको अर्थ भन्नुहोस् => Say what it means
+एउटा कुरा फेरियो। अब के भन्ने? => One thing changed. What do you say now?
+English मा ठूलो स्वरमा भन्नुहोस् => Say it out loud in Hindi
+समयमै भन्न सक्नुभयो? => Did you say it in time?
+सकेँ => Yes
+सकिनँ => Not yet
+भनेँ, उत्तर हेर्ने => I said it, show the answer
+अब तपाईं English मा भन्नुहोस्: => Now you say in Hindi:
+पहिले सबै सुन्नुहोस्। => First listen to it all.
+पहिले सबै पढ्नुहोस्। => First read it all.
+नीलो कुरा पछि तपाईंले भन्ने हो। => After that, the blue lines are yours.
+फेरि सुन्ने => Listen again
+अब म बोल्छु => Now my turn
+कुराकानी पूरा भयो! => Talk finished!
+तपाईंको पालो => Your turn
+फेरि गर्ने => Again
+ठीक छ => OK
+अब ८ प्रश्न => Now 8 questions
+एउटा ठाउँ छान्नुहोस्। पहिले सुन्ने, अनि आफ्नो पालोमा English मा भन्ने। => Choose a place. Listen first, then say your part in Hindi.
+दोहोर्‍याइ सकियो! => Finished repeating!
+पटक अहिले बोल्नुभयो। आज जम्मा => times spoken just now. Today in total:
+पटक। => times.
+अझै => Repeat
+वटा गर्ने => more
+आजलाई पुग्यो => Enough for today
+यी फेरि भन्नुपर्छ => Say these again
+सबै समयमै भन्न सक्नुभयो => You said them all in time
+गर => Do it
+कृपया गर्नुहोस् => Please do
+नगर => Don't
+गर्न सक्छौ? => Can you?
+म गर्छु => I will
+गर्न चाहन्छु => I want to
+गर्नुपर्छ => I have to
+गर्दैछु => I am doing
+गरेँ => I did
+वाक्य मेसिन => Sentence machine
+एउटा क्रिया छान्नुहोस्। त्यही क्रियाबाट ९ वाक्य बन्छ। => Choose a verb. It makes 9 sentences. These are the forms a man uses; a woman says -ti and -oongi for -ta and -oonga.
+खाली ठाउँ => gap
+आवाज आएन => No sound
+– (केही लाग्दैन) => – (nothing)
+तपाईंको वाक्य => Your sentence
+तलका शब्द क्रमैसँग थिच्नुहोस्। हटाउन फेरि थिच्नुहोस्। => Tap the words below in order. Tap again to remove.
+जाँच्ने => Check
+सही! Spelling भने हेर्नुहोस्। => Right! Check the spelling.
+सही! => Right!
+मिलेन। => Not quite.
+सही उत्तर: => Right answer:
+मिलेका शब्द: => Right words:
+यो प्रश्न अन्त्यमा फेरि आउँछ। => This question comes back at the end.
+सकियो => Finish
+मेरो उत्तर पनि ठीक थियो => My answer was right too
+फेरि एक पटक: => Once more:
+खाली ठाउँमा के आउँछ? => What goes in the gap?
+सही उत्तर छान्नुहोस् => Choose the right answer
+पूरा भयो! => done!
+दोहोर्‍याइ सकियो => Finished repeating
+अब तपाईं यी कुरा भन्न सक्नुहुन्छ => Now you can say these
+अब तपाईंलाई यी क्रिया आउँछन् => Now you know these verbs
+। => .
+याद राख्ने कुरा => Remember these
+मन लागेको कुरा छान्नुहोस्। => Choose what you like.
+एउटा क्रियाबाट ९ वाक्य => 9 sentences from one verb
+वटा बिर्सन लागेका => to repeat before you forget
+घर, बस, पसल, काममा => Home, bus, shop, work
+शब्द खोज्ने => Find a word
+शब्दको सूची => words
+पहिलो पाठ सकेपछि त्यहाँका शब्द यहाँ दोहोर्‍याउन मिल्छ। => After your first lesson you can repeat its phrases here.
+पहिलो पाठ सुरु गर्ने => Start the first lesson
+सुनेर ३ पटक भन्ने, अनि समय गनेर आफैं भन्ने, अनि एउटा कुरा फेरेर भन्ने। => Listen and say it 3 times, then say it yourself against the clock, then change one thing.
+वटा सुरु गर्ने => phrases: start
+पटक बोल्नुभयो। => times spoken.
+सिकेका => Learned:
+वटा => phrases
+भोलि, अनि 3 र 7 दिनपछि पनि भन्न सके => If you can still say it tomorrow and after 3 and 7 days, it moves to
+पक्का => Sure
+तिर जान्छ। => .
+पहिलो 20 वटा देखाइएको। => The first 20 are shown.
+पछिल्ला गल्ती => Recent mistakes
+तपाईंको उत्तर: => Your answer:
+English वा नेपालीमा लेख्नुहोस् => Type in Hindi (English letters) or English
+तह => Level
+सबै => All
+शब्द र क्रिया => Words and verbs
+बोल्ने => Speaking
+वाक्य बनाउने => Making sentences
+मेरो प्रगति => My progress
+रोजका वाक्य (जम्मा => everyday phrases (of
+क्रिया सिकेको (जम्मा => verbs learned (of
+सबैभन्दा लामो लगातार दिन => longest run of days
+पछिल्ला 14 दिनको अंक => Points in the last 14 days
+कति सही हुन्छ => How often you are right
+दिनको लक्ष्य => Daily goal
+भाषा => Other courses
+यही course अर्को भाषाबाट पनि सिक्न मिल्छ। प्रगति हराउँदैन। => The same site also teaches English from Nepali and Hindi. Your progress here is kept.
+प्रगति यही phone वा computer को browser मा save हुन्छ। => Your progress is saved in this browser on this phone or computer.
+सबै दिन, अंक र शब्द हट्छन्। फर्काउन मिल्दैन। => All days, points and phrases will be removed. This can't be undone.
+हो, सबै हटाउने => Yes, remove everything
+रद्द गर्ने => Cancel
+सुरुबाट फेरि थाल्ने => Start over
+नयाँ => New
+ठीकै => OK
+← अभ्यास => ← Practice
+आ => S
+सो => M
+मं => T
+बु => W
+बि => T
+शु => F
+श => S
+आइत => Sun
+सोम => Mon
+मंगल => Tue
+बुध => Wed
+बिही => Thu
+शुक्र => Fri
+शनि => Sat
+मध्ये 40 शब्द देखाइएको। बाँकी खोजेर हेर्नुहोस्। => words. The first 40 are shown, search for the rest.
+यो शब्द सूचीमा छैन। => This word is not in the list.
+365 दिन English Challenge => 365 Days Hindi
+365 दिन English => 365 Days Hindi
+मुख्य => Main
+पाठ => Lessons
+प्रगति => Progress
+Lukla देखि Everest को टुप्पोसम्मको बाटो र तपाईं अहिले पुगेको ठाउँ => The trail from Lukla to the top of Everest and where you are on it
+365 दिन => 365 Days
+English सिक्ने बाटो => The way to Hindi
+एकछिन पर्खनुहोस्… => One moment…
+मलाई अलि-अलि आउँछ, जाँच गर्ने => I know a little, test me
+खोल्ने => Open
+लुकाउने => Hide
+सुरु => Home
+यो पाठ app मा बोलेर अभ्यास गर्नुहोस् => Practise this lesson out loud in the app
+नि:शुल्क, खाता खोल्नु पर्दैन। => Free, no account needed.
+अघिल्लो => Previous
+App खोल्ने => Open the app
+रोज बोलिने वाक्य => Everyday phrases
+शब्द सूची => Word list
+शब्द => Words
+: English मा के भन्ने? => : how to say it in Hindi
+: English वाक्य र कुराकानी | => : Hindi phrases and a conversation |
+: English वाक्य, अर्थसहित। => : spoken Hindi in English letters, with meaning.
+६ काम, तिनबाट बन्ने वाक्य र एउटा छोटो कुराकानी। वाक्य ठूलो स्वरमा ३ पटक भन्नुहोस्। => 6 everyday things, the sentences you need for them and a short conversation. Say each sentence out loud 3 times. Sentences with "main" are written the way a man says them; a woman says -ti for -ta.
+वाक्यको ढाँचा: => The pattern:
+: नेपाली अर्थ र वाक्य => : Hindi verbs with example sentences
+को नेपाली अर्थ र वाक्य | => : Hindi verbs with meaning and sentences |
+। नेपाली अर्थसहित दैनिक बोलिने English वाक्य। => . Everyday Hindi sentences in English letters, with meaning.
+: ६ क्रिया र तिनबाट बन्ने छोटा वाक्य। वाक्य ठूलो स्वरमा ३ पटक भन्नुहोस्। => : 6 verbs and short sentences with them. Say each sentence out loud 3 times.
+रोज बोलिने English वाक्य: उठेदेखि सुत्दासम्म => Everyday Hindi phrases, from morning to night
+दैनिक जीवनमा बोलिने English वाक्य, अर्थसहित | => Everyday Hindi phrases with English meaning |
+बिहान उठेदेखि राति सुत्दासम्म घर, बस, काम, पसल र साथीसँग बोलिने English वाक्य, अर्थ र कुराकानीसहित, => Spoken Hindi for home, bus, work, shops and friends, in English letters, with meaning and conversations, in
+पाठमा। => lessons.
+सुरुमा यही सिक्नुहोस्: रोज दोहोरिने काम, रोज बोलिने वाक्य। हरेक पाठको अन्त्यमा छोटो कुराकानी छ। => Start here: the things you do every day and the sentences that go with them. Each lesson ends with a short conversation.
+English क्रिया नेपाली अर्थसहित => Hindi verbs with English meaning
+English क्रिया (verbs) नेपाली अर्थसहित | => Hindi verbs with English meaning |
+घर, पसल, बस, phone र company मा चाहिने => For home, shops, the bus, the phone and work:
+English क्रिया, नेपाली अर्थ र वाक्यसहित। => Hindi verbs with meaning and sentences.
+Come here, Bring water, Get on the bus: एउटा क्रिया जाने पनि कुरा भन्न सकिन्छ। यहाँ रोज चाहिने क्रिया => Yahaan aao, paani laao, ghar jaao: with one verb you can already say something. The verbs people use every day, in
+पाठमा छन्। => lessons.
+English शब्द नेपाली अर्थसहित => Hindi words with English meaning
+English शब्द नेपाली अर्थसहित (A–Z) | => Hindi words with English meaning (A–Z) |
+दैनिक जीवन, काम र पढाइमा चाहिने => For daily life and work:
+English शब्द र तिनको नेपाली अर्थ, A देखि Z सम्म। => Hindi words in English letters with their meaning, from A to Z.
+शब्द, अक्षरअनुसार। शब्द थिचे त्यसको पाठ खुल्छ। => words by letter. Tap a word to open its lesson.
+: नेपालीबाट English बोल्न सिक्ने नि:शुल्क app => : learn to speak Hindi through English, free
+नेपालीका लागि नि:शुल्क English कोर्स: रोज बोलिने वाक्य, कुराकानी, => A free spoken Hindi course in English: everyday phrases, conversations,
+क्रिया। खाता खोल्नु पर्दैन, phone मै चल्छ। => verbs. Hindi in English letters, with sound. No account needed, works on your phone.
+नेपालीबाट English बोल्न सिक्नुहोस् => Learn to speak Hindi through English
+यो नेपाली भाषामा बनेको नि:शुल्क English कोर्स हो। पहिले उठेदेखि सुत्दासम्म रोज बोलिने वाक्य र कुराकानी सिकिन्छ: घर, बस, काम, खाना, बजार, साथी। त्यसपछि => This is a free spoken Hindi course, explained in English. You first learn what people say every day, from waking up to bedtime: at home, on the bus, at work, at the market, with friends. After that come
+क्रिया, छोटा पाठमा। हरेक पाठमा सुन्ने, ३ पटक भन्ने र प्रश्नको अभ्यास हुन्छ। अहिले => verbs in short lessons. In every lesson you listen, say it 3 times and answer questions. All Hindi is in English letters, with the Hindi script beside it. Right now
+पाठ तयार छन्, नयाँ थपिँदै जान्छन्। => lessons are ready, and new ones keep coming.
+रोज बोलिने English वाक्य => Everyday Hindi phrases
+क्रिया, नेपाली अर्थसहित => Hindi verbs with English meaning
+English शब्द नेपाली अर्थसहित, A देखि Z => Hindi words with English meaning, A to Z
+
+~ आधार: सुरुदेखि छोटा वाक्य
+~ दैनिक जीवन र काममा कुराकानी
+~ आत्मविश्वासका साथ राय, email र interview
+~ उच्च तह: academic, negotiation, debate
+~ हरेक दिन AI ले बनाएको नयाँ lesson
+~ टुप्पो
+~ तरकारी पसलमा
+~ शुभ प्रभात! आज ताजा गोलभेँडा र आलु छ। के लिनुहुन्छ?
+~ Restaurant मा order
+~ स्वागत छ! order गर्न तयार हुनुहुन्छ, कि एकछिन समय चाहिन्छ?
+~ नयाँ छिमेकीसँग
+~ म Tom हुँ। हिजो यहाँ सरेँ। तपाईंको नाम के हो?
+~ Doctor कहाँ
+~ आउनुहोस्, बस्नुहोस्। आज के समस्या भयो?
+~ घरबेटीलाई call
+~ Hello, Mark बोल्दैछु। flat मा केही बिग्रियो?
+~ हराएको झोला, airport मा
+~ तपाईंको झोला हराएकोमा दुःख लाग्यो। कुन flight मा हुनुहुन्थ्यो?
+~ आउनुभएकोमा धन्यवाद। सुरुमा आफ्नोबारे केही बताउनुहुन्छ?
+~ Hotel मा गुनासो
+~ म duty manager हुँ। तपाईं आफ्नो कोठासँग खुसी हुनुहुन्न भन्ने सुनेँ?
+~ काम र प्रविधिबारे कुरा गरौं। प्रविधिले मान्छेको काम सजिलो बनाएको छ जस्तो लाग्छ?
+~ तलब बढाउने कुरा
+~ तलबबारे कुरा गर्न खोज्नुभएको थियो। सुन्दैछु, तर यो वर्ष budget कम छ।
+~ Investor लाई presentation
+~ तपाईंको सारांश पढेँ। अगाडि बढ्नुअघि, तपाईं वास्तवमा कुन समस्या समाधान गर्दै हुनुहुन्छ?
+~ मेरो विचारमा social media ले हानिभन्दा धेरै राम्रो गरेको छ। तपाईंको धारणा के हो?
+~ मेरो परिचय
+~ आफ्नो नाम, घर, काम र परिवारबारे लेख्नुहोस्।
+~ मेरो दिन
+~ बिहानदेखि रातिसम्म आफ्नो दिन कस्तो हुन्छ लेख्नुहोस्।
+~ घरबेटीलाई message
+~ heater बिग्रियो। घरबेटीलाई समस्या बताएर सहयोग माग्नुहोस्।
+~ एउटा सम्झना
+~ कहिल्यै नबिर्सिने एउटा दिनबारे लेख्नुहोस्। के भयो? कस्तो लाग्यो?
+~ आफूलाई मन परेको जागिरका लागि छोटो cover letter लेख्नुहोस्। आफ्नो कामको एउटा साँचो उदाहरण दिनुहोस्।
+~ Remote work: राय
+~ घरबाट काम गर्नु office भन्दा राम्रो हो? कारणसहित राय दिनुहोस्।
+~ विश्वविद्यालयको पढाइ सबैलाई निःशुल्क हुनुपर्छ? दुवै पक्ष र आफ्नो राय लेख्नुहोस्।
+~ काम गर्ने ठाउँ सुधार्ने एउटा प्रस्ताव manager लाई लेख्नुहोस्: खर्च, फाइदा र अबको कदम।
+~ Microphone चलेन। Type गरेर जारी राख्नुहोस्।
+~ सुन्दैछु… वाक्य बोल्नुहोस्।
+~ आवाज सुनिएन। फेरि प्रयास गर्नुहोस्।
+~ · राम्रो उच्चारण!
+~ · काटिएका शब्द फेरि भन्नुहोस्।
+~ अहिले धेरै प्रयोग भयो। केही बेरपछि फेरि प्रयास गर्नुहोस्।
+~ Claude मा फेरि sign in गर्नुहोस्।
+~ AI ले यसको जवाफ दिन मानेन। अर्को तरिकाले लेख्नुहोस्।
+~ AI प्रयोग गर्ने अनुमति दिइएको छैन।
+~ AI सँग सम्पर्क भएन। फेरि प्रयास गर्नुहोस्।
+~ AI शिक्षक अहिले उपलब्ध छैन। Claude मा sign in गरेर यो page claude.ai वा Claude app मा खोल्दा चल्छ। पाठ, exam र शब्द दोहोर्‍याउने AI बिना पनि चल्छन्।
+~ मिल्ने English शब्द छान्नुहोस्
+~ English मा अनुवाद गर्नुहोस्
+~ सुरु:
+~ सुनेको English वाक्य English मै लेख्नुहोस्
+~ छुटेको शब्द लेख्नुहोस्
+~ छुटेको शब्द छान्नुहोस्
+~ सुनेको वाक्य छान्नुहोस्
+~ exam दिने
+~ exam पनि दिने
+~ तपाईं टुप्पोमा पुग्नुभयो!
+~ exam को समय
+~ हप्ताको exam
+~ AI सँग कुरा गर्ने
+~ त्यसपछि Day 364 सम्म अझै
+~ हप्ता:
+~ आदि।
+~ , पछि खुल्छ
+~ कथा:
+~ यी पाठ त्यो दिन पुग्दा AI ले बनाउँछ, त्यसैले कहिलेकाहीँ गल्ती हुन सक्छ।
+~ , थप अभ्यास
+~ यो पाठ AI ले तपाईंका लागि बनाउँछ। एक पटक बनेपछि save हुन्छ।
+~ पाठ बनाउँदैछु, एक-दुई मिनेट लाग्न सक्छ
+~ रोक्ने
+~ पाठ बनाउने
+~ नियम
+~ यसो नभन्ने
+~ यसो भन्ने
+~ बुझिएन? AI लाई सोध्नुहोस्
+~ ५ नयाँ शब्द
+~ शब्द थिचेर सुन्नुहोस्।
+~ वाक्य पढ्नुहोस्
+~ सुन्नुहोस्, अनि आफैं ठूलो स्वरमा भन्नुहोस्।
+~ अर्को: ५ शब्द
+~ अर्को: वाक्य
+~ तपाईंको उत्तर, English मा
+~ English मा लेख्नुहोस्
+~ थाहा छैन
+~ जाँच्दैछु…
+~ मेरो उत्तर पनि ठीक हो?
+~ एक पटक फेरि पढौं
+~ अलिकति पुगेन
+~ पास भयो!
+~ बाट सुरु गर्नुहोस्
+~ तपाईं Day
+~ पहिलो पटकमै
+~ सही। आजका ५ शब्द दोहोर्‍याउने सूचीमा थपिए।
+~ पास हुन
+~ चाहिन्छ। तलका गल्ती हेरेर फेरि दिनुहोस्।
+~ अर्को हप्ता खुल्यो।
+~ पहिले रोज बोलिने वाक्य सिकौं, त्यसपछि क्रिया र grammar।
+~ तपाईंको तह:
+~ । अघिल्ला पाठ पनि खुला छन्।
+~ पाठ फेरि पढ्ने
+~ फेरि exam दिने
+~ कथा सुन्ने
+~ ३ प्रश्न
+~ /3 सही।
+~ कथा पूरा भयो।
+~ पसल, doctor, interview…
+~ लेखेर जँचाउने
+~ AI ले गल्ती सच्याउँछ
+~ प्रश्न सोध्ने
+~ नेपालीमा सोध्न मिल्छ
+~ दिन पूरा (जम्मा
+~ प्रश्नको तरिका
+~ सजिलो: थिचेर
+~ गाह्रो: type गरेर
+~ उत्तर छानेर वा शब्द मिलाएर दिने। गल्ती भएको प्रश्न फेरि आउँछ।
+~ वाक्य आफैं type गर्ने। पास हुन 80% चाहिन्छ।
+~ तह जाँच
+~ पाठ धेरै सजिलो लाग्यो भने test दिएर अगाडि बढ्नुहोस्।
+~ Level test दिने
+~ प्रगति तपाईंको Claude account मा save हुँदैछ।
+~ तह CEFR (A1–C1) मा आधारित अनुमान हो, आधिकारिक प्रमाणपत्र होइन।
+~ एउटा ठाउँ छान्नुहोस्। AI ले पहिले बोल्छ, तपाईं English मा जवाफ दिनुहोस्। गल्ती भए AI ले नेपालीमा बुझाउँछ।
+~ अरू तहका कुराकानी
+~ ← अर्को ठाउँ
+~ आवाज बन्द गर्ने
+~ AI ले बोलेर सुनाउने
+~ यसो भन्दा राम्रो:
+~ राम्रो वाक्य!
+~ लेख्दैछु
+~ समीक्षा
+~ के भन्ने थाहा छैन? एउटा थिच्नुहोस्:
+~ तपाईंको जवाफ
+~ बोलेर लेख्ने
+~ पठाउने
+~ कुराकानी सकेर समीक्षा लिने
+~ Phone मा keyboard को mic थिचेर बोल्न पनि सकिन्छ।
+~ AI ले तपाईंको Claude प्रयोग सीमा खर्च गर्छ।
+~ विषय छान्नुहोस्, English मा लेख्नुहोस्, अनि
+~ थिच्नुहोस्।
+~ विषय
+~ तपाईंको लेखाइ
+~ यहाँ English मा लेख्नुहोस्
+~ शब्द,
+~ जति लेख्नुहोस्
+~ पढ्दैछु
+~ सच्याइएको रूप
+~ अर्को पटक:
+~ गल्ती र कारण
+~ ठूलो गल्ती भेटिएन।
+~ नेपाली, Roman वा English, जुनमा पनि सोध्नुहोस्।
+~ पाठ:
+~ हटाउने
+~ तपाईंको प्रश्न
+~ जस्तै: since र for मा के फरक?
+~ सोध्ने
+~ सोच्दैछु
+~ उदाहरण प्रश्न
+~ र
+~ मा के फरक?
+~ पछि किन -ing?
+~ Boss लाई बिदा माग्ने विनम्र email कसरी लेख्ने?
+~ Level test, भाग
+~ यो हप्ताका AI पाठ अझै load भएका छैनन्। एकछिनपछि फेरि थिच्नुहोस्।
+~ Level test, भाग 1
+~ पाठ पूरा बनेन। फेरि बनाउने थिच्नुहोस्।
+~ पाठ बनेन। फेरि प्रयास गर्नुहोस्।
+~ जवाफ पूरा आएन। फेरि प्रयास गर्नुहोस्।
+~ जाँच्न सकिएन। फेरि प्रयास गर्नुहोस्।
+~ जवाफ पूरा आएन। फेरि पठाउनुहोस्।
+~ जवाफ आएन। फेरि पठाउनुहोस्।
+~ जवाफ आएन।
+~ कथा
+~ grammar पाठ
+~ उच्च, थप
+~ : नेपालीमा नियम र उदाहरण
+~ नेपालीमा: नियम, उदाहरण |
+~ उदाहरण:
+~ उदाहरण वाक्य
+~ यो पाठका शब्द
+~ आफैं जाँच्नुहोस्
+~ केही लाग्दैन
+~ केही लाग्दैन।
+~ : सजिलो English कथा |
+~ नेपालीका लागि छोटो English कथा र प्रश्नोत्तर:
+~ पहिले सुन्नुहोस्, अनि पढ्नुहोस्।
+~ कथा बुझियो?
+~ English grammar नेपालीमा
+~ English grammar नेपालीमा:
+~ पाठ |
+~ वटा English grammar पाठ नेपालीमा: tense, modal, passive, conditional, email र interview, उदाहरण र प्रश्नसहित।
+~ सुरुवातीदेखि उच्च तहसम्म
+~ पाठ। हरेकमा नियम, ५ वाक्यसम्म उदाहरण, नयाँ शब्द र जाँच्ने प्रश्न छन्।
+~ सजिला English कथा
+~ छोटा र सजिला English कथा, प्रश्नोत्तरसहित |
+~ नेपालीका लागि
+~ छोटा English कथा, सजिलोदेखि गाह्रोसम्म, सुन्ने बटन र प्रश्नोत्तरसहित।
+~ सजिलोबाट सुरु भएर बिस्तारै गाह्रो हुँदै जान्छन्।
+~ क्रिया र
+~ grammar पाठ। खाता खोल्नु पर्दैन, phone मै चल्छ।
+~ grammar पाठ पालैपालो आउँछन्, सुरुवातीदेखि उच्च तहसम्म। हरेक पाठमा सुन्ने, ३ पटक भन्ने र प्रश्नको अभ्यास हुन्छ। अहिले
+~ Grammar नेपालीमा
+~ पाना भेटिएन |
+~ यो पाना भेटिएन
+~ ठेगाना फेरिएको हुन सक्छ।
+~ सुरुको पानामा जाने

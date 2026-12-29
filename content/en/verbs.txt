@@ -1,0 +1,241 @@
+# Come and go
+p: … o
+e: One verb is a full sentence. For friends the command ends in -o: aao (come), jaao (go), ruko (wait).
+q: Your friend is far away and you want to call him to you.
+q: Your friend starts to leave, but you need a minute.
+
+# Give and take
+p: Kripya … iye
+e: For a polite request the verb ends in -iye: rakhiye, baithiye, deejiye. "Kripya" means "please". Use it with strangers and at work.
+q: You have finished eating in a restaurant and want to pay.
+q: A guest has arrived. Ask them to sit.
+
+# Look and listen
+p: … mat …
+e: "Mat" before the verb means "don't": mat dekho, don't look. Chinta mat karo, don't worry.
+q: Your friend is very nervous.
+q: You did not hear what your friend said.
+
+# Jobs at home
+p: Kya tum … sakte ho?
+e: "Kya tum … sakte ho?" means "can you…?" It sounds nicer than a direct command. To a woman: sakti ho.
+q: The room is hot and the AC is off.
+q: A child has been playing in the mud and it is time to eat.
+
+# Eating and cooking
+p: Chalo, … hain
+e: "Chalo" + verb ending in -te hain means "let's". Friends say it all the time.
+q: Invite your friend to eat with you.
+q: Your friend has worked in the sun and is thirsty.
+
+# Starting and finishing
+p: Main … oonga
+e: "I will" is -oonga for a man and -oongi for a woman. It is the most useful answer for a boss.
+q: Your boss asks when the work will be finished.
+q: Your friend can't manage the work alone.
+
+# Carrying things
+p: Main … sakta hoon / nahin … sakta
+e: "Sakta hoon" means "I can". Put "nahin" before the verb for "I can't". A woman says "sakti".
+q: The box is too heavy.
+q: Ask your friend to take the customer's bag to the car.
+
+# Bus and road
+p: Main … raha hoon
+e: For right now: main utar raha hoon, I am getting off. A woman says "rahi hoon".
+q: The bus is here. Tell your friend to get on.
+q: Tell the taxi driver to go left.
+
+# Shopping
+p: Main … na chaahta hoon
+e: "Chaahta hoon" means "I want to". The verb before it ends in -na: khareedna chaahta hoon. A woman says "chaahti hoon".
+q: In a phone shop the shopkeeper asks what you want.
+q: You have no cash, but you have a card.
+
+# On the phone
+p: Kya main … ?
+e: To offer or ask in a short way: kya main karoon? may I do it? "Loon" at the end means you do it for yourself: kya main padh loon?
+q: Your phone battery is dead and you need your friend's phone.
+q: You are busy now and will call later.
+
+# Understanding and asking
+p: Main nahin … / Mujhe nahin …
+e: "Nahin" goes before the verb. With "samajh, pata, yaad" say "mujhe", not "main": mujhe pata nahin, I don't know.
+q: Your boss spoke too fast and you did not understand.
+q: You don't know the answer, but the manager does.
+x: know | 3 | मैं आपको जानता हूँ। | I know you.
+
+# Habits and rest
+p: Kya tum … ho?
+e: "Kya tum … te ho?" asks about habits. To a woman the verb ends in -ti ho. Answer "haan" or "nahin".
+q: Your friend is still asleep and will be late for work.
+q: You want to know where your new friend lives.
+
+# Clothes and getting ready
+p: Mujhe … na hai / Tumhein … na hoga
+e: "Mujhe … na hai" means "I have to". "Tumhein … na hoga" means "you will have to". Good for rules at work.
+q: At the site your friend has nothing on his head.
+q: A guest is about to enter the room with shoes on.
+
+# Finding and checking
+p: Kya tumne … ?
+e: "Kya tumne … ?" asks about something finished. Kho gaya means lost, mil gaya means found.
+q: Work is over and you are saying goodbye to a friend.
+q: Your friend had lost his phone. Ask if it was found.
+
+# Safety and accidents
+p: Maine …
+e: With most finished actions "main" becomes "maine", and the verb follows the thing: maine mez hata di, maine tel daala.
+q: Your friend is reaching for a bare electric wire.
+q: A glass fell from your hand. Tell the manager.
+
+# Repairs and tools
+p: Maine … nahin …
+e: "I didn't": maine + nahin + past verb. Maine nahin dabaaya, I didn't press it.
+q: The machine stopped by itself and the boss asks you.
+q: A screw is loose. Ask your friend to fix it.
+
+# With a customer
+p: Kya main … oon?
+e: "Kya main … oon?" means "should I…?" It is safer to ask first than to guess.
+q: A customer bought a gift for a friend.
+q: You are making tea for guests.
+
+# What you feel
+p: Tum kya … ho? / Tumhein kya … hai?
+e: Wanting and liking are said "to me": mujhe chai chaahiye, mujhe samose pasand hain. "Kya" in the middle means "what".
+q: You did not get what your friend meant.
+q: The work is too much for one person.
+
+# Meeting people
+p: Main … na chaahta hoon
+e: "Main aapse milna chaahta hoon" is polite because of "aapse". With a boss or a stranger always use "aap", never "tum".
+q: You have come to an office to see the manager.
+q: You need a room at a hotel reception.
+x: thank | 3 | उन्हें धन्यवाद दो। | Thank them.
+
+# In a company
+p: Woh … ta hai / … ti hai
+e: "Woh" is both he and she. The verb shows which: woh seekhta hai (he learns), woh sikhaati hai (she teaches).
+q: You need your friend's signature on the paper.
+q: The machine is broken. Ask your friend to tell the office.
+
+# Cleaning
+p: Kya aap … denge?
+e: "Kya aap … denge?" means "would you … for me?" It is the softest way to ask. "Denge" adds the idea of doing a favour.
+q: There is dust on the floor. Tell your friend.
+q: Politely ask a colleague to get rid of an empty box.
+
+# Kitchen verbs
+p: Mujhe … na / ni / ne hai
+e: The ending follows the thing: lehsun chheelna hai, machhli talni hai, ande ubaalne hain.
+q: The food has gone cold.
+q: Ask your friend to see if the soup has enough salt.
+
+# Running and climbing
+p: Tum … kyon … rahe ho?
+e: "Kyon" means "why" and stands before the verb. To a woman: rahi ho.
+q: Help your friend save his back while lifting.
+q: The lift is out of order and you must go up.
+
+# Laughing and shouting
+p: Tum kyon … e? / Tumne … kyon … ?
+e: "Why did you…?": with laughing and crying say "tum kyon hanse?", with doing something to someone say "tumne … kyon …?".
+q: You are taking your friend's photo.
+q: Your friend has tears in his eyes.
+
+# Health
+p: Tumhein … na chaahiye
+e: "Chaahiye" after a verb means "should": tumhein aaraam karna chaahiye, you should rest. With a thing it means "need": mujhe paani chaahiye.
+q: Your friend is panicking and breathing too fast.
+q: Your friend keeps working without a day off.
+
+# Building work
+p: Hum … ne waale hain
+e: "Ne waale hain" means "are going to": hum ghar banaane waale hain, we are going to build a house.
+q: You want to put a screw in the wall. What comes first?
+q: A new fan has arrived for the ceiling.
+
+# In the warehouse
+p: Kya tumne … liya / diya?
+e: "Liya" or "diya" after the short verb shows the job is done: scan kar liya, label laga diya.
+q: A truck full of goods has arrived.
+q: Nobody can tell from outside what is in the box.
+
+# Driving
+p: … main … leta hoon / deta hoon
+e: To offer help say "main kar deta hoon", I'll do it for you. "Zara" makes a request softer: zara dheere.
+q: The driver is going too fast and you are scared.
+q: The car must go back, but there are people behind.
+
+# Hotel and restaurant
+p: Kya main … doon?
+e: "Kya main … doon?" means "shall I … for you?" Staff use it with customers.
+q: The customer's cup is empty.
+q: The customer can't decide what to eat.
+
+# Money and bank
+p: Tumne kitna … ?
+e: "Kitna" means "how much". For things you can count use "kitne": kitne paise.
+q: Your friend spends all his salary on the first day.
+q: You have no pen, but your friend has one.
+
+# Mobile and internet
+p: … kaise … hain?
+e: "Kaise karte hain?" means "how does one do it?" One pattern, and people will show you anything.
+q: Your friend's battery is almost empty.
+q: You want to send where you are, but don't know how.
+
+# Studying
+p: Main … ki koshish kar raha hoon
+e: "… ki koshish kar raha hoon" means "I am trying to". The verb before "ki" ends in -ne: padhne ki koshish.
+q: You want to know the letters in your friend's name.
+q: A friend asks why you always speak that language.
+
+# Travel
+p: Tum … kab … oge?
+e: "Kab" means "when". With "tum" the future ends in -oge: tum kab aaoge? With "aap": aap kab aayenge?
+q: Your friend is flying abroad and you say goodbye at the airport.
+q: A friend is on the way to you. Ask about the time.
+
+# Deciding and agreeing
+p: … kisne … ?
+e: "Kisne" means "who" for a finished action: kisne kiya? who did it? For now or later use "kaun".
+q: Your friend grumbles about everything.
+q: You think your friend is right.
+
+# Village and farm
+p: Hum pehle … the
+e: "Pehle … te the" means "used to": hum pehle dhaan ropte the. For one woman: ropti thi.
+q: The sun is strong and the flowers in the pot are drooping.
+q: A foreign friend asks what you used to grow in the village.
+
+# Stopping someone
+p: … na band karo
+e: "Band karo" after a verb ending in -na means "stop doing it": jhagda karna band karo.
+q: The tap is open and water is running.
+q: Your friend is about to throw away half his food.
+
+# Office work
+p: … zaroor …na
+e: "Zaroor" means "surely" and turns a request into "make sure you do it". The verb ends in -na: zaroor aana.
+q: Everyone is going home and the office will be empty.
+q: Tomorrow is a holiday, but many people don't know.
+
+# Saying what is broken
+p: Yeh … rehta hai
+e: "Rehta hai" after the verb means "keeps doing": yeh bajta rehta hai, it keeps ringing. "Baar-baar" means "again and again".
+q: Water is dripping from the pipe. Tell the landlord.
+q: The computer stops again and again.
+
+# Your experience
+p: Maine … hai
+e: "Maine … kiya hai" means "I have done". Say this in a job interview when they ask what you have done before.
+q: In an interview they ask if you have ever run a team.
+q: There is glass in the box your friend is carrying.
+
+# Never give up
+p: … oge to … oge
+e: Hindi often drops "if": karoge to seekhoge, (if) you do it, you will learn. "To" joins the two parts.
+q: Your friend is afraid before an interview.
+q: Your friend failed once and is sad.

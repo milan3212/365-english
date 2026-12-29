@@ -1,0 +1,121 @@
+# Waking up
+p: Aap kitne baje … hain?
+e: "Kitne baje" means "at what time". "Aap" is the polite "you". A man says "main uthta hoon", a woman says "main uthti hoon": -ta for a man, -ti for a woman.
+q: A friend asks what time you get up in the morning.
+q: You want to know when your friend takes a shower.
+
+# Tea and breakfast
+p: … na hai? / … na chaahte hain?
+e: To offer something, use the verb with "na hai?" or, more politely, "na chaahte hain?". To accept: "haan, dijiye". To refuse: "nahin, dhanyavaad".
+q: Guests have come to your home and you want to offer tea.
+q: A friend asks when you have breakfast.
+
+# Leaving home
+p: … na mat bhoolna
+e: "Mat bhoolna" means "don't forget". Put the verb ending in -na before it: lena (to take), lena mat bhoolna (don't forget to take).
+q: Your brother is rushing out and his bag is still on the table.
+q: A friend asks what time you leave home.
+
+# Taking the bus
+p: … kahaan … sakte hain?
+e: "Kahaan" means "where" and "sakte hain" means "can". Together they ask "where can I…?" in a polite way.
+q: Tell the conductor that your stop is next.
+q: You don't know where tickets are sold.
+
+# Asking the way
+p: Aapko … na hoga
+e: "Aapko … na hoga" means "you will have to". Baayen is left, daayen is right, seedhe is straight ahead.
+q: Someone asks the way. They must turn left at the school.
+q: The place is far, too far to walk. Tell your guest.
+
+# Arriving at work
+p: Main hamesha … hoon
+e: "Hamesha" means "always" and goes right after "main". For "never" say "kabhi nahin", for "sometimes" say "kabhi-kabhi".
+q: In an interview they ask whether you come late to work.
+q: A friend asks what time your work starts.
+
+# At work
+p: Main … raha hoon
+e: For something happening right now: verb + "raha hoon". A woman says "rahi hoon". Example: main kar raha hoon, I am doing.
+q: A friend calls you, but you are busy with a customer.
+q: Your boss asks if it can be finished today.
+
+# Having lunch
+p: Chalo, … hain
+e: "Chalo" means "come on, let's go". Chalo + verb ending in -te hain is "let's": chalo, khaate hain, let's eat.
+q: It is one o'clock and your friend is sitting alone.
+q: You have eaten with a friend and want to pay yourself.
+
+# Sitting and resting
+p: Kya main … sakta hoon?
+e: To ask permission: "kya main … sakta hoon?" A woman says "sakti hoon". "Kya" at the start only turns the sentence into a yes/no question.
+q: There is an empty seat on the bus and someone is sitting next to it.
+q: The room is very hot. Ask your friend.
+
+# Chatting with a friend
+p: Kya tumne … ?
+e: For a finished action: "kya tumne … ki / kiya?" means "did you…?". "Tum" is the friendly "you" for friends. Use "aap" with older people. "Usse" can mean him or her.
+q: Your friend went to see a film yesterday.
+q: There is big news. Ask if your friend knows.
+x: talk to him | 3 | मैं अपनी माँ से हर दिन बात करता हूँ। | I talk to my mother every day.
+x: meet her | 3 | मैं अपने दोस्त से चाय की दुकान पर मिलता हूँ। | I meet my friend at the tea shop.
+
+# On the phone
+p: Main … oonga
+e: For the future, the verb ends in -oonga for a man and -oongi for a woman: main karoonga, main karoongi, I will do.
+q: You are busy at work and a friend calls. Give a short answer.
+q: On the phone, the other person's voice is too low.
+
+# At the market
+p: Mujhe … na hai
+e: "Mujhe … na hai" means "I have to". The ending follows the thing: sabzi khareedni hai, bag uthaane hain, daam poochhna hai.
+q: The shopkeeper forgot to give you your change.
+q: There are no vegetables left at home. Tell your friend.
+
+# Coming home
+p: Maine abhi-abhi … / Main abhi-abhi …
+e: "Abhi-abhi" means "just now". With verbs of going and arriving say "main": main pahuncha. With most other verbs say "maine": maine khatm kiya.
+q: Your mother calls and asks if you have reached home.
+q: You are very tired and don't want to stay in the office.
+
+# Cooking in the kitchen
+p: … kaun … ega?
+e: "Kaun" means "who". Kaun + verb ending in -ega asks "who will?": kaun banaayega, who will cook?
+q: Dinner is over and there is a pile of dishes.
+q: You are busy with something else and need help with the onions.
+
+# With the family
+p: Aap … kitni baar … hain?
+e: "Kitni baar" means "how many times, how often". Answers: har din (every day), hafte mein ek baar (once a week).
+q: Ask a friend who works abroad about money for home.
+q: Your friend has not talked to his mother for days.
+
+# Housework
+p: Main … chuka hoon
+e: "Chuka hoon" after the short verb means "have already": main dho chuka hoon, I have already washed. A woman says "chuki hoon".
+q: Your mother asks why the floor is dirty, but you have already swept it.
+q: Water is dripping from the tap. Ask your brother.
+
+# Bedtime
+p: … ka samay ho gaya
+e: "Samay ho gaya" means "it is time". The verb takes -ne ka: sone ka samay, time to sleep.
+q: It is ten o'clock and the child is still playing.
+q: You must get up early tomorrow. Tell a friend what you do.
+
+# A day off
+p: … chalenge? / … denge?
+e: A polite invitation is just the future with a question voice: tehelne chalenge? shall we go for a walk? With a close friend say "chaloge?".
+q: You are all going out and your friend is alone.
+q: You are at a tourist spot and want someone to take your photo.
+
+# Feeling sick
+p: Mujhe … hai / Kya aapko … hai?
+e: In Hindi an illness "is to you": mujhe bukhaar hai, I have a fever. Ask someone else with "aapko": kya aapko bukhaar hai?
+q: Your friend is sitting and holding his forehead.
+q: You were ill yesterday and are fine today. Your boss asks.
+
+# Meeting new people
+p: Aap kahaan … hain?
+e: "Kahaan" means "where" and "kahaan se" means "from where". The question word stands just before the verb, not at the start.
+q: You don't know which country your new friend is from.
+q: Someone asks what work you do.
