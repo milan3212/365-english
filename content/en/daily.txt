@@ -125,3 +125,45 @@ p: Kya main … oon?
 e: "Kya main … oon?" asks "should I …?" and is the same for a man and a woman: karna (to do), kya main karoon? After -aa it is written -un: banaana, kya main banaaun? "Kaatna" means "to cut", "katvaana" means "to have it cut by someone".
 q: The barber asks how to cut your hair. You like it short.
 q: Your hair has grown long. Ask a friend for advice.
+
+# At the bank
+p: Mujhe … na hai
+e: At a counter just say "mujhe … na hai": mujhe khaata kholna hai, I would like to open an account. With paise the verb becomes -ne hain: paise nikaalne hain.
+q: You need a new account. Tell the person at the counter.
+q: You have cash and want to put it into your account.
+
+# At the doctor
+p: Kya mujhe … na hoga?
+e: "Kya mujhe … na hoga?" asks "will I have to …?" The ending follows the thing: jaanch karaani hogi, dava leni hogi.
+q: The check-up is over. Ask if you must come again.
+q: The nurse asks for your old report, but it is at home.
+
+# At the pharmacy
+p: … na yaad rakhiye
+e: "Yaad rakhiye" means "please remember". Put the verb ending in -na before it: label padhna yaad rakhiye.
+q: Your friend is about to take a medicine without looking at the box.
+q: This medicine goes bad in the heat. Explain where to store it.
+
+# Looking for a room
+p: Kya … na mumkin hai?
+e: "Mumkin" means "possible". "Kya … na mumkin hai?" is a polite way to ask if something can be done.
+q: You like the room and want to live there from this week.
+q: Your salary will come late. Talk to the landlord.
+
+# Landlord and neighbours
+p: Kya aap zara … denge?
+e: "Zara" makes a request softer, and "denge" adds "for me". Together they sound very polite: kya aap zara gaadi hata denge?
+q: It is eleven at night and loud songs come from next door.
+q: Your neighbour's car is blocking your way out.
+
+# At the airport
+p: Main … kahaan …oon?
+e: "Kahaan" means "where" and comes right before the verb: main check in kahaan karoon? where do I check in?
+q: You are inside the airport but can't find the counter for your ticket and bag.
+q: You land in another country with only money from home.
+
+# On the plane
+p: Kya aap … ne mein meri madad karenge?
+e: "Madad" means "help". "Kya aap … ne mein meri madad karenge?" is a polite "could you help me …?" The verb before "mein" ends in -ne.
+q: Your bag is heavy and you can't lift it to the shelf above.
+q: You are on the plane and don't know where to sit.

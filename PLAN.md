@@ -2,13 +2,6 @@
 
 हरेक दिन माथिबाट एउटा पाठ बनाउने: नेपाली `content/daily.txt` को अन्त्यमा, हिन्दी `content/hi/daily.txt` को अन्त्यमा, English टिपोट `content/en/daily.txt` को अन्त्यमा। बनेपछि त्यो line यहाँबाट हटाएर तल "भइसकेको" मा राख्ने।
 
-- [ ] Bank मा (open an account, fill in the form, show my ID, stand in line, use the ATM, check my balance)
-- [ ] Doctor कहाँ (see the doctor, tell my problem, take my temperature, do a blood test, get the medicine, come back next week)
-- [ ] औषधि पसलमा (ask for medicine, show the prescription, take it after food, twice a day, keep it away from children, read the label)
-- [ ] कोठा खोज्दा (look for a room, pay the rent, see the kitchen, share a room, sign the paper, move in)
-- [ ] घरबेटी र छिमेकीसँग (meet my neighbour, turn down the music, fix the leak, borrow a ladder, take care of my cat, thank him)
-- [ ] Airport मा (check in, show my passport, weigh my bag, go through security, find my gate, miss my flight)
-- [ ] जहाजभित्र (fasten my seat belt, put my bag up, ask for water, watch a film, sleep on the plane, get off the plane)
 - [ ] Hotel मा बस्दा (book a room, get the key, order breakfast, clean my room, leave my bag, check out)
 - [ ] Restaurant मा खाँदा (book a table, see the menu, order a drink, ask for spoon, send it back, leave a tip)
 - [ ] Taxi मा (call a taxi, tell the address, drive slowly, stop at the corner, wait for five minutes, keep the change)
@@ -57,3 +50,10 @@
 सुरुका 20 पाठ (सूचीअघि नै बनेका): बिहान उठ्दा → नयाँ मान्छेसँग चिनजान।
 
 - 2026-12-30: कपाल काट्न जाँदा (at the barber: get a haircut, wait for my turn, cut it short, wash my hair, shave my beard, pay the barber)
+- 2026-12-30: Bank मा (open an account, withdraw some money, deposit this cash, fill in the form, use the ATM, check my balance)
+- 2026-12-30: Doctor कहाँ (see the doctor, have a blood test, come back next week, stay in bed, take off my shirt, bring my report)
+- 2026-12-30: औषधि पसलमा (buy the medicine, show the prescription, take it after food, read the label, keep it in a cool place, ask the pharmacist)
+- 2026-12-30: कोठा खोज्दा (see the room, pay the rent, share the kitchen, move in, park my bike here, get wifi)
+- 2026-12-30: घरबेटी र छिमेकीसँग (turn down the music, move your car, lend me a ladder, feed my cat, close the gate, repair the roof)
+- 2026-12-30: Airport मा (check in, show my passport, weigh my bag, go through security, get my boarding pass, change some money)
+- 2026-12-30: जहाजभित्र (fasten my seat belt, put my bag up, find my seat, fill in this card, turn on the screen, order some food)

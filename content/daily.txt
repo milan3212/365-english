@@ -375,3 +375,129 @@ d: Sure. How would you like it? | हुन्छ। कस्तो काट�
 d: Short on the sides and longer on top, please. | छेउतिर छोटो, माथि अलि लामो राखिदिनुहोस्।
 d: Okay. Should I trim your beard too? | हुन्छ। दाह्री पनि छोटो पारिदिऊँ?
 d: No, just the haircut. How much is it? | पर्दैन, कपाल मात्र। कति पैसा भयो?
+
+# Bank मा
+p: I would like to + क्रिया
+e: विनम्र भएर आफ्नो काम भन्न I would like to … भन्ने। I want to भन्दा यो राम्रो सुनिन्छ।
+open an account=खाता खोल्नु | I want to open an account. | म खाता खोल्न चाहन्छु। | I would like to *open an account*. | मलाई खाता खोल्नु छ। | I want to close my account. | म खाता बन्द गर्न चाहन्छु। | My wife opened an account. | मेरी श्रीमतीले खाता खोलिन्।
+withdraw some money=केही पैसा झिक्नु | I need to withdraw some money today. | आज मैले केही पैसा झिक्नुपर्छ। | I would like to *withdraw some money*. | मलाई केही पैसा झिक्नु छ। | I need to save some money today. | आज मैले केही पैसा बचाउनुपर्छ। | Can I withdraw the money tomorrow? | म भोलि पैसा झिक्न सक्छु?
+deposit this cash=यो नगद जम्मा गर्नु | Please deposit this cash. | यो नगद जम्मा गरिदिनुहोस्। | I would like to *deposit this cash*. | मलाई यो नगद जम्मा गर्नु छ। | Please count this cash. | यो नगद गनिदिनुहोस्। | I deposit cash every month. | म हरेक महिना नगद जम्मा गर्छु।
+fill in the form=फारम भर्नु | Please fill in the form. | फारम भर्नुहोस्। | I would like to *fill in the form* here. | मलाई यहीँ फारम भर्नु छ। | Please sign the form. | फारममा सही गर्नुहोस्। | Can you help me fill in the form? | फारम भर्न सघाउनुहुन्छ?
+use the ATM=ATM चलाउनु | I don't know how to use the ATM. | मलाई ATM चलाउन आउँदैन। | I would like to *use the ATM*. | मलाई ATM चलाउनु छ। | I don't know how to use this app. | मलाई यो app चलाउन आउँदैन। | You can use the ATM outside. | तपाईं बाहिरको ATM चलाउन सक्नुहुन्छ।
+check my balance=खातामा कति पैसा छ हेर्नु | I check my balance on my phone. | म phone मा खाताको पैसा हेर्छु। | I would like to *check my balance*. | मेरो खातामा कति छ हेर्नु छ। | I check my email on my phone. | म phone मा email हेर्छु। | I check my balance every Friday. | म हरेक शुक्रबार खाताको पैसा हेर्छु।
+q: Bank मा नयाँ खाता चाहियो, counter मा भन्ने।|I would like to open an account.|I would like to withdraw some money.|I would like to use the ATM.
+q: तपाईंसँग नगद छ, खातामा राख्नु छ।|I would like to deposit this cash.|I would like to check my balance.|I would like to fill in the form here.
+d: Good morning. How can I help you? | शुभ प्रभात। के सहयोग गरौं?
+d: Hello. I would like to open an account. | नमस्ते। मलाई खाता खोल्नु छ।
+d: Sure. Do you have your ID with you? | हुन्छ। ID सँगै छ?
+d: Yes, here is my passport. | छ, यो मेरो passport हो।
+d: Thank you. Please fill in this form. | धन्यवाद। यो फारम भर्नुहोस्।
+d: Okay. When will I get my card? | हुन्छ। मेरो card कहिले पाइन्छ?
+
+# Doctor कहाँ
+p: Do I need to + क्रिया?
+e: "मैले यसो गर्नुपर्छ?" भनेर सोध्न Do I need to … ? भन्ने। जवाफ: Yes, you do. वा No, you don't.
+see the doctor=doctor लाई देखाउनु | I want to see the doctor. | म doctor लाई देखाउन चाहन्छु। | Do I need to *see the doctor* again? | मैले फेरि doctor लाई देखाउनुपर्छ? | I want to see the nurse. | म nurse लाई भेट्न चाहन्छु। | You should see the doctor today. | तपाईंले आजै doctor लाई देखाउनुपर्छ।
+have a blood test=रगत जाँच गराउनु | I will have a blood test tomorrow. | म भोलि रगत जाँच गराउँछु। | Do I need to *have a blood test*? | मैले रगत जाँच गराउनुपर्छ? | I will have an X-ray tomorrow. | म भोलि X-ray गराउँछु। | He had a blood test yesterday. | उसले हिजो रगत जाँच गरायो।
+come back next week=अर्को हप्ता फेरि आउनु | Please come back next week. | अर्को हप्ता फेरि आउनुहोस्। | Do I need to *come back next week*? | म अर्को हप्ता फेरि आउनुपर्छ? | Please come back tomorrow. | भोलि फेरि आउनुहोस्। | I can't come back next week. | म अर्को हप्ता आउन सक्दिनँ।
+stay in bed=ओछ्यानमै आराम गर्नु | You should stay in bed for two days. | तपाईंले दुई दिन ओछ्यानमै आराम गर्नुपर्छ। | Do I need to *stay in bed*? | मैले ओछ्यानमै आराम गर्नुपर्छ? | You should stay at home for two days. | तपाईं दुई दिन घरमै बस्नुपर्छ। | I stayed in bed all day. | म दिनभरि ओछ्यानमै बसेँ।
+take off my shirt=shirt फुकाल्नु | I will take off my shirt. | म shirt फुकाल्छु। | Do I need to *take off my shirt*? | मैले shirt फुकाल्नुपर्छ? | I will take off my watch. | म घडी फुकाल्छु। | Please take off your shirt. | shirt फुकाल्नुहोस्।
+bring my report=आफ्नो report ल्याउनु | I forgot to bring my report. | मैले report ल्याउन बिर्सेँ। | Do I need to *bring my report*? | मैले report ल्याउनुपर्छ? | I forgot to bring my card. | मैले card ल्याउन बिर्सेँ। | Please bring your old report. | पुरानो report ल्याउनुहोस्।
+q: जाँच सकियो, फेरि आउनुपर्ने हो कि सोध्ने।|Do I need to come back next week?|Do I need to take off my shirt?|Do I need to stay in bed?
+q: Nurse ले सोधिन्: पुरानो report खोइ? तर घरमै छुट्यो।|I forgot to bring my report.|I will take off my shirt.|I want to see the doctor.
+d: Hello. What seems to be the problem? | नमस्ते। के समस्या छ?
+d: I have a pain in my stomach. | मेरो पेट दुखेको छ।
+d: How long have you had it? | कति दिन भयो?
+d: For three days. | तीन दिन भयो।
+d: Let me check. Please lie down here. | म जाँच्छु। यहाँ पल्टिनुहोस्।
+d: Okay. Do I need to have a blood test? | हुन्छ। मैले रगत जाँच गराउनुपर्छ?
+
+# औषधि पसलमा
+p: Please remember to + क्रिया
+e: "सम्झेर गर्नुहोस् है" भन्न Please remember to … भन्ने। औषधि पसलमा यो धेरै सुनिन्छ।
+buy the medicine=औषधि किन्नु | Where can I buy the medicine? | औषधि कहाँ किन्न पाइन्छ? | Please remember to *buy the medicine*. | औषधि किन्न नबिर्सनुहोस् है। | Where can I buy the bandage? | पट्टी कहाँ किन्न पाइन्छ? | I will buy the medicine on the way. | म बाटोमा औषधि किन्छु।
+show the prescription=doctor को पुर्जी देखाउनु | You have to show the prescription. | तपाईंले पुर्जी देखाउनुपर्छ। | Please remember to *show the prescription*. | पुर्जी देखाउन नबिर्सनुहोस् है। | You have to show the bill. | तपाईंले bill देखाउनुपर्छ। | I lost the prescription. | मैले पुर्जी हराएँ।
+take it after food=यो खानापछि खानु | You should take it after food. | तपाईंले यो खानापछि खानुपर्छ। | Please remember to *take it after food*. | यो खानापछि खान नबिर्सनुहोस् है। | You should take it before bed. | तपाईंले यो सुत्नुअघि खानुपर्छ। | Can I take it after food? | यो खानापछि खान मिल्छ?
+read the label=label पढ्नु | Always read the label first. | सधैं पहिले label पढ्नुहोस्। | Please remember to *read the label*. | label पढ्न नबिर्सनुहोस् है। | Always check the date first. | सधैं पहिले मिति हेर्नुहोस्। | I can't read the label. | म label पढ्न सक्दिनँ।
+keep it in a cool place=यो चिसो ठाउँमा राख्नु | You must keep it in a cool place. | यो चिसो ठाउँमै राख्नुपर्छ। | Please remember to *keep it in a cool place*. | यो चिसो ठाउँमा राख्न नबिर्सनुहोस् है। | You must keep it in a dry place. | यो सुक्खा ठाउँमै राख्नुपर्छ। | Keep it away from children. | यो बच्चाबाट टाढा राख्नुहोस्।
+ask the pharmacist=औषधि पसलेलाई सोध्नु | You can ask the pharmacist. | तपाईं औषधि पसलेलाई सोध्न सक्नुहुन्छ। | Please remember to *ask the pharmacist*. | औषधि पसलेलाई सोध्न नबिर्सनुहोस् है। | You can ask the doctor. | तपाईं doctor लाई सोध्न सक्नुहुन्छ। | I asked the pharmacist about it. | मैले यसबारे औषधि पसलेलाई सोधेँ।
+q: साथी औषधि खान लाग्यो, तर बट्टामा के लेखेको छ हेरेको छैन।|Always read the label first.|You have to show the prescription.|Where can I buy the medicine?
+q: यो औषधि गर्मीमा बिग्रिन्छ, कहाँ राख्ने भनेर बुझाउने।|You must keep it in a cool place.|You should take it after food.|You can ask the pharmacist.
+d: Hello. Do you have a prescription? | नमस्ते। doctor को पुर्जी छ?
+d: Yes, here it is. | छ, यो हो।
+d: Okay. Take this after food. | हुन्छ। यो खानापछि खानुहोस्।
+d: How many times a day? | दिनको कति पटक?
+d: The doctor has written it here. Please read it. | doctor ले यहाँ लेख्नुभएको छ। पढ्नुहोस् है।
+d: Thank you. How much do I pay? | धन्यवाद। कति तिर्नुपर्‍यो?
+
+# कोठा खोज्दा
+p: Is it possible to + क्रिया?
+e: "यसो गर्न मिल्छ?" भनेर विनम्र सोध्न Is it possible to … ? भन्ने। घरबेटीसँग कुरा गर्दा राम्रो हुन्छ।
+see the room=कोठा हेर्नु | Can I see the room now? | म अहिले कोठा हेर्न सक्छु? | Is it possible to *see the room* today? | आज कोठा हेर्न मिल्छ? | Can I see the kitchen now? | म अहिले भान्सा हेर्न सक्छु? | We came to see the room. | हामी कोठा हेर्न आएका हौं।
+pay the rent=भाडा तिर्नु | I pay the rent on the first. | म एक गते भाडा तिर्छु। | Is it possible to *pay the rent* later? | भाडा पछि तिर्न मिल्छ? | I pay the electricity bill on the first. | म एक गते बिजुलीको bill तिर्छु। | How much is the rent? | भाडा कति हो?
+share the kitchen=भान्सा बाँडेर चलाउनु | We share the kitchen with two people. | हामी दुई जनासँग भान्सा बाँडेर चलाउँछौं। | Is it possible to *share the kitchen*? | भान्सा बाँडेर चलाउन मिल्छ? | We share the bathroom with two people. | हामी दुई जनासँग bathroom बाँडेर चलाउँछौं। | I don't want to share the kitchen. | मलाई भान्सा बाँड्न मन छैन।
+move in=(कोठामा) सर्नु | I want to move in on Friday. | म शुक्रबार सर्न चाहन्छु। | Is it possible to *move in* this week? | यही हप्ता सर्न मिल्छ? | I want to move out on Friday. | म शुक्रबार कोठा छोड्न चाहन्छु। | When can I move in? | म कहिले सर्न सक्छु?
+park my bike here=यहाँ bike राख्नु | I can park my bike here at night. | म राति यहाँ bike राख्न सक्छु। | Is it possible to *park my bike here*? | यहाँ bike राख्न मिल्छ? | I can leave my shoes here at night. | म राति यहाँ जुत्ता राख्न सक्छु। | Please don't park your bike here. | यहाँ bike नराख्नुहोस् है।
+get wifi=wifi पाउनु | You can get wifi in every room. | हरेक कोठामा wifi पाइन्छ। | Is it possible to *get wifi* here? | यहाँ wifi पाइन्छ? | You can get hot water in every room. | हरेक कोठामा तातो पानी पाइन्छ। | I can't get wifi in my room. | मेरो कोठामा wifi आउँदैन।
+q: कोठा मन पर्‍यो, यही हप्तादेखि बस्न चाहनुहुन्छ।|Is it possible to move in this week?|Is it possible to share the kitchen?|Is it possible to get wifi here?
+q: तलब ढिलो आउँछ, घरबेटीलाई भन्ने।|Is it possible to pay the rent later?|Is it possible to see the room today?|Is it possible to park my bike here?
+d: Hello, are you here about the room? | नमस्ते, कोठाको लागि आउनुभएको?
+d: Yes. How much is the rent? | हजुर। भाडा कति हो?
+d: It is eight thousand a month. | महिनाको आठ हजार हो।
+d: Does it include water and electricity? | यसमा पानी र बिजुली पर्छ?
+d: Water yes, but electricity is extra. | पानी पर्छ, तर बिजुलीको छुट्टै हो।
+d: Okay. When can I move in? | हुन्छ। म कहिले सर्न सक्छु?
+
+# घरबेटी र छिमेकीसँग
+p: Would you mind + क्रिया-ing?
+e: "यसो गरिदिनुहुन्छ कि?" भनेर नरम भएर भन्न Would you mind पछि ing भएको क्रिया राख्ने। हुन्छ भन्न No, not at all. भन्ने।
+turn down the music=गीतको आवाज घटाउनु | Please turn down the music. | गीतको आवाज घटाउनुहोस् न। | Would you mind *turning down the music*? | गीतको आवाज अलि घटाइदिनुहुन्छ कि? | Please turn down the TV. | TV को आवाज घटाउनुहोस् न। | He never turns down the music. | ऊ कहिल्यै गीतको आवाज घटाउँदैन।
+move your car=आफ्नो गाडी सार्नु | Can you move your car, please? | गाडी सारिदिन सक्नुहुन्छ? | Would you mind *moving your car*? | गाडी अलि सारिदिनुहुन्छ कि? | Can you move your bike, please? | bike सारिदिन सक्नुहुन्छ? | I will move my car now. | म अहिले गाडी सार्छु।
+lend me a ladder=भर्‍याङ सापट दिनु | My neighbour can lend me a ladder. | मेरो छिमेकीले भर्‍याङ सापट दिन सक्छ। | Would you mind *lending me a ladder*? | एउटा भर्‍याङ सापट दिनुहुन्छ कि? | My neighbour can lend me a hammer. | मेरो छिमेकीले हथौडा सापट दिन सक्छ। | I will return the ladder tonight. | म आज राति भर्‍याङ फर्काउँछु।
+feed my cat=मेरो बिरालोलाई खुवाउनु | Can you feed my cat tomorrow? | भोलि मेरो बिरालोलाई खुवाइदिन सक्नुहुन्छ? | Would you mind *feeding my cat*? | मेरो बिरालोलाई खुवाइदिनुहुन्छ कि? | Can you water my plants tomorrow? | भोलि मेरा बोटमा पानी हालिदिन सक्नुहुन्छ? | I feed my cat twice a day. | म दिनको दुई पटक बिरालोलाई खुवाउँछु।
+close the gate=गेट बन्द गर्नु | Always close the gate at night. | राति सधैं गेट बन्द गर्नुहोस्। | Would you mind *closing the gate*? | गेट बन्द गरिदिनुहुन्छ कि? | Always close the windows at night. | राति सधैं झ्याल बन्द गर्नुहोस्। | Someone left the gate open. | कसैले गेट खुलै छोड्यो।
+repair the roof=छत मर्मत गर्नु | The landlord will repair the roof. | घरबेटीले छत मर्मत गर्नुहुन्छ। | Would you mind *repairing the roof* soon? | छत चाँडै मर्मत गरिदिनुहुन्छ कि? | The landlord will repair the door. | घरबेटीले ढोका मर्मत गर्नुहुन्छ। | Water comes in, please repair the roof. | पानी चुहिन्छ, छत मर्मत गरिदिनुहोस् न।
+q: राति एघार बज्यो, छिमेकीको कोठाबाट ठूलो गीत आइरहेको छ।|Would you mind turning down the music?|Would you mind feeding my cat?|Would you mind lending me a ladder?
+q: तपाईं गाडी निकाल्न खोज्दै हुनुहुन्छ, छिमेकीको गाडीले बाटो छेक्यो।|Would you mind moving your car?|Would you mind closing the gate?|Would you mind repairing the roof soon?
+d: Hi, I'm your new neighbour. I live upstairs. | नमस्ते, म तपाईंको नयाँ छिमेकी। माथि बस्छु।
+d: Nice to meet you. Welcome! | भेटेर खुसी लाग्यो। स्वागत छ!
+d: Thank you. Is my music too loud for you? | धन्यवाद। मेरो गीतले disturb त भएन?
+d: A little. Would you mind turning it down at night? | अलिकति। राति आवाज घटाइदिनुहुन्छ कि?
+d: Not at all. I'm sorry about that. | किन नहुनु। माफ गर्नुहोस् है।
+d: No problem. Come for tea sometime. | केही छैन। कुनै दिन चिया खान आउनुहोस्।
+
+# Airport मा
+p: Where do I + क्रिया?
+e: "यो कहाँ गर्ने?" भनेर सोध्न Where do I … ? भन्ने। Airport जस्तो ठूलो ठाउँमा यही एउटा ढाँचा पुग्छ।
+check in=check in गर्नु | We check in two hours early. | हामी दुई घण्टाअघि check in गर्छौं। | Where do I *check in*? | check in कहाँ गर्ने? | We arrive two hours early. | हामी दुई घण्टाअघि पुग्छौं। | You can check in online. | online check in गर्न मिल्छ।
+show my passport=passport देखाउनु | I show my passport at the gate. | म gate मा passport देखाउँछु। | Where do I *show my passport*? | passport कहाँ देखाउने? | I show my ticket at the gate. | म gate मा ticket देखाउँछु। | Please show me your passport. | passport देखाउनुहोस् न।
+weigh my bag=झोला तौलिनु | I want to weigh my bag first. | म पहिले झोला तौलिन चाहन्छु। | Where do I *weigh my bag*? | झोला कहाँ तौलिने? | I want to pack my bag first. | म पहिले झोला pack गर्न चाहन्छु। | My bag weighs twenty kilos. | मेरो झोला बीस किलो छ।
+go through security=security जाँच गराउनु | You must go through security now. | तपाईंले अब security जाँच गराउनुपर्छ। | Where do I *go through security*? | security जाँच कहाँ गराउने? | You must go to gate five now. | तपाईं अब gate पाँचमा जानुपर्छ। | It takes time to go through security. | security जाँचमा समय लाग्छ।
+get my boarding pass=boarding pass लिनु | I need to get my boarding pass. | मैले boarding pass लिनु छ। | Where do I *get my boarding pass*? | boarding pass कहाँबाट लिने? | I need to get my luggage. | मैले सामान लिनु छ। | I lost my boarding pass. | मेरो boarding pass हरायो।
+change some money=पैसा साट्नु | I will change some money here. | म यहीँ पैसा साट्छु। | Where do I *change some money*? | पैसा कहाँ साट्ने? | I will buy some water here. | म यहीँ पानी किन्छु। | Can I change some money here? | यहाँ पैसा साट्न मिल्छ?
+q: Airport भित्र पस्नुभयो, ticket र झोला दिने counter भेटिएन।|Where do I check in?|Where do I change some money?|Where do I go through security?
+q: विदेशको airport मा ओर्लनुभयो, नेपाली पैसा मात्र छ।|Where do I change some money?|Where do I weigh my bag?|Where do I get my boarding pass?
+d: Good evening. Your passport and ticket, please. | शुभ सन्ध्या। passport र ticket दिनुहोस्।
+d: Here you are. | लिनुहोस्।
+d: How many bags do you have? | कतिवटा झोला छन्?
+d: One big bag and this small one. | एउटा ठूलो झोला, अनि यो सानो।
+d: Fine. Your flight leaves from gate twelve. | ठीक छ। तपाईंको flight gate बाह्रबाट जान्छ।
+d: Thank you. What time does boarding start? | धन्यवाद। boarding कति बजे सुरु हुन्छ?
+
+# जहाजभित्र
+p: Could you help me + क्रिया?
+e: "सघाइदिनुहुन्छ?" भनेर विनम्र सहयोग माग्न Could you help me … ? भन्ने। help me पछि क्रिया सादा रहन्छ।
+fasten my seat belt=seat belt बाँध्नु | I can't fasten my seat belt. | म seat belt बाँध्न सकिनँ। | Could you help me *fasten my seat belt*? | seat belt बाँध्न सघाइदिनुहुन्छ? | I can't open my bag. | म झोला खोल्न सकिनँ। | Please fasten your seat belt. | seat belt बाँध्नुहोस्।
+put my bag up=झोला माथि राख्नु | I want to put my bag up there. | म झोला त्यहाँ माथि राख्न चाहन्छु। | Could you help me *put my bag up*? | झोला माथि राख्न सघाइदिनुहुन्छ? | I want to put my coat up there. | म coat त्यहाँ माथि राख्न चाहन्छु। | I will take my bag down. | म झोला तल झार्छु।
+find my seat=आफ्नो सिट भेट्नु | I can't find my seat. | मैले आफ्नो सिट भेटिनँ। | Could you help me *find my seat*? | मेरो सिट खोज्न सघाइदिनुहुन्छ? | I can't find my glasses. | मैले चस्मा भेटिनँ। | My seat is by the window. | मेरो सिट झ्यालको छेउमा छ।
+fill in this card=यो card भर्नु | We must fill in this card before landing. | ओर्लनुअघि यो card भर्नुपर्छ। | Could you help me *fill in this card*? | यो card भर्न सघाइदिनुहुन्छ? | We must turn off our phones before landing. | ओर्लनुअघि phone बन्द गर्नुपर्छ। | I have filled in the card. | मैले card भरेँ।
+turn on the screen=screen खोल्नु | Press here to turn on the screen. | screen खोल्न यहाँ थिच्नुहोस्। | Could you help me *turn on the screen*? | screen खोल्न सघाइदिनुहुन्छ? | Press here to call someone. | कसैलाई बोलाउन यहाँ थिच्नुहोस्। | How do I turn on the screen? | screen कसरी खोल्ने?
+order some food=खाना मगाउनु | I want to order some food now. | म अब खाना मगाउन चाहन्छु। | Could you help me *order some food*? | खाना मगाउन सघाइदिनुहुन्छ? | I want to order some tea now. | म अब चिया मगाउन चाहन्छु। | Can I order some food on the plane? | जहाजमा खाना मगाउन मिल्छ?
+q: झोला गह्रौं छ, माथिको ठाउँमा पुर्‍याउन सक्नुभएन।|Could you help me put my bag up?|Could you help me fill in this card?|Could you help me turn on the screen?
+q: जहाजभित्र पस्नुभयो, कहाँ बस्ने थाहा छैन।|Could you help me find my seat?|Could you help me fasten my seat belt?|Could you help me fill in this card?
+d: Welcome. May I see your boarding pass? | स्वागत छ। boarding pass हेरूँ?
+d: Here it is. Where is my seat? | लिनुहोस्। मेरो सिट कहाँ छ?
+d: It's on the left, by the window. | बायाँतिर, झ्यालको छेउमा छ।
+d: Thank you. Could I have some water, please? | धन्यवाद। मलाई पानी दिनुहुन्छ?
+d: Of course. I'll bring it after we take off. | हुन्छ नि। जहाज उडेपछि ल्याइदिन्छु।
+d: That's fine. How long is the flight? | हुन्छ। उडान कति घण्टाको हो?
