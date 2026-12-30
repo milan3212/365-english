@@ -293,3 +293,45 @@ p: Main … ne mein achha hoon
 e: "Main … ne mein achha hoon" means "I'm good at …ing". A woman says "achhi hoon".
 q: The job is in a busy shop. The manager asks what you can do.
 q: The manager says: you have never done this work before.
+
+# Working as a security guard
+p: Mujhe … ne deejiye
+e: "Mujhe … ne deejiye" means "please let me …". "Deejiye" is the polite form, right for visitors: mujhe aapka bag dekhne deejiye.
+q: A visitor carries a big bag. The rule says you must look inside.
+q: A visitor is angry and you can't solve it. Someone higher should come.
+
+# Working as a driver
+p: … na mat bhooliyega
+e: "Mat bhooliyega" is a polite "don't forget", the usual way to say "make sure you …". Put the verb ending in -na before it: gaadi dhona mat bhooliyega.
+q: A new driver goes to a place for the first time and doesn't know the way.
+q: There are costly things in the van and the driver gets out to eat.
+
+# Cleaning work
+p: Mujhe abhi … na baaki hai
+e: "Baaki" means "left to do". "Mujhe abhi … na baaki hai" means "I still need to …": mujhe abhi farsh ponchhna baaki hai.
+q: The supervisor asks if the room is ready. Only the bed is left.
+q: There is water all over the floor, so you are not done.
+
+# Working as a waiter
+p: Kya main … doon?
+e: "Kya main … doon?" offers to do something for someone: kya main khaana le aaun? shall I bring the food? It is the same for a man and a woman.
+q: The guests close the menu and look at you.
+q: The guests' glasses are empty.
+
+# On a construction site
+p: … te samay dhyaan rakhna
+e: "Dhyaan rakhna" means "be careful". "… te samay" means "while doing": seedhi chadhte samay dhyaan rakhna, be careful when you climb the ladder.
+q: A new worker is going up and the steps are shaking.
+q: Your co-worker is about to use an electric saw.
+
+# In a factory
+p: … ne mein kitna samay lagta hai?
+e: "Kitna samay lagta hai?" means "how long does it take?" Put the verb ending in -ne plus "mein" before it: pahunchne mein kitna samay lagta hai?
+q: The machine broke and work has stopped. An engineer is looking at it.
+q: The driver wants to go, but the goods are still on the floor.
+
+# Working in a shop
+p: Main … raha tha
+e: "Main … raha tha" means "I was …ing": main paise gin raha tha, I was counting money. A woman says "rahi thi".
+q: The owner asks why you didn't answer at nine. You had the lock in your hand.
+q: A customer wants milk for less money, but the rules don't allow it.

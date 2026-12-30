@@ -879,3 +879,129 @@ d: Why do you want this job? | यो काम किन गर्न चाह
 d: I like working with people, and I want to learn. | मलाई मान्छेसँग काम गर्न मन पर्छ, अनि म सिक्न चाहन्छु।
 d: When can you start? | कहिलेदेखि सुरु गर्न सक्नुहुन्छ?
 d: I can start next Monday. | म अर्को सोमबारदेखि सुरु गर्न सक्छु।
+
+# Security guard को काम
+p: Please let me + क्रिया
+e: Guard ले विनम्र भएर आफ्नो काम गर्न Please let me … भन्ने: Please let me check your bag. यसले आदेश होइन, अनुरोध जस्तो सुनिन्छ।
+check your bag=तपाईंको झोला जाँच्नु | We have to check your bag here. | यहाँ तपाईंको झोला जाँच्नुपर्छ। | Please let me *check your bag*. | मलाई तपाईंको झोला जाँच्न दिनुहोस्। | We have to lock your bag here. | यहाँ तपाईंको झोलामा ताला लगाउनुपर्छ। | I check every bag at the gate. | म गेटमा हरेक झोला जाँच्छु।
+see your ID=तपाईंको ID हेर्नु | I need to see your ID, sir. | sir, तपाईंको ID हेर्नुपर्छ। | Please let me *see your ID*. | मलाई तपाईंको ID हेर्न दिनुहोस्। | I need to see your ticket, sir. | sir, तपाईंको ticket हेर्नुपर्छ। | You can't go in without an ID. | ID बिना भित्र जान पाइँदैन।
+write your name=तपाईंको नाम लेख्नु | Please write your name in this book. | यो किताबमा आफ्नो नाम लेख्नुहोस्। | Please let me *write your name*. | मलाई तपाईंको नाम लेख्न दिनुहोस्। | Please write the time in this book. | यो किताबमा समय लेख्नुहोस्। | I wrote down the car number. | मैले गाडीको number लेखेँ।
+call the manager=manager लाई बोलाउनु | One moment, I will call the manager. | एकछिन है, म manager लाई बोलाउँछु। | Please let me *call the manager*. | मलाई manager लाई बोलाउन दिनुहोस्। | One moment, I will open the gate. | एकछिन है, म गेट खोल्छु। | The manager is not in today. | आज manager हुनुहुन्न।
+walk around the building=building वरिपरि घुम्नु | Two guards walk around the building at night. | राति दुई जना guard building वरिपरि घुम्छन्। | Please let me *walk around the building* first. | पहिले मलाई building वरिपरि घुम्न दिनुहोस्। | Two guards sit near the door at night. | राति दुई जना guard ढोकानिर बस्छन्। | I saw someone behind the building. | मैले building पछाडि कसैलाई देखेँ।
+watch the camera=camera हेरिरहनु | My job is to watch the camera. | मेरो काम camera हेरिरहने हो। | Please let me *watch the camera* tonight. | आज राति मलाई camera हेर्न दिनुहोस्। | My job is to answer the phone. | मेरो काम phone उठाउने हो। | The camera at the back is not working. | पछाडिको camera चलेको छैन।
+q: पाहुनाले ठूलो झोला बोकेर आउनुभयो, नियमले भित्र के छ हेर्नुपर्छ।|Please let me check your bag.|Please let me write your name.|Please let me watch the camera tonight.
+q: एक जना रिसाए, तपाईंले मिलाउन सक्नुभएन, ठूलो मान्छेलाई बोलाउनुपर्‍यो।|One moment, I will call the manager.|My job is to watch the camera.|Please write your name in this book.
+d: Good morning, sir. Who are you here to see? | नमस्ते sir। कसलाई भेट्न आउनुभएको?
+d: Mr Sharma, on the third floor. | तेस्रो तलाको शर्माजीलाई।
+d: Do you have an appointment? | appointment छ?
+d: Yes, at ten o'clock. | छ, दस बजे।
+d: Okay. Please write your name and time here. | हुन्छ। यहाँ नाम र समय लेख्नुहोस्।
+d: Sure. Where can I park my car? | हुन्छ। गाडी कहाँ राखूँ?
+
+# Driver को काम
+p: Make sure you + क्रिया
+e: "यो काम पक्का गर है" भन्न Make sure you … भन्ने। काममा ठूलोले यसै भन्छन्, जवाफमा Yes, I will. भन्ने।
+check the tyres=tyre जाँच्नु | I check the tyres every morning. | म हरेक बिहान tyre जाँच्छु। | Make sure you *check the tyres*. | tyre पक्का जाँच्नुहोस् है। | I check the oil every morning. | म हरेक बिहान तेल जाँच्छु। | One of the tyres is flat. | एउटा tyre मा हावा छैन।
+fill the tank=tank भर्नु | It costs a lot to fill the tank. | tank भर्न धेरै पैसा लाग्छ। | Make sure you *fill the tank*. | tank पक्का भर्नुहोस् है। | It costs a lot to repair the car. | गाडी बनाउन धेरै पैसा लाग्छ। | The tank is almost empty. | tank रित्तिन लाग्यो।
+follow the map=map हेरेर जानु | Just follow the map on your phone. | phone को map हेरेर जानुहोस्। | Make sure you *follow the map*. | map हेरेरै जानुहोस् है। | Just follow the car in front of you. | अगाडिको गाडीको पछि-पछि जानुहोस्। | The map says to turn here. | map ले यहाँ मोड्नु भन्छ।
+deliver the boxes=box पुर्‍याउनु | We deliver the boxes before noon. | हामी दिउँसो हुनुअघि box पुर्‍याउँछौं। | Make sure you *deliver the boxes* today. | box आजै पक्का पुर्‍याउनुहोस् है। | We wash the van before noon. | हामी दिउँसो हुनुअघि van धुन्छौं। | He delivered the boxes to the wrong house. | उसले box अर्कैको घरमा पुर्‍यायो।
+wear a seat belt=seat belt लगाउनु | Everyone must wear a seat belt. | सबैले seat belt लगाउनुपर्छ। | Make sure you *wear a seat belt*. | seat belt पक्का लगाउनुहोस् है। | Everyone must drive carefully. | सबैले होस गरेर गाडी चलाउनुपर्छ। | The police stopped him for no seat belt. | seat belt नलगाएकोले पुलिसले उसलाई रोक्यो।
+lock the van=van मा ताला लगाउनु | He forgot to lock the van. | उसले van मा ताला लगाउन बिर्स्यो। | Make sure you *lock the van*. | van मा ताला पक्का लगाउनुहोस् है। | He forgot to close the windows. | उसले झ्याल बन्द गर्न बिर्स्यो। | Someone took a box from the van. | कसैले van बाट एउटा box लग्यो।
+q: साथी पहिलो पटक त्यो ठाउँमा सामान लिएर जाँदैछ, बाटो थाहा छैन।|Just follow the map on your phone.|It costs a lot to fill the tank.|I check the tyres every morning.
+q: गाडीमा महँगो सामान छ, साथी खाना खान ओर्लिन लाग्यो।|Make sure you lock the van.|Make sure you wear a seat belt.|Make sure you check the tyres.
+d: Are you the new driver? | नयाँ driver तपाईं हो?
+d: Yes. Which van is mine? | हजुर। मेरो van कुन हो?
+d: The white one. Here are the keys. | त्यो सेतो। साँचो यो हो।
+d: Thank you. Where is the first delivery? | धन्यवाद। पहिलो सामान कहाँ पुर्‍याउने?
+d: At the hospital, before ten. | अस्पतालमा, दस बजेअघि।
+d: No problem. I know a quick way. | हुन्छ। मलाई छिटो पुग्ने बाटो थाहा छ।
+
+# सफाइको काम
+p: I still need to + क्रिया
+e: गर्न बाँकी काम भन्न I still need to … भन्ने। still ले "अझै बाँकी छ" भन्ने अर्थ दिन्छ।
+mop the floor=भुइँ पुछ्नु | We mop the floor twice a day. | हामी दिनको दुई पटक भुइँ पुछ्छौं। | I still need to *mop the floor*. | मेरो भुइँ पुछ्न अझै बाँकी छ। | We wash the towels twice a day. | हामी दिनको दुई पटक रुमाल धुन्छौं। | The floor is wet, walk slowly. | भुइँ भिजेको छ, बिस्तारै हिँड्नुहोस्।
+empty the bins=फोहोरको भाँडो खाली गर्नु | Please empty the bins before you go. | जानुअघि फोहोरको भाँडो खाली गर्नुहोस्। | I still need to *empty the bins*. | मेरो फोहोरको भाँडो खाली गर्न अझै बाँकी छ। | Please turn off the lights before you go. | जानुअघि बत्ती निभाउनुहोस्। | The bins are full again. | फोहोरको भाँडो फेरि भरियो।
+clean the windows=झ्याल सफा गर्नु | You need a ladder to clean the windows. | झ्याल सफा गर्न भर्‍याङ चाहिन्छ। | I still need to *clean the windows*. | मेरो झ्याल सफा गर्न अझै बाँकी छ। | You need a ladder to change the bulb. | bulb फेर्न भर्‍याङ चाहिन्छ। | These windows are very dirty. | यी झ्याल साह्रै फोहोर छन्।
+change the sheets=तन्ना फेर्नु | They change the sheets every day. | उनीहरू हरेक दिन तन्ना फेर्छन्। | I still need to *change the sheets*. | मेरो तन्ना फेर्न अझै बाँकी छ। | They clean the bathroom every day. | उनीहरू हरेक दिन bathroom सफा गर्छन्। | The clean sheets are in the cupboard. | सफा तन्ना दराजमा छन्।
+refill the soap=साबुन भर्नु | Who will refill the soap today? | आज साबुन कसले भर्ने? | I still need to *refill the soap*. | मेरो साबुन भर्न अझै बाँकी छ। | Who will clean the stairs today? | आज भर्‍याङ कसले सफा गर्ने? | There is no soap in the toilet. | toilet मा साबुन छैन।
+put on my gloves=पन्जा लगाउनु | I put on my gloves before I start. | म सुरु गर्नुअघि पन्जा लगाउँछु। | I still need to *put on my gloves*. | मेरो पन्जा लगाउन अझै बाँकी छ। | I tie my hair before I start. | म सुरु गर्नुअघि कपाल बाँध्छु। | Never touch this without gloves. | यो पन्जा बिना कहिल्यै नछुनुहोस्।
+q: Supervisor ले सोधिन्: कोठा तयार भयो? खाट मात्र मिलाउन बाँकी छ।|I still need to change the sheets.|I still need to clean the windows.|I still need to refill the soap.
+q: भुइँमा पानी पोखिएको छ, काम सकियो भन्न मिल्दैन।|I still need to mop the floor.|I still need to empty the bins.|I still need to put on my gloves.
+d: Have you finished the second floor? | दोस्रो तला सकियो?
+d: Almost. Two rooms are left. | सकिनै लाग्यो। दुइटा कोठा बाँकी छन्।
+d: The guests in room five need clean towels. | पाँच number कोठाका पाहुनालाई सफा रुमाल चाहियो।
+d: Okay, I'll take them now. | हुन्छ, म अहिले नै लगिदिन्छु।
+d: Thank you. Do we have enough soap? | धन्यवाद। साबुन पुग्छ?
+d: No, please order some more. | पुग्दैन, अझै मगाउनुहोस् न।
+
+# Hotel र waiter को काम
+p: Shall I + क्रिया?
+e: अरूको लागि "म गरिदिऊँ?" भनेर सोध्न Shall I … ? भन्ने। पाहुनालाई यो साह्रै मिठो सुनिन्छ।
+take your order=तपाईंको order लिनु | Someone will take your order soon. | कसैले चाँडै तपाईंको order लिन्छ। | Shall I *take your order* now? | अब तपाईंको order लिऊँ? | Someone will clean your table soon. | कसैले चाँडै तपाईंको table सफा गर्छ। | I took their order ten minutes ago. | मैले दस मिनेटअघि उहाँहरूको order लिएँ।
+bring the menu=menu ल्याउनु | Please bring the menu to table three. | table तीनमा menu ल्याउनुहोस्। | Shall I *bring the menu*? | menu ल्याऊँ? | Please bring the coffee to table three. | table तीनमा coffee ल्याउनुहोस्। | He brought the menu in English. | उसले English मा लेखेको menu ल्यायो।
+clear the table=table सफा गर्नु (भाँडा उठाउनु) | We clear the table when they finish. | उहाँहरूले खाइसकेपछि हामी table बाट भाँडा उठाउँछौं। | Shall I *clear the table*? | भाँडा उठाऊँ? | We bring the tea when they finish. | उहाँहरूले खाइसकेपछि हामी चिया ल्याउँछौं। | Table six is not clean yet. | table छ अझै सफा भएको छैन।
+heat it up=यो तताउनु | It's cold, please heat it up. | यो चिसो भयो, तताइदिनुहोस् न। | Shall I *heat it up* for you? | यो तताइदिऊँ? | It's big, please cut it up. | यो ठूलो भयो, काटिदिनुहोस् न। | The soup is not hot enough. | soup राम्ररी तातो छैन।
+get the bill=bill ल्याउनु | The man in the corner wants to get the bill. | कुनाको मान्छे bill माग्दै हुनुहुन्छ। | Shall I *get the bill*? | bill ल्याऊँ? | The man in the corner wants to get a taxi. | कुनाको मान्छेलाई taxi चाहिएको छ। | I think the bill is wrong. | मलाई bill मिलेन जस्तो छ।
+bring some more water=अझै पानी ल्याउनु | I will bring some more water right away. | म अहिले नै अझै पानी ल्याउँछु। | Shall I *bring some more water*? | अझै पानी ल्याऊँ? | I will bring some more rice right away. | म अहिले नै अझै भात ल्याउँछु। | The guests asked for more water. | पाहुनाले अझै पानी माग्नुभयो।
+q: पाहुनाले menu बन्द गरेर तपाईंतिर हेर्नुभयो।|Shall I take your order now?|Shall I clear the table?|Shall I heat it up for you?
+q: पाहुनाको गिलास रित्तो छ।|Shall I bring some more water?|Shall I get the bill?|Shall I bring the menu?
+d: Excuse me, can we order? | सुन्नुहोस् न, order गरौं?
+d: Of course. What would you like? | किन नहुनु। के लिनुहुन्छ?
+d: One vegetable curry and two plates of rice. | एउटा तरकारी र दुई plate भात।
+d: Would you like anything to drink? | पिउन केही लिनुहुन्छ?
+d: Just water, please. Is the curry spicy? | पानी मात्र। तरकारी पिरो छ?
+d: A little. I can ask them to make it mild. | अलिकति। कम पिरो बनाउन भन्न सक्छु।
+
+# Construction site मा
+p: Be careful when you + क्रिया
+e: काम गर्दा होस गराउन Be careful when you … भन्ने। तुरुन्तै खतरा देखे छोटो गरी Watch out! भन्ने।
+climb the ladder=भर्‍याङ चढ्नु | Only one person can climb the ladder. | एक जना मात्र भर्‍याङ चढ्न सक्छ। | Be careful when you *climb the ladder*. | भर्‍याङ चढ्दा होस गर्नुहोस्। | Only one person can use the lift. | एक जना मात्र lift मा जान सक्छ। | Hold the ladder for me. | भर्‍याङ समातिदिनुहोस् न।
+carry the bricks=इँटा बोक्नु | Three men carry the bricks up. | तीन जनाले इँटा माथि बोक्छन्। | Be careful when you *carry the bricks*. | इँटा बोक्दा होस गर्नुहोस्। | Three men carry the wood up. | तीन जनाले काठ माथि बोक्छन्। | These bricks are too heavy for one person. | यी इँटा एक जनालाई साह्रै गह्रौं छन्।
+mix the cement=cement घोल्नु | We mix the cement with sand and water. | हामी cement मा बालुवा र पानी घोल्छौं। | Be careful when you *mix the cement*. | cement घोल्दा होस गर्नुहोस्। | We mix the paint with a little water. | हामी रङमा अलिकति पानी घोल्छौं। | The cement is still wet. | cement अझै ओसिलो छ।
+cut the wood=काठ काट्नु | This machine can cut the wood fast. | यो machine ले काठ छिटो काट्छ। | Be careful when you *cut the wood*. | काठ काट्दा होस गर्नुहोस्। | This machine can cut the glass too. | यो machine ले सिसा पनि काट्छ। | I cut my finger with the knife. | चक्कुले मेरो औंला काट्यो।
+work up high=अग्लो ठाउँमा काम गर्नु | Not everyone can work up high. | अग्लो ठाउँमा सबैले काम गर्न सक्दैनन्। | Be careful when you *work up high*. | अग्लो ठाउँमा काम गर्दा होस गर्नुहोस्। | Not everyone can work at night. | राति सबैले काम गर्न सक्दैनन्। | Always wear a rope up there. | त्यहाँ माथि सधैं डोरी बाँध्नुहोस्।
+measure the wall=भित्ता नाप्नु | First measure the wall, then cut. | पहिले भित्ता नाप्नुहोस्, अनि काट्नुहोस्। | Be careful when you *measure the wall*. | भित्ता नाप्दा होस गर्नुहोस्। | First clean the wall, then paint it. | पहिले भित्ता सफा गर्नुहोस्, अनि रङ लगाउनुहोस्। | The wall is three metres high. | भित्ता तीन metre अग्लो छ।
+q: नयाँ साथी धेरै माथि चढ्न लाग्यो, भर्‍याङ हल्लिरहेको छ।|Be careful when you climb the ladder.|Be careful when you mix the cement.|Be careful when you measure the wall.
+q: साथी electric आरा चलाउन लाग्यो।|Be careful when you cut the wood.|Be careful when you carry the bricks.|Be careful when you mix the cement.
+d: Where is your helmet? | तिम्रो helmet खोइ?
+d: Sorry, I left it in the room. | माफ गर्नुहोस्, कोठामा छुट्यो।
+d: Go and get it. You can't work without it. | गएर ल्याऊ। त्यो बिना काम गर्न पाइँदैन।
+d: Okay. What are we doing today? | हुन्छ। आज के काम छ?
+d: We will finish the wall on this side. | यतापट्टिको भित्ता सक्ने।
+d: Then we need more bricks. | त्यसो भए अझै इँटा चाहिन्छ।
+
+# Factory मा
+p: How long does it take to + क्रिया?
+e: कति समय लाग्छ भनेर सोध्न How long does it take to … ? भन्ने। जवाफ: It takes ten minutes.
+start the machine=machine चलाउन सुरु गर्नु | Press the green button to start the machine. | machine सुरु गर्न हरियो button थिच्नुहोस्। | How long does it take to *start the machine*? | machine सुरु हुन कति समय लाग्छ? | Press the red button to stop the machine. | machine रोक्न रातो button थिच्नुहोस्। | Check everything before you start the machine. | machine सुरु गर्नुअघि सबै जाँच्नुहोस्।
+pack one box=एउटा box मिलाएर हाल्नु | I can pack one box in a minute. | म एक मिनेटमा एउटा box मिलाउँछु। | How long does it take to *pack one box*? | एउटा box मिलाउन कति समय लाग्छ? | I can sew one shirt in an hour. | म एक घण्टामा एउटा shirt सिलाउँछु। | Pack the small ones first. | पहिले साना मिलाएर हाल्नुहोस्।
+check the quality=गुणस्तर जाँच्नु | Two people check the quality here. | यहाँ दुई जनाले गुणस्तर जाँच्छन्। | How long does it take to *check the quality*? | गुणस्तर जाँच्न कति समय लाग्छ? | Two people count the boxes here. | यहाँ दुई जनाले box गन्छन्। | This one is broken, put it aside. | यो बिग्रेको छ, छुट्टै राख्नुहोस्।
+load the truck=truck मा सामान हाल्नु | Six of us load the truck. | हामी छ जनाले truck मा सामान हाल्छौं। | How long does it take to *load the truck*? | truck मा सामान हाल्न कति समय लाग्छ? | Six of us clean the hall. | हामी छ जनाले hall सफा गर्छौं। | The truck leaves at four sharp. | truck ठ्याक्कै चार बजे निस्कन्छ।
+change the shift=shift साट्नु | We change the shift at two o'clock. | हामी दुई बजे shift साट्छौं। | How long does it take to *change the shift*? | shift साट्न कति समय लाग्छ? | We stop for tea at two o'clock. | हामी दुई बजे चिया खान रोकिन्छौं। | I like the morning shift best. | मलाई बिहानको shift सबैभन्दा मन पर्छ।
+fix this problem=यो समस्या मिलाउनु | Only the engineer can fix this problem. | यो समस्या engineer ले मात्र मिलाउन सक्छ। | How long does it take to *fix this problem*? | यो समस्या मिलाउन कति समय लाग्छ? | Only the engineer can open this box. | यो box engineer ले मात्र खोल्न सक्छ। | Tell me if you see a problem. | केही समस्या देखे मलाई भन्नुहोस्।
+q: Machine बिग्रियो, काम रोकियो। Engineer आएर हेर्दैछ।|How long does it take to fix this problem?|How long does it take to pack one box?|How long does it take to load the truck?
+q: Truck driver हतारमा छ, सामान अझै भुइँमै छ।|How long does it take to load the truck?|How long does it take to change the shift?|How long does it take to check the quality?
+d: Why did the machine stop? | machine किन रोकियो?
+d: I don't know. There was a strange noise. | थाहा छैन। अनौठो आवाज आएको थियो।
+d: Did you press the red button? | रातो button थिच्यौ?
+d: Yes, I pressed it right away. | थिचेँ, तुरुन्तै।
+d: Good. Don't touch it. I'll call the engineer. | राम्रो गर्‍यौ। अब नछोऊ। म engineer लाई बोलाउँछु।
+d: Okay. What should I do now? | हुन्छ। म अहिले के गरूँ?
+
+# पसलमा काम गर्दा
+p: I was + क्रिया-ing
+e: त्यतिबेला के गर्दै थिएँ भन्न I was पछि ing भएको क्रिया राख्ने: I was counting the money when he came.
+count the money=पैसा गन्नु | We count the money every evening. | हामी हरेक साँझ पैसा गन्छौं। | I was *counting the money*. | म पैसा गन्दै थिएँ। | We clean the shop every evening. | हामी हरेक साँझ पसल सफा गर्छौं। | Please count the money again. | फेरि पैसा गन्नुहोस् न।
+fill the shelves=दराजमा सामान राख्नु | He comes early to fill the shelves. | ऊ दराजमा सामान राख्न चाँडै आउँछ। | I was *filling the shelves*. | म दराजमा सामान राख्दै थिएँ। | He comes early to open the shop. | ऊ पसल खोल्न चाँडै आउँछ। | The rice is on the top shelf. | चामल सबैभन्दा माथिको दराजमा छ।
+serve a customer=ग्राहकलाई सामान दिनु | Always smile when you serve a customer. | ग्राहकलाई सामान दिँदा सधैं मुस्कुराउनुहोस्। | I was *serving a customer*. | म ग्राहकलाई सामान दिँदै थिएँ। | Always smile when you answer the phone. | phone उठाउँदा सधैं मुस्कुराउनुहोस्। | There are three customers waiting. | तीन जना ग्राहक पर्खिरहेका छन्।
+give a discount=छुट दिनु | We can't give a discount on milk. | दूधमा छुट दिन मिल्दैन। | I was *giving a discount* to an old customer. | म पुरानो ग्राहकलाई छुट दिँदै थिएँ। | We can't take a card for milk. | दूधको लागि card चल्दैन। | Buy two and get a discount. | दुइटा किने छुट पाइन्छ।
+write the prices=मूल्य लेख्नु | She writes neatly, let her write the prices. | उनको अक्षर राम्रो छ, मूल्य उनैलाई लेख्न दिनुहोस्। | I was *writing the prices*. | म मूल्य लेख्दै थिएँ। | She speaks well, let her call the customers. | उनी राम्ररी बोल्छिन्, ग्राहकलाई उनैलाई phone गर्न दिनुहोस्। | The price is on the back. | मूल्य पछाडि लेखेको छ।
+close the shop=पसल बन्द गर्नु | We close the shop at nine. | हामी नौ बजे पसल बन्द गर्छौं। | I was *closing the shop*. | म पसल बन्द गर्दै थिएँ। | We have dinner at nine. | हामी नौ बजे खाना खान्छौं। | Sorry, the shop is closed. | माफ गर्नुहोस्, पसल बन्द भयो।
+q: साहुले सोधे: नौ बजे phone किन उठाएनौ? त्यतिबेला ताला लगाउँदै हुनुहुन्थ्यो।|I was closing the shop.|I was writing the prices.|I was filling the shelves.
+q: ग्राहकले दूधको भाउ घटाउनुहोस् भन्यो, नियमले मिल्दैन।|We can't give a discount on milk.|We close the shop at nine.|We count the money every evening.
+d: Excuse me, do you work here? | सुन्नुहोस् न, तपाईं यहीँ काम गर्नुहुन्छ?
+d: Yes. How can I help you? | हजुर। के सहयोग गरौं?
+d: I'm looking for baby milk. | बच्चाको दूध खोज्दैछु।
+d: It's over there, next to the biscuits. | त्यहाँ छ, biscuit को छेउमा।
+d: Thank you. Do you have a bigger one? | धन्यवाद। अझै ठूलो छ?
+d: Let me check at the back. One minute, please. | म भित्र हेरेर आउँछु। एक मिनेट है।

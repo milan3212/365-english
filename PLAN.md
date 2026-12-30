@@ -2,13 +2,6 @@
 
 हरेक दिन माथिबाट एउटा पाठ बनाउने: नेपाली `content/daily.txt` को अन्त्यमा, हिन्दी `content/hi/daily.txt` को अन्त्यमा, English टिपोट `content/en/daily.txt` को अन्त्यमा। बनेपछि त्यो line यहाँबाट हटाएर तल "भइसकेको" मा राख्ने।
 
-- [ ] Security guard को काम (check the ID, open the gate, watch the camera, write the name, call the police, walk around)
-- [ ] Driver को काम (check the tyres, fill the tank, follow the map, park the van, deliver the box, sign the paper)
-- [ ] सफाइको काम (mop the floor, empty the bin, clean the glass, change the sheets, refill the soap, wear gloves)
-- [ ] Hotel र waiter को काम (welcome the guests, take the order, bring the menu, serve the food, clear the table, bring the bill)
-- [ ] Construction site मा (wear a helmet, mix the cement, carry the bricks, climb the ladder, measure the wall, clean the tools)
-- [ ] Factory मा (start the machine, press the button, check the quality, pack the boxes, report the problem, change the shift)
-- [ ] पसलमा काम गर्दा (help the customer, count the money, fill the shelves, give the change, close the shop, give a discount)
 - [ ] हेरचाहको काम (help him walk, give the medicine, change the bed, call the nurse, prepare the food, talk kindly)
 - [ ] Phone मा appointment लिँदा (make an appointment, change the date, cancel the booking, spell my name, leave a message, call again)
 - [ ] सामान फर्काउँदा (return this shirt, show the receipt, change the size, get my money back, speak to the manager, wait in line)
@@ -57,3 +50,10 @@
 - 2026-12-30: Boss सँग बिदा माग्दा (take a day off, leave early today, go to my village, work from home, change my shift, start again on Monday)
 - 2026-12-30: तलबको कुरा (get my salary, get a raise, be paid for overtime, see my payslip, get the bonus, get my money)
 - 2026-12-30: Interview मा (work in a team, solve problems, talk to customers, learn new things, use a computer, manage my time)
+- 2026-12-30: Security guard को काम (check your bag, see your ID, write your name, call the manager, walk around the building, watch the camera)
+- 2026-12-30: Driver को काम (check the tyres, fill the tank, follow the map, deliver the boxes, wear a seat belt, lock the van)
+- 2026-12-30: सफाइको काम (mop the floor, empty the bins, clean the windows, change the sheets, refill the soap, put on my gloves)
+- 2026-12-30: Hotel र waiter को काम (take your order, bring the menu, clear the table, heat it up, get the bill, bring some more water)
+- 2026-12-30: Construction site मा (climb the ladder, carry the bricks, mix the cement, cut the wood, work up high, measure the wall)
+- 2026-12-30: Factory मा (start the machine, pack one box, check the quality, load the truck, change the shift, fix this problem)
+- 2026-12-30: पसलमा काम गर्दा (count the money, fill the shelves, serve a customer, give a discount, write the prices, close the shop)
