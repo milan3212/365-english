@@ -501,3 +501,129 @@ d: It's on the left, by the window. | बायाँतिर, झ्याल�
 d: Thank you. Could I have some water, please? | धन्यवाद। मलाई पानी दिनुहुन्छ?
 d: Of course. I'll bring it after we take off. | हुन्छ नि। जहाज उडेपछि ल्याइदिन्छु।
 d: That's fine. How long is the flight? | हुन्छ। उडान कति घण्टाको हो?
+
+# Hotel मा बस्दा
+p: What time can I + क्रिया?
+e: Hotel मा "कति बजे मिल्छ?" भनेर सोध्न What time can I … ? भन्ने। जवाफमा From two o'clock. वा Until ten. सुनिन्छ।
+get into my room=आफ्नो कोठामा पस्नु | I can't get into my room. | म आफ्नो कोठामा पस्न सकिनँ। | What time can I *get into my room*? | म कति बजे कोठामा पस्न पाउँछु? | I can't find my key. | मैले साँचो भेटिनँ। | You can get into your room now. | अब तपाईं कोठामा जान सक्नुहुन्छ।
+eat breakfast=बिहानको खाजा खानु | We eat breakfast on the second floor. | हामी दोस्रो तलामा खाजा खान्छौं। | What time can I *eat breakfast*? | बिहानको खाजा कति बजे खान पाइन्छ? | We eat dinner on the second floor. | हामी दोस्रो तलामा बेलुकाको खाना खान्छौं। | I ate breakfast in my room. | मैले कोठामै खाजा खाएँ।
+use the pool=pool मा जानु | Children can use the pool too. | बच्चा पनि pool मा जान सक्छन्। | What time can I *use the pool*? | म कति बजे pool मा जान पाउँछु? | Children can use the garden too. | बच्चा पनि बगैंचामा जान सक्छन्। | Don't use the pool at night. | राति pool मा नजानुहोस्।
+get a clean towel=सफा रुमाल पाउनु | I need to get a clean towel. | मलाई सफा रुमाल चाहिएको छ। | What time can I *get a clean towel*? | सफा रुमाल कति बजे पाइन्छ? | I need to get a warm blanket. | मलाई न्यानो कम्बल चाहिएको छ। | They bring a clean towel every day. | उनीहरू हरेक दिन सफा रुमाल ल्याउँछन्।
+leave my luggage=आफ्नो सामान छोड्नु | I will leave my luggage at the desk. | म सामान counter मा छोड्छु। | What time can I *leave my luggage*? | म सामान कति बजे छोड्न सक्छु? | I will leave my key at the desk. | म साँचो counter मा छोड्छु। | Don't leave your luggage outside. | सामान बाहिर नछोड्नुहोस्।
+check out=hotel छोड्नु | We check out at eleven. | हामी एघार बजे hotel छोड्छौं। | What time can I *check out*? | म कति बजेसम्म hotel छोड्न सक्छु? | We leave for the airport at eleven. | हामी एघार बजे airport जान्छौं। | Please pay before you check out. | hotel छोड्नुअघि पैसा तिर्नुहोस्।
+q: Hotel पुग्नुभयो, कोठा अझै तयार छैन।|What time can I get into my room?|What time can I check out?|What time can I eat breakfast?
+q: नुहाएपछि पुछ्ने केही भेटिएन, counter मा भन्ने।|I need to get a clean towel.|I can't get into my room.|I will leave my luggage at the desk.
+d: Good afternoon. Do you have a booking? | नमस्ते। booking गर्नुभएको छ?
+d: Yes, a room for two nights. | छ, दुई रातको लागि एउटा कोठा।
+d: Here is your key. Room 204, second floor. | यो साँचो। कोठा 204, दोस्रो तला।
+d: Thank you. What time is breakfast? | धन्यवाद। बिहानको खाजा कति बजे हो?
+d: From seven to ten, on the first floor. | सातदेखि दस बजेसम्म, पहिलो तलामा।
+d: Great. Can someone help me with my bags? | राम्रो। झोला बोक्न कसैले सघाउनुहुन्छ?
+
+# Restaurant मा खाँदा
+p: Could I + क्रिया, please?
+e: Can I भन्दा Could I … , please? अझै विनम्र हुन्छ। Restaurant मा I want water. को सट्टा Could I have some water, please? भन्ने।
+see the menu=menu हेर्नु | We want to see the menu first. | हामी पहिले menu हेर्न चाहन्छौं। | Could I *see the menu*, please? | म menu हेर्न सक्छु? | We want to see the garden first. | हामी पहिले बगैंचा हेर्न चाहन्छौं। | I didn't see the menu. | मैले menu हेरिनँ।
+book a table=table बुक गर्नु | I want to book a table for four. | म चार जनाको लागि table बुक गर्न चाहन्छु। | Could I *book a table* for tonight, please? | आज रातिको लागि table बुक गर्न मिल्छ? | I want to book a room for four. | म चार जनाको लागि कोठा बुक गर्न चाहन्छु। | She booked a table by the window. | उनले झ्यालको छेउको table बुक गरिन्।
+change my order=आफ्नो order फेर्नु | Is it too late to change my order? | अब order फेर्न ढिलो भयो? | Could I *change my order*, please? | म order फेर्न सक्छु? | Is it too late to change my table? | अब table फेर्न ढिलो भयो? | I changed my order to noodles. | मैले order फेरेर chowmein बनाएँ।
+get a spoon=चम्चा लिनु | You can get a spoon over there. | चम्चा त्यहाँ पाइन्छ। | Could I *get a spoon*, please? | एउटा चम्चा पाऊँ न? | You can get a glass over there. | गिलास त्यहाँ पाइन्छ। | He ate rice without a spoon. | उसले चम्चा बिना भात खायो।
+have it less spicy=कम पिरो खानु | My son has to have it less spicy. | मेरो छोरालाई कम पिरो चाहिन्छ। | Could I *have it less spicy*, please? | अलि कम पिरो बनाइदिनुहुन्छ? | My son has to have it less sweet. | मेरो छोरालाई कम गुलियो चाहिन्छ। | This is too spicy for me. | यो मलाई साह्रै पिरो भयो।
+take this home=यो घर लैजानु | I'm full, so I will take this home. | म अघाएँ, त्यसैले यो घर लैजान्छु। | Could I *take this home*, please? | म यो घर लैजान सक्छु? | I'm late, so I will take a taxi home. | म ढिलो भएँ, त्यसैले taxi मा घर जान्छु। | They put it in a box to take home. | उनीहरूले घर लैजान box मा राखिदिए।
+q: खाना धेरै बच्यो, फाल्न मन लागेन।|Could I take this home, please?|Could I see the menu, please?|Could I book a table for tonight, please?
+q: Waiter ले सोध्यो: खाना पिरो हुन्छ, ठीक छ? तपाईंलाई पिरो पच्दैन।|Could I have it less spicy, please?|Could I get a spoon, please?|Could I change my order, please?
+d: Good evening. A table for how many? | नमस्ते। कति जनाको लागि table?
+d: For two, please. By the window. | दुई जनाको लागि। झ्यालको छेउमा।
+d: Here is the menu. What would you like to drink? | यो menu। पिउन के ल्याऊँ?
+d: Two glasses of water. What is good here? | दुई गिलास पानी। यहाँ के राम्रो हुन्छ?
+d: The chicken curry is very popular. | chicken curry धेरैले मन पराउँछन्।
+d: Then two of those, not too spicy, please. | त्यसो भए त्यही दुइटा, धेरै पिरो नबनाउनुहोस् है।
+
+# Taxi मा
+p: Could you + क्रिया, please?
+e: Driver लाई "यसो गरिदिनुहुन्छ?" भन्न Could you … , please? भन्ने। You ले अर्कोले गर्ने, I ले आफूले गर्ने बुझिन्छ।
+turn on the meter=meter चलाउनु | The driver must turn on the meter. | driver ले meter चलाउनुपर्छ। | Could you *turn on the meter*, please? | meter चलाइदिनुहुन्छ? | The driver must turn on the lights. | driver ले बत्ती बाल्नुपर्छ। | He forgot to turn on the meter. | उसले meter चलाउन बिर्स्यो।
+drive slowly=बिस्तारै चलाउनु | I always drive slowly in the rain. | म पानी पर्दा सधैं बिस्तारै चलाउँछु। | Could you *drive slowly*, please? | अलि बिस्तारै चलाइदिनुहुन्छ? | I always walk slowly in the rain. | म पानी पर्दा सधैं बिस्तारै हिँड्छु। | He drives too fast. | ऊ साह्रै छिटो चलाउँछ।
+stop at the corner=कुनामा रोक्नु | The buses stop at the corner. | bus कुनामा रोकिन्छन्। | Could you *stop at the corner*, please? | त्यो कुनामा रोकिदिनुहुन्छ? | The buses stop at the bridge. | bus पुलमा रोकिन्छन्। | Don't stop here, please. | यहाँ नरोक्नुहोस् है।
+wait for five minutes=पाँच मिनेट पर्खनु | My friend will wait for five minutes. | मेरो साथी पाँच मिनेट पर्खन्छ। | Could you *wait for five minutes*, please? | पाँच मिनेट पर्खिदिनुहुन्छ? | My friend will wait for one hour. | मेरो साथी एक घण्टा पर्खन्छ। | I waited for five minutes. | मैले पाँच मिनेट पर्खेँ।
+open the boot=गाडीको डिकी खोल्नु | I can't open the boot. | म डिकी खोल्न सकिनँ। | Could you *open the boot*, please? | डिकी खोलिदिनुहुन्छ? | I can't open the car door. | म गाडीको ढोका खोल्न सकिनँ। | My bag is in the boot. | मेरो झोला डिकीमा छ।
+take a different road=अर्को बाटो जानु | Let's take a different road today. | आज अर्को बाटो जाऔं। | Could you *take a different road*, please? | अर्को बाटो लगिदिनुहुन्छ? | Let's take a different bus today. | आज अर्को bus चढौं। | The driver took a different road. | driver अर्को बाटो गयो।
+q: Driver ले गाडी साह्रै छिटो हाँक्यो, तपाईंलाई डर लाग्यो।|Could you drive slowly, please?|Could you open the boot, please?|Could you wait for five minutes, please?
+q: ATM बाट पैसा निकालेर तुरुन्तै फर्कनु छ, taxi नजाओस् भन्ने।|Could you wait for five minutes, please?|Could you turn on the meter, please?|Could you take a different road, please?
+d: Hello. Where do you want to go? | नमस्ते। कहाँ जाने?
+d: To the bus station, please. | bus station जाने।
+d: Okay. There is a lot of traffic today. | हुन्छ। आज धेरै जाम छ।
+d: How long will it take? | कति समय लाग्छ?
+d: About twenty minutes. | बीस मिनेटजति।
+d: That's fine. Please stop near the main gate. | ठीक छ। मूल गेटको छेउमा रोकिदिनुहोस्।
+
+# School मा बच्चालाई छोड्दा
+p: Have you + तेस्रो रूपको क्रिया?
+e: काम सकियो कि सकिएन सोध्न Have you … ? पछि क्रियाको तेस्रो रूप राख्ने: pack → packed, pay → paid, meet → met।
+pack the lunch=lunch हालिदिनु | I pack the lunch every morning. | म हरेक बिहान lunch हालिदिन्छु। | Have you *packed the lunch*? | lunch हाल्यौ? | I pack the school bag every morning. | म हरेक बिहान school को झोला मिलाइदिन्छु। | Who packed the lunch today? | आज lunch कसले हाल्यो?
+drop off my daughter=छोरीलाई छोड्न जानु | I drop off my daughter at nine. | म नौ बजे छोरीलाई छोड्न जान्छु। | Have you *dropped off my daughter*? | मेरी छोरीलाई छोड्यौ? | I drop off my son at nine. | म नौ बजे छोरालाई छोड्न जान्छु। | Her father dropped her off today. | आज उसको बुबाले उसलाई छोड्नुभयो।
+pay the school fee=school को fee तिर्नु | We pay the school fee every month. | हामी हरेक महिना school को fee तिर्छौं। | Have you *paid the school fee*? | school को fee तिर्‍यौ? | We pay the bus fee every month. | हामी हरेक महिना bus को fee तिर्छौं। | The school fee is due on Friday. | school को fee शुक्रबारसम्म तिर्नुपर्छ।
+meet the teacher=teacher लाई भेट्नु | I want to meet the teacher today. | म आज teacher लाई भेट्न चाहन्छु। | Have you *met the teacher*? | teacher लाई भेट्यौ? | I want to meet his friends today. | म आज उसका साथीहरूलाई भेट्न चाहन्छु। | We met the teacher on Monday. | हामीले सोमबार teacher लाई भेट्यौं।
+sign the diary=diary मा सही गर्नु | Parents must sign the diary. | अभिभावकले diary मा सही गर्नुपर्छ। | Have you *signed the diary*? | diary मा सही गर्‍यौ? | Parents must sign the form. | अभिभावकले फारममा सही गर्नुपर्छ। | I sign her diary every night. | म हरेक राति उसको diary मा सही गर्छु।
+find his shoes=उसको जुत्ता भेट्नु | He can't find his shoes again. | उसले फेरि जुत्ता भेटेन। | Have you *found his shoes*? | उसको जुत्ता भेट्यौ? | He can't find his book again. | उसले फेरि किताब भेटेन। | I found his shoes under the bed. | मैले खाटमुनि उसको जुत्ता भेटेँ।
+q: बच्चा school जाँदैछ, खाजाको बट्टा राखियो कि राखिएन?|Have you packed the lunch?|Have you paid the school fee?|Have you signed the diary?
+q: छोराको पढाइ कस्तो छ, school मै गएर बुझ्न मन छ।|I want to meet the teacher today.|We pay the school fee every month.|He can't find his shoes again.
+d: Good morning. Is this your son? | नमस्ते। यो तपाईंको छोरा हो?
+d: Yes. This is his first day. | हो। आज उसको पहिलो दिन हो।
+d: Don't worry, he will be fine. | चिन्ता नगर्नुहोस्, उसलाई केही हुँदैन।
+d: Thank you. What time does school finish? | धन्यवाद। school कति बजे छुट्टी हुन्छ?
+d: At three thirty. Please come on time. | साढे तीन बजे। समयमै आउनुहोस् है।
+d: Sure. His mother will pick him up. | हुन्छ। उसकी आमा लिन आउँछिन्।
+
+# बच्चासँग घरमा
+p: Let me + क्रिया
+e: "म गर्छु है" वा "मलाई गर्न देऊ" भन्न Let me … भन्ने। Let me पछि to राखिँदैन।
+feed the baby=बच्चालाई खुवाउनु | I feed the baby every three hours. | म तीन-तीन घण्टामा बच्चालाई खुवाउँछु। | Let me *feed the baby*. | म बच्चालाई खुवाउँछु। | I check the baby every three hours. | म तीन-तीन घण्टामा बच्चालाई हेर्छु। | Did you feed the baby? | बच्चालाई खुवायौ?
+hold the baby=बच्चालाई बोक्नु | Can you hold the baby for a minute? | एकछिन बच्चालाई बोक्छौ? | Let me *hold the baby*. | मलाई बच्चा बोक्न देऊ न। | Can you hold my phone for a minute? | एकछिन मेरो phone समात्छौ? | Grandma loves to hold the baby. | हजुरआमालाई बच्चा बोक्न साह्रै मन पर्छ।
+tell you a story=तिमीलाई कथा सुनाउनु | I will tell you a story tonight. | म आज राति तिमीलाई कथा सुनाउँछु। | Let me *tell you a story*. | म तिमीलाई कथा सुनाउँछु। | I will sing you a song tonight. | म आज राति तिमीलाई गीत सुनाउँछु। | Tell me the story again! | त्यो कथा फेरि सुनाउनुहोस् न!
+change the nappy=nappy फेर्नु | Who will change the nappy now? | अब nappy कसले फेर्ने? | Let me *change the nappy*. | म nappy फेर्छु। | Who will wash the bottle now? | अब bottle कसले धुने? | I changed the nappy ten minutes ago. | मैले दस मिनेटअघि nappy फेरेको।
+put him to sleep=उसलाई सुताउनु | It's hard to put him to sleep. | उसलाई सुताउन गाह्रो छ। | Let me *put him to sleep*. | म उसलाई सुताउँछु। | It's hard to make him eat. | उसलाई खुवाउन गाह्रो छ। | I put him to sleep at eight. | मैले उसलाई आठ बजे सुताएँ।
+pick up the toys=खेलौना टिप्नु | Please pick up the toys, children. | नानीहरू, खेलौना टिप त। | Let me *pick up the toys*. | म खेलौना टिप्छु। | Please pick up the books, children. | नानीहरू, किताब टिप त। | There are toys everywhere. | जताततै खेलौना छन्।
+q: बच्चा रोइरहेको छ, भोक लागेको जस्तो छ।|Let me feed the baby.|Let me pick up the toys.|Let me change the nappy.
+q: छोरी ओछ्यानमा छे, केही सुन्न चाहन्छे।|I will tell you a story tonight.|Who will change the nappy now?|Please pick up the toys, children.
+d: The baby is crying again. | बच्चा फेरि रुन थाल्यो।
+d: Let me hold her. Is she hungry? | म बोक्छु। भोक लाग्यो कि?
+d: No, she had milk ten minutes ago. | होइन, दस मिनेटअघि दूध खाएकी हो।
+d: Maybe she is sleepy. | निद्रा लागेको होला।
+d: You're right. Can you turn off the light? | हो रहेछ। बत्ती निभाइदिन्छौ?
+d: Sure. Look, she is asleep already. | हुन्छ। हेर, सुतिसकी।
+
+# मौसमको कुरा
+p: You'd better + क्रिया
+e: "यसो गरे राम्रो हुन्छ, नत्र …" भन्न You'd better … भन्ने। You'd = You had, तर अर्थ बितेको होइन, अहिलेकै सल्लाह हो।
+take an umbrella=छाता लैजानु | I always take an umbrella in July. | म साउनतिर सधैं छाता लैजान्छु। | You'd better *take an umbrella*. | छाता लगे राम्रो हुन्छ। | I always take a jacket in January. | म माघतिर सधैं jacket लैजान्छु। | I left my umbrella on the bus. | मैले छाता bus मा छोडेँ।
+wear a warm jacket=न्यानो jacket लगाउनु | I wear a warm jacket at night. | म राति न्यानो jacket लगाउँछु। | You'd better *wear a warm jacket*. | न्यानो jacket लगाए राम्रो हुन्छ। | I wear thick socks at night. | म राति बाक्लो मोजा लगाउँछु। | This jacket is not warm enough. | यो jacket ले जाडो थेग्दैन।
+stay inside=भित्रै बस्नु | We stay inside when it rains. | पानी परे हामी भित्रै बस्छौं। | You'd better *stay inside*. | भित्रै बसे राम्रो हुन्छ। | We play cards when it rains. | पानी परे हामी तास खेल्छौं। | Let's go inside, it's cold. | भित्र जाऔं, जाडो छ।
+leave before it rains=पानी पर्नुअघि निस्कनु | We should leave before it rains. | हामी पानी पर्नुअघि निस्कनुपर्छ। | You'd better *leave before it rains*. | पानी पर्नुअघि निस्के राम्रो हुन्छ। | We should leave before it gets dark. | हामी अँध्यारो हुनुअघि निस्कनुपर्छ। | He left before the rain started. | पानी सुरु हुनुअघि नै ऊ निस्क्यो।
+bring in the clothes=लुगा भित्र ल्याउनु | It's raining, bring in the clothes! | पानी पर्‍यो, लुगा भित्र ल्याऊ! | You'd better *bring in the clothes*. | लुगा भित्र ल्याए राम्रो हुन्छ। | It's raining, bring in the chairs! | पानी पर्‍यो, कुर्सी भित्र ल्याऊ! | The clothes are still wet. | लुगा अझै भिजेकै छ।
+drink a lot of water=धेरै पानी पिउनु | I drink a lot of water in summer. | म गर्मीमा धेरै पानी पिउँछु। | You'd better *drink a lot of water*. | धेरै पानी पिए राम्रो हुन्छ। | I drink a lot of tea in winter. | म जाडोमा धेरै चिया पिउँछु। | It's too hot today, drink some water. | आज साह्रै गर्मी छ, पानी पिऊ।
+q: साथी बाहिर निस्कँदैछ, आकाश कालो छ।|You'd better take an umbrella.|You'd better drink a lot of water.|You'd better wear a warm jacket.
+q: छतमा लुगा सुकाएको छ, पानी पर्न थाल्यो।|It's raining, bring in the clothes!|I wear a warm jacket at night.|We stay inside when it rains.
+d: It's so hot today, isn't it? | आज कति गर्मी, है?
+d: Yes, it is. I can't work in this heat. | हो नि। यो गर्मीमा काम गर्न सकिँदैन।
+d: The news says it will rain tonight. | आज राति पानी पर्छ रे।
+d: Good. I like the rain. | राम्रो भयो। मलाई पानी परेको मन पर्छ।
+d: Me too. But I don't have an umbrella. | मलाई पनि। तर मसँग छाता छैन।
+d: Take mine. I have two. | मेरो लैजाऊ। मसँग दुइटा छन्।
+
+# Gym र खेल
+p: I'm trying to + क्रिया
+e: "कोसिस गर्दैछु" भन्न I'm trying to … भन्ने। अझै पुगेको छैन, तर गर्दैछु भन्ने अर्थ हुन्छ।
+lose some weight=अलि तौल घटाउनु | He wants to lose some weight. | ऊ अलि तौल घटाउन चाहन्छ। | I'm trying to *lose some weight*. | म अलि तौल घटाउने कोसिस गर्दैछु। | He wants to gain some weight. | ऊ अलि तौल बढाउन चाहन्छ। | I lost two kilos last month. | गत महिना मेरो दुई किलो घट्यो।
+run every morning=हरेक बिहान दौडनु | We run every morning by the river. | हामी हरेक बिहान खोलाको छेउमा दौडन्छौं। | I'm trying to *run every morning*. | म हरेक बिहान दौडने कोसिस गर्दैछु। | We walk every evening by the river. | हामी हरेक साँझ खोलाको छेउमा हिँड्छौं। | She runs faster than me. | उनी मभन्दा छिटो दौडिन्छिन्।
+play football=football खेल्नु | We play football on Saturdays. | हामी शनिबार football खेल्छौं। | I'm trying to *play football* again. | म फेरि football खेल्ने कोसिस गर्दैछु। | We play cricket on Saturdays. | हामी शनिबार cricket खेल्छौं। | Do you want to play football? | football खेल्ने?
+win the match=खेल जित्नु | I hope we win the match. | हामी खेल जितौं भन्ने आस छ। | I'm trying to *win the match*. | म खेल जित्ने कोसिस गर्दैछु। | I hope we don't lose the match. | हामी खेल नहारौं भन्ने आस छ। | Our team won the match. | हाम्रो team ले खेल जित्यो।
+lift this weight=यो भार उठाउनु | I can't lift this weight alone. | म एक्लै यो भार उठाउन सक्दिनँ। | I'm trying to *lift this weight*. | म यो भार उठाउने कोसिस गर्दैछु। | I can't move this table alone. | म एक्लै यो table सार्न सक्दिनँ। | Lift with your legs, not your back. | ढाडले होइन, खुट्टाले बल गरेर उठाउनुहोस्।
+eat less rice=भात कम खानु | You should eat less rice at night. | तपाईंले राति भात कम खानुपर्छ। | I'm trying to *eat less rice*. | म भात कम खाने कोसिस गर्दैछु। | You should drink less tea at night. | तपाईंले राति चिया कम पिउनुपर्छ। | I eat less sugar now. | म अचेल चिनी कम खान्छु।
+q: साथीले सोध्यो: आजकल तिमी बिहानै किन उठ्छौ?|I'm trying to run every morning.|I'm trying to win the match.|I'm trying to eat less rice.
+q: Gym मा भारी फलाम उठेन, trainer लाई भन्ने।|I can't lift this weight alone.|I hope we win the match.|We play football on Saturdays.
+d: How often do you come to the gym? | gym मा कत्तिको आउनुहुन्छ?
+d: Three times a week. And you? | हप्तामा तीन पटक। तपाईं नि?
+d: This is my first week. My legs hurt. | यो मेरो पहिलो हप्ता हो। खुट्टा दुख्यो।
+d: That's normal. Start slowly. | त्यस्तै हुन्छ। बिस्तारै सुरु गर्नुहोस्।
+d: Thanks. Do you play any sport? | धन्यवाद। केही खेल खेल्नुहुन्छ?
+d: Yes, football. Join us on Saturday. | खेल्छु, football। शनिबार हामीसँग आउनुहोस् न।

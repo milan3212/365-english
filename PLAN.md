@@ -2,13 +2,6 @@
 
 हरेक दिन माथिबाट एउटा पाठ बनाउने: नेपाली `content/daily.txt` को अन्त्यमा, हिन्दी `content/hi/daily.txt` को अन्त्यमा, English टिपोट `content/en/daily.txt` को अन्त्यमा। बनेपछि त्यो line यहाँबाट हटाएर तल "भइसकेको" मा राख्ने।
 
-- [ ] Hotel मा बस्दा (book a room, get the key, order breakfast, clean my room, leave my bag, check out)
-- [ ] Restaurant मा खाँदा (book a table, see the menu, order a drink, ask for spoon, send it back, leave a tip)
-- [ ] Taxi मा (call a taxi, tell the address, drive slowly, stop at the corner, wait for five minutes, keep the change)
-- [ ] School मा बच्चालाई छोड्दा (drop off my child, talk to the teacher, pack the lunch, wear the uniform, pay the fee, attend the meeting)
-- [ ] बच्चासँग घरमा (feed the baby, change the clothes, tell a story, put the baby to sleep, play a game, clean the toys)
-- [ ] मौसमको कुरा (take an umbrella, wear warm clothes, get wet, stay inside, feel cold, wait for the sun)
-- [ ] Gym र खेल (go to the gym, lift weights, play football, win the match, drink enough water, hurt my leg)
 - [ ] Party र जन्मदिन (invite my friends, bring a gift, cut the cake, sing a song, take photos, go home late)
 - [ ] चाडपर्व (visit my relatives, wear new clothes, cook special food, give blessings, clean the house, travel home)
 - [ ] विवाहमा (go to the wedding, meet the family, dance with friends, give a gift, eat a lot, wish them well)
@@ -57,3 +50,10 @@
 - 2026-12-30: घरबेटी र छिमेकीसँग (turn down the music, move your car, lend me a ladder, feed my cat, close the gate, repair the roof)
 - 2026-12-30: Airport मा (check in, show my passport, weigh my bag, go through security, get my boarding pass, change some money)
 - 2026-12-30: जहाजभित्र (fasten my seat belt, put my bag up, find my seat, fill in this card, turn on the screen, order some food)
+- 2026-12-30: Hotel मा बस्दा (get into my room, eat breakfast, use the pool, get a clean towel, leave my luggage, check out)
+- 2026-12-30: Restaurant मा खाँदा (see the menu, book a table, change my order, get a spoon, have it less spicy, take this home)
+- 2026-12-30: Taxi मा (turn on the meter, drive slowly, stop at the corner, wait for five minutes, open the boot, take a different road)
+- 2026-12-30: School मा बच्चालाई छोड्दा (pack the lunch, drop off my daughter, pay the school fee, meet the teacher, sign the diary, find his shoes)
+- 2026-12-30: बच्चासँग घरमा (feed the baby, hold the baby, tell you a story, change the nappy, put him to sleep, pick up the toys)
+- 2026-12-30: मौसमको कुरा (take an umbrella, wear a warm jacket, stay inside, leave before it rains, bring in the clothes, drink a lot of water)
+- 2026-12-30: Gym र खेल (lose some weight, run every morning, play football, win the match, lift this weight, eat less rice)

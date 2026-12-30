@@ -167,3 +167,45 @@ p: Kya aap … ne mein meri madad karenge?
 e: "Madad" means "help". "Kya aap … ne mein meri madad karenge?" is a polite "could you help me …?" The verb before "mein" ends in -ne.
 q: Your bag is heavy and you can't lift it to the shelf above.
 q: You are on the plane and don't know where to sit.
+
+# Staying at a hotel
+p: Main kitne baje … sakta hoon?
+e: "Kitne baje" means "at what time". Put the short verb before "sakta hoon" (can): main kitne baje aa sakta hoon? A woman says "sakti hoon".
+q: You reach the hotel, but your room is not ready yet.
+q: You want to dry yourself after a bath, but there is nothing in the room.
+
+# At a restaurant
+p: Kya main … sakta hoon, please?
+e: In Hindi you can end a polite request with the English word "please", just as people in India do. To ask for a thing, say "kya mujhe … mil sakta hai?" (can I get …?).
+q: A lot of food is left and you don't want to waste it.
+q: The waiter says the food is hot with chilli. You can't eat that.
+
+# In a taxi
+p: Kya aap … denge?
+e: "Denge" (will give) after another verb means doing it for me: rukna (to stop), kya aap rok denge? It is polite without "please".
+q: The taxi is going too fast and you are scared.
+q: You need to run to the ATM and come back to the same taxi.
+
+# Dropping the child at school
+p: Kya tumne … liya hai?
+e: "Kya tumne … hai?" asks "have you …?" with the past form of the verb. "Tumne" is for family and friends, "aapne" is more polite.
+q: The child is leaving for school. Is the food box ready?
+q: You want to know how your son is doing in class.
+
+# At home with the baby
+p: Mujhe … ne do
+e: "Mujhe … ne do" means "let me …": karna (to do), mujhe karne do. To someone you respect, say "dijiye" in place of "do".
+q: The baby is crying. It must be hungry.
+q: Your daughter is in bed and wants to hear something.
+
+# Talking about the weather
+p: Behtar hoga ki tum … lo
+e: "Behtar hoga ki" means "it will be better if". Then give the advice: behtar hoga ki tum chhaata le lo, you'd better take an umbrella.
+q: Your friend is going out and the sky is black.
+q: Your washing is on the roof and it starts to rain.
+
+# Gym and sports
+p: Main … ne ki koshish kar raha hoon
+e: "Koshish" means "try". "Main … ne ki koshish kar raha hoon" means "I'm trying to …". A woman says "kar rahi hoon".
+q: A friend asks why you get up so early these days.
+q: The bar at the gym is too heavy. Tell the trainer.
