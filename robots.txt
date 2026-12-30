@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://milan3212.github.io/365-english/sitemap.xml
