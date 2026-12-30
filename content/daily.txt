@@ -1005,3 +1005,129 @@ d: I'm looking for baby milk. | बच्चाको दूध खोज्द�
 d: It's over there, next to the biscuits. | त्यहाँ छ, biscuit को छेउमा।
 d: Thank you. Do you have a bigger one? | धन्यवाद। अझै ठूलो छ?
 d: Let me check at the back. One minute, please. | म भित्र हेरेर आउँछु। एक मिनेट है।
+
+# हेरचाहको काम
+p: Let me help you + क्रिया
+e: हेरचाह गर्दा "म सघाउँछु है" भन्न Let me help you … भन्ने। पहिले भन्ने, अनि मात्र छुने, यो राम्रो बानी हो।
+sit up=उठेर बस्नु | He can sit up without help now. | उहाँ अब आफैं उठेर बस्न सक्नुहुन्छ। | Let me help you *sit up*. | म तपाईंलाई उठेर बस्न सघाउँछु है। | He can eat without help now. | उहाँ अब आफैं खान सक्नुहुन्छ। | Sit up slowly, please. | बिस्तारै उठेर बस्नुहोस् है।
+walk to the bathroom=bathroom सम्म हिँड्नु | She can't walk to the bathroom alone. | उहाँ एक्लै bathroom सम्म हिँड्न सक्नुहुन्न। | Let me help you *walk to the bathroom*. | म तपाईंलाई bathroom सम्म हिँड्न सघाउँछु है। | She can't go down the stairs alone. | उहाँ एक्लै भर्‍याङ झर्न सक्नुहुन्न। | Take my arm, please. | मेरो पाखुरा समात्नुहोस् है।
+eat your soup=आफ्नो soup खानु | Please eat your soup while it's hot. | तातै छँदा soup खानुहोस् न। | Let me help you *eat your soup*. | म तपाईंलाई soup खान सघाउँछु है। | Please drink your tea while it's hot. | तातै छँदा चिया पिउनुहोस् न। | You ate very little today. | आज तपाईंले साह्रै थोरै खानुभयो।
+put on your socks=मोजा लगाउनु | It's cold, put on your socks. | जाडो छ, मोजा लगाउनुहोस्। | Let me help you *put on your socks*. | म तपाईंलाई मोजा लगाउन सघाउँछु है। | It's cold, put on your cap. | जाडो छ, टोपी लगाउनुहोस्। | Are these socks too tight? | यो मोजा कसिलो भयो?
+call your son=तपाईंको छोरालाई phone गर्नु | You can call your son after lunch. | खाना खाएपछि छोरालाई phone गर्न सक्नुहुन्छ। | Let me help you *call your son*. | म तपाईंलाई छोरालाई phone गर्न सघाउँछु है। | You can sleep a little after lunch. | खाना खाएपछि एकछिन सुत्न सक्नुहुन्छ। | Your son is coming on Sunday. | तपाईंको छोरा आइतबार आउँदै हुनुहुन्छ।
+comb your hair=कपाल कोर्नु | Sit here and comb your hair. | यहाँ बसेर कपाल कोर्नुहोस्। | Let me help you *comb your hair*. | म तपाईंलाई कपाल कोर्न सघाउँछु है। | Sit here and drink your juice. | यहाँ बसेर juice पिउनुहोस्। | You look very nice today. | आज तपाईं साह्रै राम्रो देखिनुभएको छ।
+q: हजुरबुबालाई ओछ्यानबाट उठाएर खाजा दिनु छ।|Let me help you sit up.|Let me help you comb your hair.|Let me help you call your son.
+q: हजुरआमाको हात काँप्छ, चम्चा समात्न गाह्रो छ।|Let me help you eat your soup.|Let me help you walk to the bathroom.|Let me help you put on your socks.
+d: Good morning. Did you sleep well? | शुभ प्रभात। राम्ररी सुत्नुभयो?
+d: Not very well. My back hurts. | त्यति राम्ररी होइन। ढाड दुख्यो।
+d: I'm sorry. I'll tell the nurse about it. | ए हो र। म nurse लाई भन्छु।
+d: Thank you. Could you open the curtains? | धन्यवाद। पर्दा खोलिदिनुहुन्छ?
+d: Of course. Look, it's a sunny day. | किन नखोल्नु। हेर्नुहोस्, कति राम्रो घाम।
+d: Lovely. Can we go to the garden later? | आहा। पछि बगैंचामा जान मिल्छ?
+
+# Phone मा appointment लिँदा
+p: I'm calling to + क्रिया
+e: Phone उठाउनेबित्तिकै किन गरेको भन्न I'm calling to … भन्ने। पहिले नाम, अनि काम: Hello, this is Hari. I'm calling to …
+make an appointment=appointment लिनु | You have to make an appointment first. | पहिले appointment लिनुपर्छ। | I'm calling to *make an appointment*. | मैले appointment लिन phone गरेको। | You have to fill in a form first. | पहिले फारम भर्नुपर्छ। | My appointment is at half past ten. | मेरो appointment साढे दस बजे छ।
+change the date=मिति सार्नु | Is it okay to change the date? | मिति सार्दा हुन्छ? | I'm calling to *change the date*. | मैले मिति सार्न phone गरेको। | Is it okay to bring my mother? | आमालाई ल्याउँदा हुन्छ? | The new date is the fifth of May. | नयाँ मिति मे पाँच हो।
+cancel my booking=booking रद्द गर्नु | I'm sick, so I must cancel my booking. | म बिरामी छु, त्यसैले booking रद्द गर्नुपर्‍यो। | I'm calling to *cancel my booking*. | मैले booking रद्द गर्न phone गरेको। | I'm sick, so I must stay at home. | म बिरामी छु, त्यसैले घरमै बस्नुपर्‍यो। | They cancelled the bus. | उनीहरूले bus रद्द गरे।
+ask about the price=मूल्य सोध्नु | Many people call to ask about the price. | धेरै मान्छे मूल्य सोध्न phone गर्छन्। | I'm calling to *ask about the price*. | मैले मूल्य सोध्न phone गरेको। | Many people call to order food. | धेरै मान्छे खाना मगाउन phone गर्छन्। | The price is higher on weekends. | बिदाका दिन मूल्य बढी हुन्छ।
+leave a message=खबर छोड्नु | You can leave a message with me. | तपाईं मलाई खबर छोड्न सक्नुहुन्छ। | I'm calling to *leave a message* for the doctor. | मैले doctor लाई खबर छोड्न phone गरेको। | You can leave the papers with me. | तपाईं मलाई कागज छोड्न सक्नुहुन्छ। | Nobody answered, so I left a message. | कसैले उठाएन, त्यसैले खबर छोडेँ।
+find out the result=नतिजा बुझ्नु | We will find out the result on Friday. | शुक्रबार नतिजा थाहा हुन्छ। | I'm calling to *find out the result*. | मैले नतिजा बुझ्न phone गरेको। | We will know the new date on Friday. | शुक्रबार नयाँ मिति थाहा हुन्छ। | The result is good news. | नतिजा खुसीको खबर छ।
+q: Doctor लाई बिहीबार देखाउने कुरा थियो, त्यो दिन काम पर्‍यो, अर्को दिन चाहियो।|I'm calling to change the date.|I'm calling to ask about the price.|I'm calling to find out the result.
+q: हिजो रगत जाँच गराउनुभयो, के निस्क्यो थाहा छैन।|I'm calling to find out the result.|I'm calling to cancel my booking.|I'm calling to make an appointment.
+d: Good morning, City Clinic. | नमस्ते, City Clinic।
+d: Hello. I'm calling to make an appointment. | नमस्ते। मैले appointment लिन phone गरेको।
+d: Sure. What's your name, please? | हुन्छ। तपाईंको नाम?
+d: Hari Thapa. T-H-A-P-A. | हरि थापा। T-H-A-P-A।
+d: Is Tuesday at three okay for you? | मङ्गलबार तीन बजे मिल्छ?
+d: Yes, that's perfect. Thank you. | मिल्छ, ठीक छ। धन्यवाद।
+
+# सामान फर्काउँदा
+p: I'd like to + क्रिया
+e: I'd like to भनेको I would like to को छोटो रूप हो। पसलमा नरिसाई आफ्नो कुरा भन्न यही चलाउने।
+return this shirt=यो shirt फर्काउनु | Can I return this shirt tomorrow? | म यो shirt भोलि फर्काउन सक्छु? | I'd like to *return this shirt*. | म यो shirt फर्काउन चाहन्छु। | Can I pay for this shirt tomorrow? | म यो shirt को पैसा भोलि तिर्न सक्छु? | He returned the shirt the next day. | उसले भोलिपल्ट shirt फर्कायो।
+get my money back=पैसा फिर्ता लिनु | Can I get my money back? | मेरो पैसा फिर्ता पाइन्छ? | I'd like to *get my money back*. | म पैसा फिर्ता लिन चाहन्छु। | Can I get my bag back? | मेरो झोला फिर्ता पाइन्छ? | They gave me my money back. | उनीहरूले मेरो पैसा फिर्ता दिए।
+try a bigger size=ठूलो size लगाएर हेर्नु | This is tight, so try a bigger size. | यो कसिलो छ, ठूलो size लगाएर हेर्नुहोस्। | I'd like to *try a bigger size*. | म ठूलो size लगाएर हेर्न चाहन्छु। | This is dark, so try a lighter colour. | यो गाढा छ, हल्का रङ लगाएर हेर्नुहोस्। | Do you have this in a bigger size? | यही ठूलो size मा छ?
+speak to the manager=manager सँग कुरा गर्नु | You can speak to the manager over there. | त्यहाँ manager सँग कुरा गर्न सक्नुहुन्छ। | I'd like to *speak to the manager*. | म manager सँग कुरा गर्न चाहन्छु। | You can wait for the manager over there. | त्यहाँ manager लाई पर्खन सक्नुहुन्छ। | The manager was very helpful. | manager ले राम्रो सहयोग गर्नुभयो।
+show you the receipt=तपाईंलाई रसिद देखाउनु | One second, I will show you the receipt. | एकछिन है, म रसिद देखाउँछु। | I'd like to *show you the receipt*. | म तपाईंलाई रसिद देखाउन चाहन्छु। | One second, I will show you the hole. | एकछिन है, म प्वाल देखाउँछु। | I still have the receipt. | रसिद मसँग अझै छ।
+take something else=अरू नै केही लिनु | If it's broken, take something else. | बिग्रेको छ भने अरू नै केही लिनुहोस्। | I'd like to *take something else*. | म अरू नै केही लिन चाहन्छु। | If it's broken, bring it back. | बिग्रेको छ भने फिर्ता ल्याउनुहोस्। | I don't want anything else. | मलाई अरू केही चाहिँदैन।
+q: Shirt राम्रो छ, तर साँघुरो भयो।|I'd like to try a bigger size.|I'd like to speak to the manager.|I'd like to take something else.
+q: जुत्ता एकै दिनमा फाट्यो, अर्को चाहिँदैन, तिरेको रकम मात्र चाहियो।|I'd like to get my money back.|I'd like to try a bigger size.|I'd like to show you the receipt.
+d: Hello. Is there a problem? | नमस्ते। केही समस्या भयो?
+d: Yes. I bought this fan yesterday, but it doesn't work. | हजुर। हिजो यो पङ्खा किनेको, चल्दैन।
+d: I'm sorry about that. Do you have the receipt? | माफ गर्नुहोस्। रसिद छ?
+d: Yes, here it is. | छ, यो हो।
+d: Would you like a new one or your money back? | नयाँ लिनुहुन्छ कि पैसा फिर्ता?
+d: A new one, please. Can we test it here? | नयाँ नै दिनुहोस्। यहीँ चलाएर हेर्न मिल्छ?
+
+# हराएको सामान
+p: I think I + बितेको क्रिया
+e: पक्का नभएको कुरा भन्न सुरुमा I think थप्ने: I think I lost my key. यसपछि बितेको क्रिया आउँछ।
+lose my wallet=पर्स हराउनु | I always lose my wallet at home. | म घरमै पर्स हराइरहन्छु। | I think I *lost my wallet*. | मैले पर्स हराएँ जस्तो छ। | I always forget my keys at home. | म साँचो घरमै बिर्सिरहन्छु। | My wallet is black and small. | मेरो पर्स कालो र सानो छ।
+leave my phone in the taxi=phone taxi मा छुटाउनु | Oh no, did I leave my phone in the taxi? | लौ, phone taxi मै छुट्यो कि? | I think I *left my phone in the taxi*. | मैले phone taxi मा छुटाएँ जस्तो छ। | Oh no, did I leave the gas on? | लौ, gas खुल्लै छुट्यो कि? | The taxi driver brought my phone back. | taxi driver ले मेरो phone ल्याइदिनुभयो।
+drop my key=साँचो खसाल्नु | I always drop my key here. | म सधैं यहीँ साँचो खसाल्छु। | I think I *dropped my key* on the road. | मैले साँचो बाटोमा खसालेँ जस्तो छ। | I always park my bike here. | म सधैं यहीँ bike राख्छु। | You dropped something! | तपाईंको केही खस्यो!
+see it on the table=त्यो table मा देख्नु | Did you see it on the table? | तिमीले त्यो table मा देख्यौ? | I think I *saw it on the table*. | मैले त्यो table मा देखेँ जस्तो छ। | Did you put it in the drawer? | तिमीले त्यो घर्रामा राख्यौ? | It was here a minute ago. | एकछिनअघि यहीँ थियो।
+look everywhere=जताततै खोज्नु | Let's look everywhere one more time. | फेरि एक पटक जताततै खोजौं। | I think I *looked everywhere*. | मैले जताततै खोजिसकेँ जस्तो छ। | Let's call the number one more time. | फेरि एक पटक त्यो number मा phone गरौं। | Look under the chair too. | कुर्सीमुनि पनि हेर त।
+find your bag=तपाईंको झोला भेट्नु | We will call you if we find your bag. | तपाईंको झोला भेटिए phone गर्छौं। | I think I *found your bag*. | मैले तपाईंको झोला भेटेँ जस्तो छ। | We will call you if we get any news. | केही खबर आए phone गर्छौं। | Someone found it near the gate. | कसैले त्यो गेटनिर भेट्यो।
+q: घर पुग्नुभयो, गोजीमा phone छैन। अघि गाडीमा चलाउँदै हुनुहुन्थ्यो।|I think I left my phone in the taxi.|I think I dropped my key on the road.|I think I found your bag.
+q: दाजु चस्मा खोज्दै हुनुहुन्छ, तपाईंले अघि कतै देख्नुभएको थियो।|I think I saw it on the table.|I think I looked everywhere.|I think I lost my wallet.
+d: Excuse me, did anyone find a black bag? | सुन्नुहोस् न, कसैले कालो झोला भेट्नुभयो?
+d: When did you lose it? | कहिले हराउनुभयो?
+d: This morning, on bus number nine. | आज बिहान, नौ number को bus मा।
+d: What was in the bag? | झोलामा के थियो?
+d: My books, a water bottle and some papers. | किताब, पानीको bottle र केही कागज।
+d: I think I saw it. Come with me. | मैले देखेँ जस्तो छ। मसँग आउनुहोस्।
+
+# आपतकालमा
+p: We must + क्रिया now
+e: ढिलो गर्न नमिल्ने कुरा We must … now! भनेर छोटो र ठूलो स्वरमा भन्ने। मद्दत बोलाउन Help! मात्र भने पनि पुग्छ।
+call an ambulance=ambulance बोलाउनु | Quick, call an ambulance! | छिटो, ambulance बोलाउनुहोस्! | We must *call an ambulance* now! | हामीले अहिले नै ambulance बोलाउनुपर्छ! | Quick, call the police! | छिटो, पुलिस बोलाउनुहोस्! | The ambulance came in ten minutes. | ambulance दस मिनेटमा आयो।
+leave the building=building बाट निस्कनु | Please leave the building and don't run. | building बाट निस्कनुहोस्, नदौडनुहोस्। | We must *leave the building* now! | हामी अहिले नै building बाट निस्कनुपर्छ! | Please close the doors and don't run. | ढोका बन्द गर्नुहोस्, नदौडनुहोस्। | Don't use the lift in a fire. | आगो लागेको बेला lift नचढ्नुहोस्।
+stop the car=गाडी रोक्नु | There's smoke, stop the car! | धुवाँ आयो, गाडी रोक्नुहोस्! | We must *stop the car* now! | हामीले अहिले नै गाडी रोक्नुपर्छ! | There's smoke, open the windows! | धुवाँ आयो, झ्याल खोल्नुहोस्! | The car hit a tree. | गाडी रुखमा ठोक्कियो।
+get out of the water=पानीबाट निस्कनु | Get out of the water, it's not safe! | पानीबाट निस्क, यहाँ डर छ! | We must *get out of the water* now! | हामी अहिले नै पानीबाट निस्कनुपर्छ! | Move away from the road, it's not safe! | सडकबाट पर सर, यहाँ डर छ! | He can't swim! | उसलाई पौडी आउँदैन!
+take her to hospital=उनलाई अस्पताल लैजानु | Her husband will take her to hospital. | उनको श्रीमानले उनलाई अस्पताल लैजानुहुन्छ। | We must *take her to hospital* now! | हामीले उनलाई अहिले नै अस्पताल लैजानुपर्छ! | Her husband will stay with her. | उनको श्रीमान उनीसँगै बस्नुहुन्छ। | She fell and can't move her arm. | उनी लडिन्, हात चलाउन सक्दिनन्।
+tell everyone=सबैलाई भन्नु | Run and tell everyone to come out. | दौडेर गएर सबैलाई बाहिर निस्क भन। | We must *tell everyone* now! | हामीले अहिले नै सबैलाई भन्नुपर्छ! | Run and ask someone to help us. | दौडेर गएर कसैलाई सघाउन भन। | Everyone is safe now. | अब सबै सुरक्षित छन्।
+q: बाटोमा एक जना बेहोस भएर लड्यो।|Quick, call an ambulance!|There's smoke, stop the car!|Get out of the water, it's not safe!
+q: तेस्रो तलामा आगो लाग्यो, alarm बज्यो।|We must leave the building now!|We must take her to hospital now!|We must stop the car now!
+d: Emergency service. What happened? | आपतकालीन सेवा। के भयो?
+d: There was an accident. A man is hurt. | दुर्घटना भयो। एक जनालाई चोट लाग्यो।
+d: Where are you? | तपाईं कहाँ हुनुहुन्छ?
+d: On the main road, near the big bridge. | मूल सडकमा, ठूलो पुलनिर।
+d: Is he awake? Is he talking? | उहाँ होसमा हुनुहुन्छ? बोल्दै हुनुहुन्छ?
+d: Yes, but his leg is bleeding. Please come fast. | हुनुहुन्छ, तर खुट्टाबाट रगत बगिरहेको छ। छिटो आउनुहोस्।
+
+# Internet र phone बिग्रिँदा
+p: Have you tried + क्रिया-ing?
+e: "यसो गरेर हेर्‍यौ?" भनेर उपाय दिन Have you tried पछि ing भएको क्रिया राख्ने। चले It works! नचले It still doesn't work. भन्ने।
+restart the phone=phone बन्द गरेर फेरि खोल्नु | First, restart the phone and wait. | पहिले phone बन्द गरेर खोल, अनि पर्ख। | Have you tried *restarting the phone*? | phone बन्द गरेर खोलेर हेर्‍यौ? | First, close the app and wait. | पहिले app बन्द गर, अनि पर्ख। | It works after I restart it. | बन्द गरेर खोलेपछि चल्छ।
+change the password=password फेर्नु | You should change the password every year. | हरेक वर्ष password फेर्नुपर्छ। | Have you tried *changing the password*? | password फेरेर हेर्‍यौ? | You should clean the screen every week. | हरेक हप्ता screen सफा गर्नुपर्छ। | I forgot my password again. | मैले फेरि password बिर्सेँ।
+update the app=app update गर्नु | It takes two minutes to update the app. | app update गर्न दुई मिनेट लाग्छ। | Have you tried *updating the app*? | app update गरेर हेर्‍यौ? | It takes two minutes to send the photo. | photo पठाउन दुई मिनेट लाग्छ। | The old app doesn't open any more. | पुरानो app अब खुल्दैन।
+delete some photos=केही photo मेटाउनु | The phone is full, so delete some photos. | phone भरियो, त्यसैले केही photo मेट। | Have you tried *deleting some photos*? | केही photo मेटाएर हेर्‍यौ? | The phone is hot, so turn it off. | phone तात्यो, त्यसैले बन्द गर। | I deleted your message by mistake. | मैले गल्तीले तिम्रो message मेटेँ।
+use another charger=अर्को charger लगाउनु | You can use another charger, this one is bad. | अर्को charger लगाऊ, यो बिग्रेको छ। | Have you tried *using another charger*? | अर्को charger लगाएर हेर्‍यौ? | You can use my phone, this one is slow. | मेरो phone चलाऊ, यो ढिलो छ। | Take the phone out of the water! | phone पानीबाट निकाल!
+call the company=company मा phone गर्नु | If the internet stops, call the company. | internet बन्द भए company मा phone गर। | Have you tried *calling the company*? | company मा phone गरेर हेर्‍यौ? | If the light turns red, wait a little. | बत्ती रातो भए एकछिन पर्ख। | The company will send someone today. | company ले आजै मान्छे पठाउँछ।
+q: साथीको phone ले photo खिच्न मान्दैन, ठाउँ भरियो भन्छ।|Have you tried deleting some photos?|Have you tried using another charger?|Have you tried changing the password?
+q: दुई दिनदेखि घरको internet छैन, router ठीकै छ।|Have you tried calling the company?|Have you tried deleting some photos?|Have you tried updating the app?
+d: My phone is so slow today. | आज मेरो phone साह्रै ढिलो छ।
+d: Have you tried restarting it? | बन्द गरेर खोलेर हेर्‍यौ?
+d: Yes, two times. It doesn't help. | हेरेँ, दुई पटक। केही भएन।
+d: Is the wifi working on your laptop? | तिम्रो laptop मा wifi चल्दैछ?
+d: No, it isn't. So it's the wifi! | चलेको छैन। wifi पो रहेछ!
+d: Turn it off and wait for one minute. | बन्द गरेर एक मिनेट पर्ख।
+
+# Online किनमेल
+p: It's easy to + क्रिया
+e: सजिलो काम भन्न It's easy to …, गाह्रो भन्न It's hard to … भन्ने। दुवैमा to पछि सादा क्रिया आउँछ।
+search for shoes=जुत्ता खोज्नु | I search for shoes on my phone. | म phone मा जुत्ता खोज्छु। | It's easy to *search for shoes* here. | यहाँ जुत्ता खोज्न सजिलो छ। | I play games on my phone. | म phone मा game खेल्छु। | I searched for an hour and found nothing. | एक घण्टा खोजेँ, केही भेटिनँ।
+add it to the cart=cart मा हाल्नु | If you like it, add it to the cart. | मन पर्‍यो भने cart मा हाल। | It's easy to *add it to the cart*. | cart मा हाल्न सजिलो छ। | If you like it, tell your friends. | मन पर्‍यो भने साथीहरूलाई भन। | There are three things in my cart. | मेरो cart मा तीनवटा सामान छन्।
+type my address=ठेगाना लेख्नु | I have to type my address every time. | हरेक पटक ठेगाना लेख्नुपर्छ। | It's easy to *type my address*. | ठेगाना लेख्न सजिलो छ। | I have to choose the size every time. | हरेक पटक size छान्नुपर्छ। | My address was wrong, so it came late. | ठेगाना गलत थियो, त्यसैले ढिलो आयो।
+pay online=online पैसा तिर्नु | You can pay online or in cash. | online वा नगद, जसरी पनि तिर्न मिल्छ। | It's easy to *pay online*. | online पैसा तिर्न सजिलो छ। | You can order by phone or online. | phone बाट वा online, जसरी पनि मगाउन मिल्छ। | Never share your PIN with anyone. | आफ्नो PIN कहिल्यै कसैलाई नभन्नुहोस्।
+track my order=सामान कहाँ पुग्यो हेर्नु | I track my order on the app. | सामान कहाँ पुग्यो, म app मा हेर्छु। | It's easy to *track my order*. | सामान कहाँ पुग्यो हेर्न सजिलो छ। | I read the reviews on the app. | अरूले के भनेका छन्, म app मा पढ्छु। | My order will arrive tomorrow. | मेरो सामान भोलि आइपुग्छ।
+send it back=फिर्ता पठाउनु | It's the wrong colour, I'll send it back. | रङ मिलेन, म फिर्ता पठाउँछु। | It's easy to *send it back*. | फिर्ता पठाउन सजिलो छ। | It's the right size, I'll keep it. | size मिल्यो, म राख्छु। | I sent it back two weeks ago. | मैले दुई हप्ताअघि फिर्ता पठाएँ।
+q: आमा सोध्नुहुन्छ: मगाएको सामान कहाँ पुग्यो, कसरी थाहा हुन्छ?|I track my order on the app.|I search for shoes on my phone.|You can pay online or in cash.
+q: सामान आयो, तर मगाएकोभन्दा अर्कै देखिन्छ।|It's the wrong colour, I'll send it back.|I have to type my address every time.|If you like it, add it to the cart.
+d: Hello, I have a parcel for you. | नमस्ते, तपाईंको सामान आएको छ।
+d: Oh, that was fast! Which gate are you at? | ओहो, कति छिटो! कुन गेटमा हुनुहुन्छ?
+d: I'm at the front gate. | म अगाडिको गेटमा छु।
+d: Okay, I'm coming down. Can I pay in cash? | हुन्छ, म ओर्लिँदैछु। नगद दिए हुन्छ?
+d: Yes. It's nine hundred rupees. | हुन्छ। नौ सय रुपैयाँ भयो।
+d: Here you are. Can I open it first? | लिनुहोस्। पहिले खोलेर हेर्न मिल्छ?

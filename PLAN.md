@@ -2,13 +2,6 @@
 
 हरेक दिन माथिबाट एउटा पाठ बनाउने: नेपाली `content/daily.txt` को अन्त्यमा, हिन्दी `content/hi/daily.txt` को अन्त्यमा, English टिपोट `content/en/daily.txt` को अन्त्यमा। बनेपछि त्यो line यहाँबाट हटाएर तल "भइसकेको" मा राख्ने।
 
-- [ ] हेरचाहको काम (help him walk, give the medicine, change the bed, call the nurse, prepare the food, talk kindly)
-- [ ] Phone मा appointment लिँदा (make an appointment, change the date, cancel the booking, spell my name, leave a message, call again)
-- [ ] सामान फर्काउँदा (return this shirt, show the receipt, change the size, get my money back, speak to the manager, wait in line)
-- [ ] हराएको सामान (lose my phone, look everywhere, call my number, go to the police, find my wallet, remember the place)
-- [ ] आपतकालमा (call an ambulance, break the glass, leave the building, stop the bleeding, stay calm, help the others)
-- [ ] Internet र phone बिग्रिँदा (restart the phone, check the wifi, change the password, update the app, call the company, wait for an hour)
-- [ ] Online किनमेल (search for shoes, add it to the cart, type my address, pay online, track the order, open the box)
 - [ ] गाउँ र खेतको काम (plant rice, water the field, feed the cows, cut the grass, carry firewood, sell the milk)
 - [ ] साथीलाई सम्झाउँदा (listen to me, take a deep breath, try again, talk about it, get some sleep, call me anytime)
 - [ ] विदेश जाने तयारी (apply for a visa, get a passport, pack my bags, learn the language, book the ticket, say goodbye to everyone)
@@ -57,3 +50,10 @@
 - 2026-12-30: Construction site मा (climb the ladder, carry the bricks, mix the cement, cut the wood, work up high, measure the wall)
 - 2026-12-30: Factory मा (start the machine, pack one box, check the quality, load the truck, change the shift, fix this problem)
 - 2026-12-30: पसलमा काम गर्दा (count the money, fill the shelves, serve a customer, give a discount, write the prices, close the shop)
+- 2026-12-30: हेरचाहको काम (sit up, walk to the bathroom, eat your soup, put on your socks, call your son, comb your hair)
+- 2026-12-30: Phone मा appointment लिँदा (make an appointment, change the date, cancel my booking, ask about the price, leave a message, find out the result)
+- 2026-12-30: सामान फर्काउँदा (return this shirt, get my money back, try a bigger size, speak to the manager, show you the receipt, take something else)
+- 2026-12-30: हराएको सामान (lose my wallet, leave my phone in the taxi, drop my key, see it on the table, look everywhere, find your bag)
+- 2026-12-30: आपतकालमा (call an ambulance, leave the building, stop the car, get out of the water, take her to hospital, tell everyone)
+- 2026-12-30: Internet र phone बिग्रिँदा (restart the phone, change the password, update the app, delete some photos, use another charger, call the company)
+- 2026-12-30: Online किनमेल (search for shoes, add it to the cart, type my address, pay online, track my order, send it back)

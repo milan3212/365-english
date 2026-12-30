@@ -335,3 +335,45 @@ p: Main … raha tha
 e: "Main … raha tha" means "I was …ing": main paise gin raha tha, I was counting money. A woman says "rahi thi".
 q: The owner asks why you didn't answer at nine. You had the lock in your hand.
 q: A customer wants milk for less money, but the rules don't allow it.
+
+# Care work
+p: Main aapki … ne mein madad karta hoon
+e: "Main aapki … ne mein madad karta hoon" means "let me help you …". Use "aap" with older people. A woman says "karti hoon".
+q: The old man is lying in bed and breakfast is ready.
+q: Her hands shake and she can't hold the spoon.
+
+# Making an appointment by phone
+p: Maine … ne ke liye phone kiya hai
+e: "Ke liye" means "for" or "in order to". "Maine … ne ke liye phone kiya hai" means "I'm calling to …".
+q: You can't see the doctor on Thursday any more, but another day is fine.
+q: You had a blood test and want to know what it says.
+
+# Returning something
+p: Main … na chaahta hoon
+e: "Main … na chaahta hoon" means "I'd like to …" and is polite enough for any shop. A woman says "chaahti hoon".
+q: You like the shirt, but it is too small for you.
+q: The shoes broke in one day. You don't want another pair, only what you paid.
+
+# Something is lost
+p: Shaayad maine …
+e: "Shaayad" means "maybe" and starts the sentence: shaayad maine phone taxi mein chhod diya, I think I left my phone in the taxi.
+q: At home your phone is gone. You last used it on the way, in the car you paid for.
+q: Your brother is looking for his glasses. You noticed them somewhere earlier.
+
+# In an emergency
+p: Humein abhi … na hoga
+e: "Humein abhi … na hoga" means "we must … now". To call for help, shout "Bachaao!" (Save me!) or "Madad!" (Help!).
+q: A man falls on the street and does not wake up.
+q: There is a fire upstairs and the alarm is ringing.
+
+# Phone and internet problems
+p: Kya tumne … kar dekha?
+e: "Kya tumne … kar dekha?" means "have you tried …ing?" "Dekha" (saw) after another verb means trying it out: band karke dekha? did you try turning it off?
+q: Your friend's phone says there is no space left.
+q: There is no internet at your friend's home for two days, but the box looks fine.
+
+# Online shopping
+p: … na aasaan hai
+e: "Aasaan" means "easy" and "mushkil" means "hard". Put the verb ending in -na first: online khareedna aasaan hai, it's easy to buy online.
+q: Your mother asks how you know where your parcel is now.
+q: The parcel comes, but it does not look like what you ordered.
