@@ -119,3 +119,9 @@ p: Aap kahaan … hain?
 e: "Kahaan" means "where" and "kahaan se" means "from where". The question word stands just before the verb, not at the start.
 q: You don't know which country your new friend is from.
 q: Someone asks what work you do.
+
+# At the barber
+p: Kya main … oon?
+e: "Kya main … oon?" asks "should I …?" and is the same for a man and a woman: karna (to do), kya main karoon? After -aa it is written -un: banaana, kya main banaaun? "Kaatna" means "to cut", "katvaana" means "to have it cut by someone".
+q: The barber asks how to cut your hair. You like it short.
+q: Your hair has grown long. Ask a friend for advice.

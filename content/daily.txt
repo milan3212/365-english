@@ -357,3 +357,21 @@ d: Nice to meet you too. Where are you from? | मलाई पनि। तप�
 d: I'm from Nepal, but I live here now. | म नेपालबाट हुँ, तर अहिले यहीँ बस्छु।
 d: What do you do? | तपाईं के काम गर्नुहुन्छ?
 d: I work in a hotel, and I'm learning English. | म hotel मा काम गर्छु, अनि English सिक्दैछु।
+
+# कपाल काट्न जाँदा
+p: Should I + क्रिया?
+e: "म यसो गरूँ?" भनेर सल्लाह माग्न Should I … ? भन्ने। कपाल अरूले काटिदिने हो भने I cut my hair होइन, I get a haircut भन्ने।
+get a haircut=कपाल कटाउनु | I get a haircut every month. | म हरेक महिना कपाल कटाउँछु। | Should I *get a haircut*? | म कपाल कटाऊँ? | I get a haircut every two months. | म दुई महिनामा एक पटक कपाल कटाउँछु। | My son needs a haircut. | मेरो छोराको कपाल कटाउनुपर्ने भयो।
+wait for my turn=आफ्नो पालो पर्खनु | I sit and wait for my turn. | म बसेर आफ्नो पालो पर्खन्छु। | Should I *wait for my turn* here? | म आफ्नो पालो यहीँ पर्खूँ? | I sit and wait for my friend. | म बसेर साथीलाई पर्खन्छु। | Please wait for your turn. | आफ्नो पालो पर्खनुहोस् न।
+cut it short=छोटो काट्नु | Please cut it short. | छोटो काटिदिनुहोस् न। | Should I *cut it short*? | छोटो काटिदिऊँ? | Please keep it long. | लामै राखिदिनुहोस् न। | Don't cut it too short. | धेरै छोटो नकाट्नुहोस् है।
+wash my hair=कपाल धुनु | I wash my hair on Saturdays. | म शनिबार कपाल धुन्छु। | Should I *wash my hair* first? | म पहिले कपाल धोऊँ? | I wash my clothes on Saturdays. | म शनिबार लुगा धुन्छु। | Can you wash my hair too? | मेरो कपाल पनि धोइदिन सक्नुहुन्छ?
+shave my beard=दाह्री काट्नु | I want to shave my beard. | म दाह्री काट्न चाहन्छु। | Should I *shave my beard*? | म दाह्री काटूँ? | I want to trim my beard. | म दाह्री छोटो पार्न चाहन्छु। | I shave every morning. | म हरेक बिहान दाह्री काट्छु।
+pay the barber=कपाल काट्नेलाई पैसा दिनु | I pay the barber in cash. | म कपाल काट्नेलाई नगद दिन्छु। | Should I *pay the barber* now? | कपाल काट्नेलाई अहिले पैसा दिऊँ? | I pay the driver in cash. | म driver लाई नगद दिन्छु। | I paid the barber two hundred rupees. | मैले कपाल काट्नेलाई दुई सय रुपैयाँ दिएँ।
+q: कपाल काट्ने भाइले सोध्यो: कस्तो काटिदिऊँ? तपाईंलाई छोटो कपाल मन पर्छ।|Please cut it short.|I pay the barber in cash.|I wash my hair on Saturdays.
+q: तपाईंको कपाल लामो भयो। के गर्ने, साथीसँग सल्लाह माग्ने।|Should I get a haircut?|Should I pay the barber now?|Should I wait for my turn here?
+d: It's your turn now. Please sit here. | अब तपाईंको पालो आयो। यहाँ बस्नुहोस्।
+d: Thank you. I'd like a haircut, please. | धन्यवाद। कपाल काटिदिनुहोस् न।
+d: Sure. How would you like it? | हुन्छ। कस्तो काटिदिऊँ?
+d: Short on the sides and longer on top, please. | छेउतिर छोटो, माथि अलि लामो राखिदिनुहोस्।
+d: Okay. Should I trim your beard too? | हुन्छ। दाह्री पनि छोटो पारिदिऊँ?
+d: No, just the haircut. How much is it? | पर्दैन, कपाल मात्र। कति पैसा भयो?

@@ -2,7 +2,6 @@
 
 हरेक दिन माथिबाट एउटा पाठ बनाउने: नेपाली `content/daily.txt` को अन्त्यमा, हिन्दी `content/hi/daily.txt` को अन्त्यमा, English टिपोट `content/en/daily.txt` को अन्त्यमा। बनेपछि त्यो line यहाँबाट हटाएर तल "भइसकेको" मा राख्ने।
 
-- [ ] कपाल काट्न जाँदा (at the barber: have a haircut, wait for my turn, cut it short, wash my hair, shave my beard, pay the barber)
 - [ ] Bank मा (open an account, fill in the form, show my ID, stand in line, use the ATM, check my balance)
 - [ ] Doctor कहाँ (see the doctor, tell my problem, take my temperature, do a blood test, get the medicine, come back next week)
 - [ ] औषधि पसलमा (ask for medicine, show the prescription, take it after food, twice a day, keep it away from children, read the label)
@@ -56,3 +55,5 @@
 ## भइसकेको
 
 सुरुका 20 पाठ (सूचीअघि नै बनेका): बिहान उठ्दा → नयाँ मान्छेसँग चिनजान।
+
+- 2026-12-30: कपाल काट्न जाँदा (at the barber: get a haircut, wait for my turn, cut it short, wash my hair, shave my beard, pay the barber)
