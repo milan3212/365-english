@@ -530,7 +530,7 @@ get a spoon=चम्चा लिनु | You can get a spoon over there. | च
 have it less spicy=कम पिरो खानु | My son has to have it less spicy. | मेरो छोरालाई कम पिरो चाहिन्छ। | Could I *have it less spicy*, please? | अलि कम पिरो बनाइदिनुहुन्छ? | My son has to have it less sweet. | मेरो छोरालाई कम गुलियो चाहिन्छ। | This is too spicy for me. | यो मलाई साह्रै पिरो भयो।
 take this home=यो घर लैजानु | I'm full, so I will take this home. | म अघाएँ, त्यसैले यो घर लैजान्छु। | Could I *take this home*, please? | म यो घर लैजान सक्छु? | I'm late, so I will take a taxi home. | म ढिलो भएँ, त्यसैले taxi मा घर जान्छु। | They put it in a box to take home. | उनीहरूले घर लैजान box मा राखिदिए।
 q: खाना धेरै बच्यो, फाल्न मन लागेन।|Could I take this home, please?|Could I see the menu, please?|Could I book a table for tonight, please?
-q: Waiter ले सोध्यो: खाना पिरो हुन्छ, ठीक छ? तपाईंलाई पिरो पच्दैन।|Could I have it less spicy, please?|Could I get a spoon, please?|Could I change my order, please?
+q: Waiter ले सोध्यो: खाना पिरो हुन्छ, ठीक छ? तपाईंलाई पिरो पच्दैन।|Could I have it less spicy, please?|Could I get a spoon, please?|Could I see the menu, please?
 d: Good evening. A table for how many? | नमस्ते। कति जनाको लागि table?
 d: For two, please. By the window. | दुई जनाको लागि। झ्यालको छेउमा।
 d: Here is the menu. What would you like to drink? | यो menu। पिउन के ल्याऊँ?
@@ -746,7 +746,7 @@ save some money=केही पैसा बचाउनु | I save some money
 call everyone=सबैलाई phone गर्नु | I will call everyone tonight. | म आज राति सबैलाई phone गर्छु। | How about *calling everyone* now? | अहिले सबैलाई phone गरे कस्तो होला? | I will text everyone tonight. | म आज राति सबैलाई message गर्छु। | Everyone said yes. | सबैले हुन्छ भने।
 start early=चाँडै हिँड्नु | We must start early tomorrow. | भोलि हामी चाँडै हिँड्नुपर्छ। | How about *starting early*? | चाँडै हिँडे कस्तो होला? | We must come back early tomorrow. | भोलि हामी चाँडै फर्कनुपर्छ। | If we start early, we'll get there by noon. | चाँडै हिँडे दिउँसोसम्म पुगिन्छ।
 q: साथी यो हप्ता व्यस्त छ, बिदाको दिन मात्र खाली छ।|How about meeting on Sunday?|How about calling everyone now?|How about saving some money first?
-q: बाटो लामो छ, जाम हुनुअघि नै निस्कनुपर्ला।|How about starting early?|How about going to the lake?|How about changing the time?
+q: बाटो लामो छ, जाम हुनुअघि नै निस्कनुपर्ला।|How about starting early?|How about saving some money first?|How about calling everyone now?
 d: Are you free this weekend? | यो हप्ताको अन्त्यमा खाली छौ?
 d: I'm free on Sunday. Why? | आइतबार खाली छु। किन?
 d: How about going to the lake? | ताल जाऔं कि?
@@ -1013,7 +1013,7 @@ sit up=उठेर बस्नु | He can sit up without help now. | उह�
 walk to the bathroom=bathroom सम्म हिँड्नु | She can't walk to the bathroom alone. | उहाँ एक्लै bathroom सम्म हिँड्न सक्नुहुन्न। | Let me help you *walk to the bathroom*. | म तपाईंलाई bathroom सम्म हिँड्न सघाउँछु है। | She can't go down the stairs alone. | उहाँ एक्लै भर्‍याङ झर्न सक्नुहुन्न। | Take my arm, please. | मेरो पाखुरा समात्नुहोस् है।
 eat your soup=आफ्नो soup खानु | Please eat your soup while it's hot. | तातै छँदा soup खानुहोस् न। | Let me help you *eat your soup*. | म तपाईंलाई soup खान सघाउँछु है। | Please drink your tea while it's hot. | तातै छँदा चिया पिउनुहोस् न। | You ate very little today. | आज तपाईंले साह्रै थोरै खानुभयो।
 put on your socks=मोजा लगाउनु | It's cold, put on your socks. | जाडो छ, मोजा लगाउनुहोस्। | Let me help you *put on your socks*. | म तपाईंलाई मोजा लगाउन सघाउँछु है। | It's cold, put on your cap. | जाडो छ, टोपी लगाउनुहोस्। | Are these socks too tight? | यो मोजा कसिलो भयो?
-call your son=तपाईंको छोरालाई phone गर्नु | You can call your son after lunch. | खाना खाएपछि छोरालाई phone गर्न सक्नुहुन्छ। | Let me help you *call your son*. | म तपाईंलाई छोरालाई phone गर्न सघाउँछु है। | You can sleep a little after lunch. | खाना खाएपछि एकछिन सुत्न सक्नुहुन्छ। | Your son is coming on Sunday. | तपाईंको छोरा आइतबार आउँदै हुनुहुन्छ।
+call your son=तपाईंको छोरालाई phone गर्नु | You can call your son after lunch. | खाना खाएपछि छोरालाई phone गर्न सक्नुहुन्छ। | Let me help you *call your son*. | छोरालाई phone गर्न म सघाउँछु है। | You can sleep a little after lunch. | खाना खाएपछि एकछिन सुत्न सक्नुहुन्छ। | Your son is coming on Sunday. | तपाईंको छोरा आइतबार आउँदै हुनुहुन्छ।
 comb your hair=कपाल कोर्नु | Sit here and comb your hair. | यहाँ बसेर कपाल कोर्नुहोस्। | Let me help you *comb your hair*. | म तपाईंलाई कपाल कोर्न सघाउँछु है। | Sit here and drink your juice. | यहाँ बसेर juice पिउनुहोस्। | You look very nice today. | आज तपाईं साह्रै राम्रो देखिनुभएको छ।
 q: हजुरबुबालाई ओछ्यानबाट उठाएर खाजा दिनु छ।|Let me help you sit up.|Let me help you comb your hair.|Let me help you call your son.
 q: हजुरआमाको हात काँप्छ, चम्चा समात्न गाह्रो छ।|Let me help you eat your soup.|Let me help you walk to the bathroom.|Let me help you put on your socks.
