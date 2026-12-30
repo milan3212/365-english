@@ -209,3 +209,45 @@ p: Main … ne ki koshish kar raha hoon
 e: "Koshish" means "try". "Main … ne ki koshish kar raha hoon" means "I'm trying to …". A woman says "kar rahi hoon".
 q: A friend asks why you get up so early these days.
 q: The bar at the gym is too heavy. Tell the trainer.
+
+# Party and birthday
+p: Kya tum … ne waale ho?
+e: "… ne waale ho" means "going to do" soon: karna (to do), kya tum karne waale ho? A woman is asked "waali ho".
+q: You are both going to a birthday. Ask if your friend will take something for her.
+q: A guest asks if others can come along. You are happy with that.
+
+# Festivals
+p: Hum aam taur par … hain
+e: "Aam taur par" means "usually". It comes after "hum" (we), and the verb goes to the end: hum aam taur par ghar jaate hain.
+q: A visitor asks why the city is so empty at festival time.
+q: A friend wants to go out tomorrow, but you must see your uncles and aunts.
+
+# At a wedding
+p: Mujhse … ne ka intezaar nahin hota
+e: "Mujhse … ne ka intezaar nahin hota" means "I can't wait to …". It is a happy sentence, not an angry one.
+q: The wedding kitchen smells wonderful and you are hungry.
+q: At the door someone asks why you came. The couple are your friends.
+
+# Saying sorry
+p: Maaf karna, main … gaya
+e: "Maaf karna" means "sorry" to a friend. To an elder or a stranger say "maaf keejiye". Then say what happened: main bhool gaya, I forgot. A woman says "gayi".
+q: You are drinking tea at a friend's house and drop what you are holding.
+q: Yesterday you were angry and loud. Today you want to make peace.
+
+# Asking for help
+p: Kya tum … sakte ho?
+e: "Kya tum … sakte ho?" is a friendly "can you …?" To a stranger use "aap … sakte hain". To a woman say "sakti".
+q: A friend told you the steps too fast and you didn't understand.
+q: Both your hands are full and the door is closing.
+
+# Opinions and likes
+p: Mujhe … na bahut pasand hai
+e: "Mujhe … pasand hai" means "I like …". Put the verb ending in -na before it, and "bahut" for "really": mujhe khaana banaana bahut pasand hai.
+q: A friend asks: train or plane? You don't have much money.
+q: Someone asks what kind of place you like. You don't enjoy crowds.
+
+# Making plans
+p: … na kaisa rahega?
+e: "Kaisa rahega?" means "how would it be?" Put the verb ending in -na before it: ravivaar ko milna kaisa rahega? how about meeting on Sunday?
+q: Your friend is busy all week and free only at the weekend.
+q: The way is long, and later there will be a lot of traffic.

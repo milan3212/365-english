@@ -2,13 +2,6 @@
 
 हरेक दिन माथिबाट एउटा पाठ बनाउने: नेपाली `content/daily.txt` को अन्त्यमा, हिन्दी `content/hi/daily.txt` को अन्त्यमा, English टिपोट `content/en/daily.txt` को अन्त्यमा। बनेपछि त्यो line यहाँबाट हटाएर तल "भइसकेको" मा राख्ने।
 
-- [ ] Party र जन्मदिन (invite my friends, bring a gift, cut the cake, sing a song, take photos, go home late)
-- [ ] चाडपर्व (visit my relatives, wear new clothes, cook special food, give blessings, clean the house, travel home)
-- [ ] विवाहमा (go to the wedding, meet the family, dance with friends, give a gift, eat a lot, wish them well)
-- [ ] माफी माग्दा (say sorry, forgive me, make a mistake, forget your birthday, come late, fix the problem)
-- [ ] सहयोग माग्दा (ask for help, carry this, show me how, explain again, lend me a pen, find the address)
-- [ ] राय र मन पर्ने कुरा (like this song, prefer tea, hate waiting, love my job, enjoy cooking, agree with you)
-- [ ] योजना बनाउँदा (make a plan, meet on Sunday, change the time, save money, travel next month, call everyone)
 - [ ] हिजोको कुरा (went to the market, saw a friend, bought a shirt, watched a match, cooked fish, slept early)
 - [ ] भोलिको कुरा (start a new job, go to the bank, finish the report, meet my boss, buy a ticket, rest at home)
 - [ ] नयाँ जागिरको पहिलो दिन (meet the manager, learn the work, get my uniform, sign the contract, ask questions, remember names)
@@ -57,3 +50,10 @@
 - 2026-12-30: बच्चासँग घरमा (feed the baby, hold the baby, tell you a story, change the nappy, put him to sleep, pick up the toys)
 - 2026-12-30: मौसमको कुरा (take an umbrella, wear a warm jacket, stay inside, leave before it rains, bring in the clothes, drink a lot of water)
 - 2026-12-30: Gym र खेल (lose some weight, run every morning, play football, win the match, lift this weight, eat less rice)
+- 2026-12-30: Party र जन्मदिन (invite your friends, bring a gift, cut the cake, sing a song, blow out the candles, stay until the end)
+- 2026-12-30: चाडपर्व (go back to the village, visit our relatives, buy new clothes, cook special food, decorate the house, celebrate together)
+- 2026-12-30: विवाहमा (see the bride, dance with everyone, taste the food, meet the family, wear my new dress, wish them well)
+- 2026-12-30: माफी माग्दा (come late, forget your birthday, break your cup, shout at you, take the wrong bag, miss your call)
+- 2026-12-30: सहयोग माग्दा (give me a hand, show me how, explain it again, lend me your pen, come with me, hold the door)
+- 2026-12-30: राय र मन पर्ने कुरा (listen to music, cook for my friends, work with people, travel by train, live in a small town, wake up early)
+- 2026-12-30: योजना बनाउँदा (meet on Sunday, change the time, go to the lake, save some money, call everyone, start early)

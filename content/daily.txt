@@ -627,3 +627,129 @@ d: This is my first week. My legs hurt. | यो मेरो पहिलो �
 d: That's normal. Start slowly. | त्यस्तै हुन्छ। बिस्तारै सुरु गर्नुहोस्।
 d: Thanks. Do you play any sport? | धन्यवाद। केही खेल खेल्नुहुन्छ?
 d: Yes, football. Join us on Saturday. | खेल्छु, football। शनिबार हामीसँग आउनुहोस् न।
+
+# Party र जन्मदिन
+p: Are you going to + क्रिया?
+e: अरूको योजना सोध्न Are you going to … ? भन्ने। बोल्दा छिटो "gonna" जस्तो सुनिन्छ।
+invite your friends=साथीहरूलाई बोलाउनु | You can invite your friends too. | तिमी साथीहरूलाई पनि बोलाउन सक्छौ। | Are you going to *invite your friends*? | साथीहरूलाई बोलाउने? | You can invite your cousins too. | तिमी काकाका छोराछोरीलाई पनि बोलाउन सक्छौ। | I invited ten people. | मैले दस जनालाई बोलाएँ।
+bring a gift=उपहार ल्याउनु | You don't have to bring a gift. | उपहार ल्याउनु पर्दैन। | Are you going to *bring a gift*? | उपहार ल्याउने? | You don't have to bring any food. | खाना ल्याउनु पर्दैन। | She brought me a lovely gift. | उनले मलाई राम्रो उपहार ल्याइन्।
+cut the cake=cake काट्नु | Everyone is here, let's cut the cake. | सबै आइसके, cake काटौं। | Are you going to *cut the cake* now? | अब cake काट्ने? | Everyone is here, let's take a photo. | सबै आइसके, photo खिचौं। | Keep a piece of cake for him. | उसको लागि एक टुक्रा cake राखिदेऊ।
+sing a song=गीत गाउनु | My sister will sing a song. | मेरी बहिनीले गीत गाउँछे। | Are you going to *sing a song*? | गीत गाउने? | My sister will play the guitar. | मेरी बहिनीले guitar बजाउँछे। | We sang happy birthday to her. | हामीले उसको लागि birthday को गीत गायौं।
+blow out the candles=मैनबत्ती निभाउनु | Make a wish and blow out the candles. | मनमा केही माग अनि मैनबत्ती निभाऊ। | Are you going to *blow out the candles*? | मैनबत्ती निभाउने? | Make a wish and open your gift. | मनमा केही माग अनि उपहार खोल। | There are twenty candles on the cake. | cake मा बीसवटा मैनबत्ती छन्।
+stay until the end=अन्त्यसम्म बस्नु | We want to stay until the end. | हामी अन्त्यसम्म बस्न चाहन्छौं। | Are you going to *stay until the end*? | अन्त्यसम्म बस्ने? | We want to dance until midnight. | हामी आधा रातसम्म नाच्न चाहन्छौं। | I left before the end. | म अन्त्य हुनुअघि नै निस्केँ।
+q: साथीको जन्मदिनमा जाँदै हुनुहुन्छ। अर्को साथीले केही लैजान्छ कि, सोध्ने।|Are you going to bring a gift?|Are you going to cut the cake now?|Are you going to stay until the end?
+q: साथीले सोध्यो: एक्लै आऊँ कि अरूलाई पनि ल्याऊँ? तपाईंलाई जति आए पनि हुन्छ।|You can invite your friends too.|You don't have to bring a gift.|We want to stay until the end.
+d: Happy birthday! This is for you. | जन्मदिनको शुभकामना! यो तिम्रो लागि।
+d: Thank you so much! You didn't have to. | धेरै धन्यवाद! किन दुःख गरेको।
+d: It's nothing. How old are you now? | केही होइन। अब कति वर्ष लाग्यौ?
+d: Twenty-five. I feel old! | पच्चीस। बूढो भएँ जस्तो लाग्छ!
+d: No, you are still young. Where is the cake? | होइन, अझै जवानै छौ। cake खोइ?
+d: In the kitchen. Come, let's cut it. | भान्सामा। आऊ, काटौं।
+
+# चाडपर्व
+p: We usually + क्रिया
+e: प्रायः गर्ने कुरा भन्न We usually … भन्ने। always भन्दा अलि कम, sometimes भन्दा धेरै।
+go back to the village=गाउँ फर्किनु | Many people go back to the village in October. | असोजतिर धेरै मान्छे गाउँ फर्किन्छन्। | We usually *go back to the village*. | हामी प्रायः गाउँ फर्किन्छौं। | Many people come back to the city in November. | कात्तिकतिर धेरै मान्छे सहर फर्किन्छन्। | I couldn't go back to the village last year. | गत वर्ष म गाउँ फर्किन पाइनँ।
+visit our relatives=आफन्त भेट्न जानु | We have to visit our relatives tomorrow. | भोलि हामी आफन्त भेट्न जानुपर्छ। | We usually *visit our relatives*. | हामी प्रायः आफन्त भेट्न जान्छौं। | We have to visit our teacher tomorrow. | भोलि हामी teacher लाई भेट्न जानुपर्छ। | Our relatives live far away. | हाम्रा आफन्त टाढा बस्छन्।
+buy new clothes=नयाँ लुगा किन्नु | The children want to buy new clothes. | बच्चाहरू नयाँ लुगा किन्न चाहन्छन्। | We usually *buy new clothes*. | हामी प्रायः नयाँ लुगा किन्छौं। | The children want to buy new shoes. | बच्चाहरू नयाँ जुत्ता किन्न चाहन्छन्। | These new clothes are for my mother. | यो नयाँ लुगा मेरी आमाको लागि हो।
+cook special food=मीठो परिकार पकाउनु | My mother will cook special food today. | आज आमाले मीठो परिकार पकाउनुहुन्छ। | We usually *cook special food*. | हामी प्रायः मीठो परिकार पकाउँछौं। | My mother will make sweets today. | आज आमाले मिठाई बनाउनुहुन्छ। | The whole house smells of special food. | घरभरि मीठो परिकारको बास्ना छ।
+decorate the house=घर सजाउनु | Let's decorate the house with lights. | घर बत्तीले सजाऔं। | We usually *decorate the house*. | हामी प्रायः घर सजाउँछौं। | Let's decorate the door with flowers. | ढोका फूलले सजाऔं। | The children decorated the house. | बच्चाहरूले घर सजाए।
+celebrate together=सँगै मनाउनु | All the neighbours celebrate together. | सबै छिमेकी सँगै मनाउँछन्। | We usually *celebrate together*. | हामी प्रायः सँगै मनाउँछौं। | All the neighbours eat together. | सबै छिमेकी सँगै खान्छन्। | How do you celebrate your new year? | तपाईंहरू नयाँ वर्ष कसरी मनाउनुहुन्छ?
+q: विदेशी साथीले सोध्यो: चाडमा सहर किन खाली हुन्छ?|Many people go back to the village in October.|The children want to buy new clothes.|Let's decorate the house with lights.
+q: भोलि घुम्न जाऔं भन्छ साथी, तर काका-मामाकहाँ जानु छ।|We have to visit our relatives tomorrow.|My mother will cook special food today.|All the neighbours celebrate together.
+d: What is the biggest festival in your country? | तपाईंको देशको सबैभन्दा ठूलो चाड कुन हो?
+d: It is Dashain. We celebrate it for many days. | दसैं हो। धेरै दिनसम्म मनाउँछौं।
+d: What do you do during the festival? | चाडमा के-के गर्नुहुन्छ?
+d: We go home, eat together and meet our relatives. | घर जान्छौं, सँगै खान्छौं, अनि आफन्त भेट्छौं।
+d: That sounds lovely. Do children get gifts? | कति रमाइलो! बच्चाले उपहार पाउँछन्?
+d: Yes, they get money and new clothes. | पाउँछन्, पैसा र नयाँ लुगा।
+
+# विवाहमा
+p: I can't wait to + क्रिया
+e: "कहिले होला भनेर हतार छ" भन्न I can't wait to … भन्ने। "पर्खन सक्दिनँ" भनेको रिस होइन, खुसीले हतार लागेको हो।
+see the bride=दुलही हेर्नु | Everyone came out to see the bride. | सबै दुलही हेर्न बाहिर आए। | I can't wait to *see the bride*. | दुलही हेर्न हतार भइसक्यो। | Everyone came out to see the band. | सबै बाजा हेर्न बाहिर आए। | The bride is wearing red. | दुलहीले रातो लगाएकी छिन्।
+dance with everyone=सबैसँग नाच्नु | My uncle loves to dance with everyone. | मेरो मामालाई सबैसँग नाच्न मन पर्छ। | I can't wait to *dance with everyone*. | सबैसँग नाच्न हतार भइसक्यो। | My uncle loves to joke with everyone. | मेरो मामालाई सबैसँग ठट्टा गर्न मन पर्छ। | I'm shy, I can't dance. | मलाई लाज लाग्छ, म नाच्न सक्दिनँ।
+taste the food=खाना चाख्नु | Come here and taste the food. | यता आएर खाना चाख। | I can't wait to *taste the food*. | खाना चाख्न हतार भइसक्यो। | Come here and taste this sweet. | यता आएर यो मिठाई चाख। | The food tastes great. | खाना साह्रै मीठो छ।
+meet the family=परिवार भेट्नु | Come with me and meet the family. | मसँग आऊ, परिवारसँग भेट। | I can't wait to *meet the family*. | परिवार भेट्न हतार भइसक्यो। | Come with me and meet the groom. | मसँग आऊ, दुलाहासँग भेट। | Both families are very happy. | दुवै परिवार साह्रै खुसी छन्।
+wear my new dress=नयाँ पोशाक लगाउनु | I will wear my new dress on Sunday. | म आइतबार नयाँ पोशाक लगाउँछु। | I can't wait to *wear my new dress*. | नयाँ पोशाक लगाउन हतार भइसक्यो। | I will wear my black shoes on Sunday. | म आइतबार कालो जुत्ता लगाउँछु। | You look beautiful in that dress. | त्यो पोशाकमा तिमी राम्री देखिएकी छौ।
+wish them well=उनीहरूलाई शुभकामना दिनु | We came here to wish them well. | हामी उनीहरूलाई शुभकामना दिन आएका हौं। | I can't wait to *wish them well*. | उनीहरूलाई शुभकामना दिन हतार भइसक्यो। | We came here to help them. | हामी उनीहरूलाई सघाउन आएका हौं। | I wish you a happy life together. | तपाईंहरूको जोडी सधैं खुसी रहोस्।
+q: बिहेमा पुग्नुभयो, भान्साबाट मीठो बास्ना आइरहेको छ, भोक पनि लागेको छ।|I can't wait to taste the food.|I can't wait to see the bride.|I can't wait to wear my new dress.
+q: ढोकामा कसैले सोध्यो: तपाईंहरू यहाँ किन आउनुभएको? दुलाहा-दुलही तपाईंका साथी हुन्।|We came here to wish them well.|I will wear my new dress on Sunday.|My uncle loves to dance with everyone.
+d: Are you from the bride's side or the groom's side? | तपाईं दुलहीतर्फको कि दुलाहातर्फको?
+d: The groom's side. He is my friend. | दुलाहातर्फको। ऊ मेरो साथी हो।
+d: How long have you known him? | उसलाई चिनेको कति भयो?
+d: For ten years. We went to school together. | दस वर्ष भयो। सँगै school पढेका हौं।
+d: Nice. Have you eaten yet? | राम्रो। खाना खानुभयो?
+d: Not yet. Let's go and eat together. | अहँ, खाएको छैन। जाऔं, सँगै खाऔं।
+
+# माफी माग्दा
+p: I'm sorry I + बितेको क्रिया
+e: के कुराको माफी हो, खुलाएर भन्न I'm sorry I … पछि बितेको क्रिया राख्ने: I'm sorry I forgot. जवाफमा That's okay. वा No problem. भन्ने।
+come late=ढिलो आउनु | I don't want to come late again. | म फेरि ढिलो आउन चाहन्नँ। | I'm sorry I *came late*. | माफ गर्नुहोस्, म ढिलो आएँ। | I don't want to miss the bus again. | म फेरि bus छुटाउन चाहन्नँ। | You came late yesterday too. | तिमी हिजो पनि ढिलो आयौ।
+forget your birthday=तिम्रो जन्मदिन बिर्सनु | I will never forget your birthday. | म तिम्रो जन्मदिन कहिल्यै बिर्सन्नँ। | I'm sorry I *forgot your birthday*. | माफ गर, मैले तिम्रो जन्मदिन बिर्सेँ। | I will never forget your help. | म तिम्रो सहयोग कहिल्यै बिर्सन्नँ। | He forgets everything. | ऊ सबै कुरा बिर्सन्छ।
+break your cup=तिम्रो कप फुटाउनु | Be careful, don't break your cup. | ख्याल गर, कप नफुटाऊ है। | I'm sorry I *broke your cup*. | माफ गर, मैले तिम्रो कप फुटाएँ। | Be careful, don't drop your phone. | ख्याल गर, phone नझार है। | The cup fell and broke. | कप झरेर फुट्यो।
+shout at you=तिमीलाई कराउनु | He should not shout at you. | उसले तिमीलाई कराउनु हुँदैन। | I'm sorry I *shouted at you*. | माफ गर, मैले तिमीलाई कराएँ। | He should not laugh at you. | ऊ तिमीलाई देखेर हाँस्नु हुँदैन। | Please don't shout, I can hear you. | नकराऊ न, म सुन्दैछु।
+take the wrong bag=अर्कैको झोला लैजानु | It's easy to take the wrong bag here. | यहाँ अर्कैको झोला लैजान सजिलै हुन्छ। | I'm sorry I *took the wrong bag*. | माफ गर्नुहोस्, मैले अर्कैको झोला लगेछु। | It's easy to take the wrong road here. | यहाँ गलत बाटो लाग्न सजिलै हुन्छ। | This is the wrong size. | यो size मिलेन।
+miss your call=तिम्रो phone उठाउन नपाउनु | I often miss your call at work. | काममा हुँदा प्रायः तिम्रो phone उठाउन पाउँदिनँ। | I'm sorry I *missed your call*. | माफ गर, तिम्रो phone उठाउन पाइनँ। | I often miss lunch at work. | काममा हुँदा प्रायः खाना खान पाउँदिनँ। | I have three missed calls. | मलाई तीनवटा phone आएको रहेछ।
+q: साथीको घरमा चिया पिउँदा हातबाट झर्‍यो, फुट्यो।|I'm sorry I broke your cup.|I'm sorry I missed your call.|I'm sorry I forgot your birthday.
+q: हिजो रिसमा ठूलो स्वरले बोल्नुभयो, आज मिल्न मन छ।|I'm sorry I shouted at you.|I'm sorry I came late.|I'm sorry I took the wrong bag.
+d: You're late. I waited for one hour. | तिमी ढिलो आयौ। मैले एक घण्टा पर्खेँ।
+d: I'm really sorry. My bus broke down. | साँच्चै माफ गर। bus बिग्रियो।
+d: Why didn't you call me? | किन phone नगरेको त?
+d: My phone was dead. It won't happen again. | phone को charge सकिएको थियो। अब यस्तो हुँदैन।
+d: Okay, forget it. Are you hungry? | भो, छोडिदेऊ। भोक लाग्यो?
+d: Yes. Lunch is on me today. | लाग्यो। आजको खाना मेरो तर्फबाट।
+
+# सहयोग माग्दा
+p: Can you + क्रिया?
+e: साथी वा सँगै काम गर्नेलाई सहयोग माग्न Can you … ? नै पुग्छ। नचिनेकालाई Could you … ? अझै राम्रो।
+give me a hand=मलाई अलि सघाउनु | Please give me a hand with this table. | यो table मा मलाई अलि सघाऊ न। | Can you *give me a hand*? | मलाई अलि सघाउन सक्छौ? | Please give me a hand with this form. | यो फारममा मलाई अलि सघाऊ न। | Thanks for giving me a hand. | सघाएकोमा धन्यवाद।
+show me how=कसरी गर्ने देखाउनु | I don't know this, please show me how. | मलाई यो आउँदैन, कसरी गर्ने देखाऊ न। | Can you *show me how*? | कसरी गर्ने देखाउन सक्छौ? | I'm new here, please show me around. | म यहाँ नयाँ हुँ, यताउता देखाइदेऊ न। | She showed me how to do it. | उनले मलाई कसरी गर्ने देखाइन्।
+explain it again=फेरि बुझाउनु | The teacher will explain it again. | teacher ले फेरि बुझाउनुहुन्छ। | Can you *explain it again*? | फेरि बुझाउन सक्छौ? | The teacher will read it again. | teacher ले फेरि पढ्नुहुन्छ। | Thanks, I understand it now. | धन्यवाद, अब बुझेँ।
+lend me your pen=तिम्रो कलम सापट दिनु | Please lend me your pen for a minute. | एकछिन कलम सापट देऊ न। | Can you *lend me your pen*? | कलम सापट दिन सक्छौ? | Please lend me your charger for an hour. | एक घण्टा charger सापट देऊ न। | I will give your pen back. | म तिम्रो कलम फिर्ता दिन्छु।
+come with me=मसँग आउनु | Please come with me to the office. | मसँग office मा आऊ न। | Can you *come with me*? | मसँग आउन सक्छौ? | Please go with him to the office. | उसँग office मा जाऊ न। | My brother came with me. | मेरो भाइ मसँग आयो।
+hold the door=ढोका समात्नु | I will hold the door for you. | म तिम्रो लागि ढोका समात्छु। | Can you *hold the door*? | ढोका समात्न सक्छौ? | I will hold your bag for you. | म तिम्रो झोला समात्छु। | Push the door, don't pull it. | ढोका ठेल्नुहोस्, नतान्नुहोस्।
+q: साथीले machine कसरी चलाउने भनेर छिटो-छिटो बुझायो, तपाईंले बुझ्नुभएन।|Can you explain it again?|Can you hold the door?|Can you lend me your pen?
+q: दुवै हातमा सामान छ, ढोका बन्द हुन लाग्यो।|Can you hold the door?|Can you show me how?|Can you come with me?
+d: You look busy. Is everything okay? | व्यस्त देखिन्छौ। सबै ठीक छ?
+d: Not really. Can you give me a hand? | ठीक त छैन। अलि सघाउन सक्छौ?
+d: Of course. What do you need? | किन नसक्नु। के गर्नुपर्‍यो?
+d: I can't open this file. | यो file खोल्न सकिनँ।
+d: Let me see. Ah, you need a password. | हेरूँ त। ए, यसमा password चाहिन्छ।
+d: I see. Thank you for your help. | ए, बुझेँ। सघाएकोमा धन्यवाद।
+
+# राय र मन पर्ने कुरा
+p: I really like + क्रिया-ing
+e: गर्न मन पर्ने कुरा भन्न like पछि ing भएको क्रिया राख्ने: I really like cooking. मन नपरे I don't like cooking.
+listen to music=गीत सुन्नु | I listen to music on the bus. | म bus मा गीत सुन्छु। | I really like *listening to music*. | मलाई गीत सुन्न साह्रै मन पर्छ। | I watch videos on the bus. | म bus मा video हेर्छु। | What kind of music do you like? | तिमीलाई कस्तो गीत मन पर्छ?
+cook for my friends=साथीहरूको लागि खाना पकाउनु | I often cook for my friends. | म प्रायः साथीहरूको लागि खाना पकाउँछु। | I really like *cooking for my friends*. | मलाई साथीहरूको लागि खाना पकाउन साह्रै मन पर्छ। | I often buy tea for my friends. | म प्रायः साथीहरूलाई चिया किनिदिन्छु। | I don't like cooking every day. | मलाई दिनदिनै पकाउन मन पर्दैन।
+work with people=मान्छेहरूसँग काम गर्नु | I work with people from many countries. | म धेरै देशका मान्छेहरूसँग काम गर्छु। | I really like *working with people*. | मलाई मान्छेहरूसँग काम गर्न साह्रै मन पर्छ। | I talk with people from many countries. | म धेरै देशका मान्छेहरूसँग कुरा गर्छु। | He prefers to work alone. | उसलाई एक्लै काम गर्न मन पर्छ।
+travel by train=रेलमा यात्रा गर्नु | It's cheap to travel by train. | रेलमा यात्रा गर्दा सस्तो पर्छ। | I really like *travelling by train*. | मलाई रेलमा यात्रा गर्न साह्रै मन पर्छ। | It's expensive to travel by plane. | जहाजमा यात्रा गर्दा महँगो पर्छ। | I have never travelled by train. | मैले रेलमा कहिल्यै यात्रा गरेको छैन।
+live in a small town=सानो सहरमा बस्नु | My parents live in a small town. | मेरा बुबाआमा सानो सहरमा बस्नुहुन्छ। | I really like *living in a small town*. | मलाई सानो सहरमा बस्न साह्रै मन पर्छ। | My parents live near the sea. | मेरा बुबाआमा समुद्र नजिक बस्नुहुन्छ। | I think big cities are too noisy. | मलाई ठूला सहर साह्रै हल्लाखल्ला लाग्छ।
+wake up early=चाँडै उठ्नु | Farmers wake up early every day. | किसानहरू हरेक दिन चाँडै उठ्छन्। | I really like *waking up early*. | मलाई चाँडै उठ्न साह्रै मन पर्छ। | Farmers eat lunch early every day. | किसानहरू हरेक दिन चाँडै खाना खान्छन्। | I hate waking up early in winter. | जाडोमा चाँडै उठ्न मलाई पटक्कै मन पर्दैन।
+q: साथीले सोध्यो: रेल कि जहाज, कुन रोज्ने? तपाईंसँग धेरै पैसा छैन।|It's cheap to travel by train.|I listen to music on the bus.|My parents live in a small town.
+q: साथीले सोध्यो: तिमी गाउँतिर कि सहरमा? धेरै भीड तपाईंलाई मन पर्दैन।|I really like living in a small town.|I really like waking up early.|I really like cooking for my friends.
+d: What do you like doing in your free time? | खाली समयमा के गर्न मन पर्छ?
+d: I like listening to music. And you? | मलाई गीत सुन्न मन पर्छ। तिमीलाई नि?
+d: I like cooking, but I hate washing dishes. | मलाई पकाउन मन पर्छ, तर भाँडा माझ्न मन पर्दैन।
+d: Same here! What is your favourite food? | म पनि त्यस्तै! तिम्रो मनपर्ने खाना के हो?
+d: I think nothing is better than momo. | मलाई त momo भन्दा मीठो केही लाग्दैन।
+d: I agree with you. Let's make some today. | हो, मलाई पनि त्यस्तै लाग्छ। आज बनाऔं न।
+
+# योजना बनाउँदा
+p: How about + क्रिया-ing?
+e: "यसो गरे कस्तो होला?" भनेर कुरा राख्न How about पछि ing भएको क्रिया राख्ने। मन परे Good idea! भन्ने।
+meet on Sunday=आइतबार भेट्नु | We can meet on Sunday morning. | हामी आइतबार बिहान भेट्न सक्छौं। | How about *meeting on Sunday*? | आइतबार भेटे कस्तो होला? | We can eat out on Sunday evening. | हामी आइतबार साँझ बाहिर खान सक्छौं। | I'm free on Sunday. | म आइतबार खाली छु।
+change the time=समय फेर्नु | I can't come at five, can we change the time? | म पाँच बजे आउन सक्दिनँ, समय फेर्न मिल्छ? | How about *changing the time*? | समय फेरे कस्तो होला? | I can't come to your house, can we change the place? | म तिम्रो घर आउन सक्दिनँ, ठाउँ फेर्न मिल्छ? | They changed the time again. | उनीहरूले फेरि समय फेरे।
+go to the lake=ताल जानु | We go to the lake every summer. | हामी हरेक गर्मीमा ताल जान्छौं। | How about *going to the lake*? | ताल गए कस्तो होला? | We go to the hills every summer. | हामी हरेक गर्मीमा पहाड जान्छौं। | The lake is two hours from here. | ताल यहाँबाट दुई घण्टा टाढा छ।
+save some money=केही पैसा बचाउनु | I save some money every month. | म हरेक महिना केही पैसा बचाउँछु। | How about *saving some money* first? | पहिले केही पैसा बचाए कस्तो होला? | I send some money every month. | म हरेक महिना केही पैसा पठाउँछु। | We saved enough for the trip. | हामीले यात्राको लागि पुग्ने पैसा बचायौं।
+call everyone=सबैलाई phone गर्नु | I will call everyone tonight. | म आज राति सबैलाई phone गर्छु। | How about *calling everyone* now? | अहिले सबैलाई phone गरे कस्तो होला? | I will text everyone tonight. | म आज राति सबैलाई message गर्छु। | Everyone said yes. | सबैले हुन्छ भने।
+start early=चाँडै हिँड्नु | We must start early tomorrow. | भोलि हामी चाँडै हिँड्नुपर्छ। | How about *starting early*? | चाँडै हिँडे कस्तो होला? | We must come back early tomorrow. | भोलि हामी चाँडै फर्कनुपर्छ। | If we start early, we'll get there by noon. | चाँडै हिँडे दिउँसोसम्म पुगिन्छ।
+q: साथी यो हप्ता व्यस्त छ, बिदाको दिन मात्र खाली छ।|How about meeting on Sunday?|How about calling everyone now?|How about saving some money first?
+q: बाटो लामो छ, जाम हुनुअघि नै निस्कनुपर्ला।|How about starting early?|How about going to the lake?|How about changing the time?
+d: Are you free this weekend? | यो हप्ताको अन्त्यमा खाली छौ?
+d: I'm free on Sunday. Why? | आइतबार खाली छु। किन?
+d: How about going to the lake? | ताल जाऔं कि?
+d: Good idea! What time shall we meet? | राम्रो कुरा! कति बजे भेटौं?
+d: At seven, near the bus stop. | सात बजे, bus stop नजिक।
+d: Perfect. I'll bring some food. | ठीक छ। म केही खानेकुरा ल्याउँछु।
