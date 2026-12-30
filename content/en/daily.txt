@@ -251,3 +251,45 @@ p: … na kaisa rahega?
 e: "Kaisa rahega?" means "how would it be?" Put the verb ending in -na before it: ravivaar ko milna kaisa rahega? how about meeting on Sunday?
 q: Your friend is busy all week and free only at the weekend.
 q: The way is long, and later there will be a lot of traffic.
+
+# Talking about yesterday
+p: Maine … nahin …a / Main … nahin …a
+e: To say you didn't do something, put "nahin" before the past verb: maine nahin dekha, I didn't see it. With going and sleeping it is "main", not "maine": main nahin gaya.
+q: A friend asks why you look tired. Last night was bad.
+q: You come back from the shops with empty hands. Someone asks what you got.
+
+# Talking about tomorrow
+p: Main … ne waala hoon
+e: "Main … ne waala hoon" means "I'm going to …", a plan you already have. A woman says "waali hoon".
+q: You are very tired and tomorrow is free. A friend asks about your plan.
+q: Your boss asks when the written work will be ready. It is nearly done.
+
+# First day at a new job
+p: Main … kaise …oon?
+e: "Kaise" means "how" and comes right before the verb: main darwaaza kaise kholoon? how do I open the door? It is the same for a man and a woman.
+q: You want to start work, but the computer asks for a password.
+q: The guard wants to see a card with your photo. You don't have one yet.
+
+# In a meeting
+p: Mujhe lagta hai humein … na chaahiye
+e: "Mujhe lagta hai" means "I think" and "humein … na chaahiye" means "we should …". Together they share an idea politely.
+q: The meeting has gone on for two hours and everyone is tired.
+q: Nobody knows why sales are down. You want to hear it from the people who buy.
+
+# Asking for leave
+p: Kya main … sakta hoon?
+e: Hindi uses "kya main … sakta hoon?" for both "can I" and "may I". Add "sir" or "madam" to sound more respectful. A woman says "sakti hoon".
+q: In the afternoon the school calls: your son is sick.
+q: There are no buses tomorrow, but you have a laptop and internet.
+
+# Talking about salary
+p: Mujhe … kab milega?
+e: "Kab" means "when" and "milega" means "will I get": mujhe paise kab milenge? The ending follows the thing: milega, milegi, milenge.
+q: You worked extra hours at night, but that money has not come.
+q: You have had the same pay for two years, but more and more work.
+
+# At a job interview
+p: Main … ne mein achha hoon
+e: "Main … ne mein achha hoon" means "I'm good at …ing". A woman says "achhi hoon".
+q: The job is in a busy shop. The manager asks what you can do.
+q: The manager says: you have never done this work before.

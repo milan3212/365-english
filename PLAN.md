@@ -2,13 +2,6 @@
 
 हरेक दिन माथिबाट एउटा पाठ बनाउने: नेपाली `content/daily.txt` को अन्त्यमा, हिन्दी `content/hi/daily.txt` को अन्त्यमा, English टिपोट `content/en/daily.txt` को अन्त्यमा। बनेपछि त्यो line यहाँबाट हटाएर तल "भइसकेको" मा राख्ने।
 
-- [ ] हिजोको कुरा (went to the market, saw a friend, bought a shirt, watched a match, cooked fish, slept early)
-- [ ] भोलिको कुरा (start a new job, go to the bank, finish the report, meet my boss, buy a ticket, rest at home)
-- [ ] नयाँ जागिरको पहिलो दिन (meet the manager, learn the work, get my uniform, sign the contract, ask questions, remember names)
-- [ ] Meeting मा (join the meeting, take notes, share my idea, ask a question, agree with the plan, send the report)
-- [ ] Boss सँग बिदा माग्दा (ask for leave, take a day off, visit my village, come back on Monday, finish my work first, find someone to cover)
-- [ ] तलबको कुरा (get my salary, check my payslip, work extra hours, ask for a raise, send money, pay tax)
-- [ ] Interview मा (introduce myself, talk about my experience, answer the question, show my certificate, start next week, thank the manager)
 - [ ] Security guard को काम (check the ID, open the gate, watch the camera, write the name, call the police, walk around)
 - [ ] Driver को काम (check the tyres, fill the tank, follow the map, park the van, deliver the box, sign the paper)
 - [ ] सफाइको काम (mop the floor, empty the bin, clean the glass, change the sheets, refill the soap, wear gloves)
@@ -57,3 +50,10 @@
 - 2026-12-30: सहयोग माग्दा (give me a hand, show me how, explain it again, lend me your pen, come with me, hold the door)
 - 2026-12-30: राय र मन पर्ने कुरा (listen to music, cook for my friends, work with people, travel by train, live in a small town, wake up early)
 - 2026-12-30: योजना बनाउँदा (meet on Sunday, change the time, go to the lake, save some money, call everyone, start early)
+- 2026-12-30: हिजोको कुरा (go to the market, see my friend, buy anything, watch the match, sleep well, do much)
+- 2026-12-30: भोलिको कुरा (start a new job, finish the report, paint my room, rest all day, learn to drive, wake up at five)
+- 2026-12-30: नयाँ जागिरको पहिलो दिन (use this machine, get my ID card, log in, find the changing room, record my hours, remember all the names)
+- 2026-12-30: Meeting मा (start on time, try a new idea, ask the customers, write this down, hire one more person, take a short break)
+- 2026-12-30: Boss सँग बिदा माग्दा (take a day off, leave early today, go to my village, work from home, change my shift, start again on Monday)
+- 2026-12-30: तलबको कुरा (get my salary, get a raise, be paid for overtime, see my payslip, get the bonus, get my money)
+- 2026-12-30: Interview मा (work in a team, solve problems, talk to customers, learn new things, use a computer, manage my time)

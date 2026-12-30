@@ -753,3 +753,129 @@ d: How about going to the lake? | ताल जाऔं कि?
 d: Good idea! What time shall we meet? | राम्रो कुरा! कति बजे भेटौं?
 d: At seven, near the bus stop. | सात बजे, bus stop नजिक।
 d: Perfect. I'll bring some food. | ठीक छ। म केही खानेकुरा ल्याउँछु।
+
+# हिजोको कुरा
+p: I didn't + क्रिया
+e: हिजो नगरेको कुरा भन्न I didn't पछि सादा क्रिया राख्ने: I didn't go. (I didn't went होइन)। गरेको कुरामा मात्र went, saw, bought जस्तो रूप आउँछ।
+go to the market=बजार जानु | My mother and I go to the market on Fridays. | आमा र म शुक्रबार बजार जान्छौं। | I didn't *go to the market*. | म बजार गइनँ। | My mother and I go to the temple on Fridays. | आमा र म शुक्रबार मन्दिर जान्छौं। | I went to the market yesterday. | म हिजो बजार गएँ।
+see my friend=साथीलाई भेट्नु | I hope to see my friend soon. | साथीलाई चाँडै भेट्ने आस छ। | I didn't *see my friend*. | मैले साथीलाई भेटिनँ। | I hope to see my parents soon. | बुबाआमालाई चाँडै भेट्ने आस छ। | I saw my friend at the bus stop. | मैले bus stop मा साथीलाई भेटेँ।
+buy anything=केही किन्नु | We don't need to buy anything. | हामीले केही किन्नु पर्दैन। | I didn't *buy anything*. | मैले केही किनिनँ। | We don't need to bring anything. | हामीले केही ल्याउनु पर्दैन। | I bought a blue shirt. | मैले नीलो shirt किनेँ।
+watch the match=खेल हेर्नु | My brothers watch the match together. | मेरा भाइहरू सँगै खेल हेर्छन्। | I didn't *watch the match*. | मैले खेल हेरिनँ। | My brothers play cards together. | मेरा भाइहरू सँगै तास खेल्छन्। | We watched the match at his house. | हामीले उसको घरमा खेल हेर्‍यौं।
+sleep well=राम्ररी सुत्नु | I sleep well in my own bed. | आफ्नै ओछ्यानमा म राम्ररी सुत्छु। | I didn't *sleep well*. | म राम्ररी सुतिनँ। | I work well in my own room. | आफ्नै कोठामा म राम्ररी काम गर्छु। | I slept for only four hours. | म चार घण्टा मात्र सुतेँ।
+do much=धेरै केही गर्नु | We don't do much on holidays. | बिदामा हामी धेरै केही गर्दैनौं। | I didn't *do much* yesterday. | मैले हिजो धेरै केही गरिनँ। | We don't cook much on holidays. | बिदामा हामी धेरै पकाउँदैनौं। | What did you do yesterday? | तिमीले हिजो के गर्‍यौ?
+q: साथीले सोध्यो: आज किन झोक्राएको? हिजो राति निद्रै लागेन।|I didn't sleep well.|I didn't buy anything.|I didn't watch the match.
+q: पसल गएर खाली हात फर्कनुभयो, श्रीमतीले सोधिन्: के ल्यायौ?|I didn't buy anything.|I didn't see my friend.|I didn't go to the market.
+d: How was your day yesterday? | हिजोको दिन कस्तो रह्यो?
+d: It was good. I went to the market. | राम्रो रह्यो। म बजार गएँ।
+d: Did you buy anything? | केही किन्यौ?
+d: Yes, I bought shoes for my son. | किनेँ, छोरालाई जुत्ता।
+d: And what did you do in the evening? | अनि साँझ के गर्‍यौ?
+d: Nothing much. I watched TV and slept early. | खासै केही होइन। TV हेरेँ अनि चाँडै सुतेँ।
+
+# भोलिको कुरा
+p: I'm going to + क्रिया
+e: पहिल्यै सोचिसकेको योजना भन्न I'm going to … भन्ने। I will भने बोल्दाबोल्दै गरेको निर्णयमा बढी आउँछ।
+start a new job=नयाँ जागिर सुरु गर्नु | My wife will start a new job soon. | मेरी श्रीमतीले चाँडै नयाँ जागिर सुरु गर्छिन्। | I'm going to *start a new job*. | म नयाँ जागिर सुरु गर्दैछु। | My wife will start a small shop soon. | मेरी श्रीमतीले चाँडै सानो पसल सुरु गर्छिन्। | He starts a new job on Monday. | ऊ सोमबारदेखि नयाँ जागिर सुरु गर्छ।
+finish the report=report सक्नु | I must finish the report by Friday. | मैले शुक्रबारसम्म report सक्नुपर्छ। | I'm going to *finish the report* tomorrow. | म भोलि report सक्छु। | I must send the photos by Friday. | मैले शुक्रबारसम्म photo पठाउनुपर्छ। | The report is almost finished. | report सकिनै लाग्यो।
+paint my room=कोठामा रङ लगाउनु | My brother helped me paint my room. | भाइले मलाई कोठामा रङ लगाउन सघायो। | I'm going to *paint my room*. | म कोठामा रङ लगाउँदैछु। | My brother helped me move the bed. | भाइले मलाई खाट सार्न सघायो। | What colour do you want to paint it? | कुन रङ लगाउने मन छ?
+rest all day=दिनभरि आराम गर्नु | The doctor told her to rest all day. | doctor ले उनलाई दिनभरि आराम गर भन्नुभयो। | I'm going to *rest all day* tomorrow. | म भोलि दिनभरि आराम गर्छु। | The doctor told her to walk every day. | doctor ले उनलाई दिनहुँ हिँड भन्नुभयो। | I rested all day on Saturday. | मैले शनिबार दिनभरि आराम गरेँ।
+learn to drive=गाडी चलाउन सिक्नु | It takes time to learn to drive. | गाडी चलाउन सिक्न समय लाग्छ। | I'm going to *learn to drive* this year. | म यो वर्ष गाडी चलाउन सिक्दैछु। | It takes time to learn to swim. | पौडी खेल्न सिक्न समय लाग्छ। | My father taught me to drive. | बुबाले मलाई गाडी चलाउन सिकाउनुभयो।
+wake up at five=पाँच बजे उठ्नु | I can't wake up at five! | म पाँच बजे उठ्न सक्दिनँ! | I'm going to *wake up at five*. | म पाँच बजे उठ्छु। | I can't go to bed at eight! | म आठ बजे सुत्न सक्दिनँ! | Tomorrow is a holiday, sleep late. | भोलि बिदा हो, अबेरसम्म सुत।
+q: धेरै दिनदेखि थाक्नुभएको छ, भोलि बिदा छ। भोलि के गर्ने, साथीले सोध्यो।|I'm going to rest all day tomorrow.|I'm going to learn to drive this year.|I'm going to paint my room.
+q: Boss ले सोधे: काम कहिले सकिन्छ? लगभग तयार छ।|I'm going to finish the report tomorrow.|I'm going to start a new job.|I'm going to wake up at five.
+d: What are you going to do tomorrow? | भोलि के गर्ने?
+d: I'm going to help my brother move house. | भाइलाई घर सर्न सघाउँदैछु।
+d: Do you need one more person? | अझै एक जना चाहिन्छ?
+d: Yes, please! He has a lot of things. | चाहिन्छ नि! उसको सामान धेरै छ।
+d: Okay. What time should I come? | हुन्छ। कति बजे आऊँ?
+d: Come at eight. We'll have breakfast first. | आठ बजे आऊ। पहिले खाजा खाऔं।
+
+# नयाँ जागिरको पहिलो दिन
+p: How do I + क्रिया?
+e: काम कसरी गर्ने भनेर सोध्न How do I … ? भन्ने। नयाँ ठाउँमा नजानेको सोध्नु लाजको कुरा होइन।
+use this machine=यो machine चलाउनु | Only Ram can use this machine. | रामले मात्र यो machine चलाउन सक्छ। | How do I *use this machine*? | यो machine कसरी चलाउने? | Only Ram can open this door. | रामले मात्र यो ढोका खोल्न सक्छ। | This machine is easy to use. | यो machine चलाउन सजिलो छ।
+get my ID card=ID card बनाउनु | I need a photo to get my ID card. | ID card बनाउन photo चाहिन्छ। | How do I *get my ID card*? | ID card कसरी बनाउने? | I need a photo to get my passport. | passport बनाउन photo चाहिन्छ। | Always wear your ID card. | ID card सधैं लगाउनुहोस्।
+log in=log in गर्नु | You need a password to log in. | log in गर्न password चाहिन्छ। | How do I *log in*? | log in कसरी गर्ने? | You need a card to get in. | भित्र पस्न card चाहिन्छ। | I can't log in today. | आज log in भएन।
+find the changing room=लुगा फेर्ने कोठा भेट्नु | Go upstairs to find the changing room. | लुगा फेर्ने कोठा माथि छ। | How do I *find the changing room*? | लुगा फेर्ने कोठा कसरी भेट्ने? | Go downstairs to find the kitchen. | भान्सा तल छ। | The changing room is locked. | लुगा फेर्ने कोठामा ताला छ।
+record my hours=काम गरेको समय लेख्नु | I record my hours on this sheet. | म यो पानामा काम गरेको समय लेख्छु। | How do I *record my hours*? | काम गरेको समय कसरी लेख्ने? | I write my name on this sheet. | म यो पानामा आफ्नो नाम लेख्छु। | I worked eight hours today. | मैले आज आठ घण्टा काम गरेँ।
+remember all the names=सबैको नाम सम्झनु | It's hard to remember all the names. | सबैको नाम सम्झन गाह्रो छ। | How do I *remember all the names*? | सबैको नाम कसरी सम्झने? | It's hard to learn all the rules. | सबै नियम सिक्न गाह्रो छ। | Sorry, I forgot your name. | माफ गर्नुहोस्, तपाईंको नाम बिर्सेँ।
+q: काम सुरु गर्नु छ, तर computer ले password माग्यो।|How do I log in?|How do I find the changing room?|How do I record my hours?
+q: गेटको guard ले photo भएको card माग्यो, तपाईंको छैन।|How do I get my ID card?|How do I use this machine?|How do I remember all the names?
+d: Welcome to the team! I'm Anna. | हाम्रो team मा स्वागत छ! म Anna।
+d: Thank you. I'm a little nervous. | धन्यवाद। अलि डर लागिरहेको छ।
+d: Don't worry. Everyone is friendly here. | नआत्तिनुहोस्। यहाँ सबै मिलनसार छन्।
+d: That's good to hear. What should I do first? | सुनेर खुसी लाग्यो। पहिले के गरूँ?
+d: First, let's get your uniform and ID card. | पहिले तपाईंको uniform र ID card लिऔं।
+d: Okay. And what time is the break? | हुन्छ। break कति बजे हुन्छ?
+
+# Meeting मा
+p: I think we should + क्रिया
+e: आफ्नो राय नरम भएर राख्न I think we should … भन्ने। We must भन्दा यो सुन्न मिठो हुन्छ।
+start on time=समयमै सुरु गर्नु | Our meetings always start on time. | हाम्रो meeting सधैं समयमै सुरु हुन्छ। | I think we should *start on time*. | मलाई लाग्छ समयमै सुरु गर्नुपर्छ। | Our meetings always finish late. | हाम्रो meeting सधैं ढिलो सकिन्छ। | We started ten minutes late. | हामीले दस मिनेट ढिलो सुरु गर्‍यौं।
+try a new idea=नयाँ उपाय गरेर हेर्नु | Don't be afraid to try a new idea. | नयाँ उपाय गरेर हेर्न नडराउनुहोस्। | I think we should *try a new idea*. | मलाई लाग्छ नयाँ उपाय गरेर हेर्नुपर्छ। | Don't be afraid to ask a question. | प्रश्न सोध्न नडराउनुहोस्। | Her idea was the best. | उनको उपाय सबैभन्दा राम्रो थियो।
+ask the customers=ग्राहकलाई सोध्नु | We ask the customers every month. | हामी हरेक महिना ग्राहकलाई सोध्छौं। | I think we should *ask the customers*. | मलाई लाग्छ ग्राहकलाई सोध्नुपर्छ। | We thank the customers every month. | हामी हरेक महिना ग्राहकलाई धन्यवाद दिन्छौं। | The customers want lower prices. | ग्राहक सस्तो मूल्य चाहन्छन्।
+write this down=यो टिप्नु | It's important, so write this down. | यो जरुरी कुरा हो, टिप्नुहोस्। | I think we should *write this down*. | मलाई लाग्छ यो टिप्नुपर्छ। | It's important, so listen carefully. | यो जरुरी कुरा हो, ध्यान दिएर सुन्नुहोस्। | I wrote everything down. | मैले सबै टिपेँ।
+hire one more person=अर्को एक जना राख्नु | The boss wants to hire one more person. | boss अर्को एक जना राख्न चाहनुहुन्छ। | I think we should *hire one more person*. | मलाई लाग्छ अर्को एक जना राख्नुपर्छ। | The boss wants to buy one more van. | boss अर्को एउटा van किन्न चाहनुहुन्छ। | They hired two people last week. | उनीहरूले गत हप्ता दुई जना राखे।
+take a short break=छोटो break लिनु | We take a short break after one hour. | हामी एक घण्टापछि छोटो break लिन्छौं। | I think we should *take a short break*. | मलाई लाग्छ छोटो break लिनुपर्छ। | We drink some coffee after one hour. | हामी एक घण्टापछि coffee पिउँछौं। | The break is only ten minutes. | break दस मिनेट मात्र हो।
+q: Meeting चलेको दुई घण्टा भयो, सबै थाकिसके।|I think we should take a short break.|I think we should hire one more person.|I think we should start on time.
+q: सामान किन बिकेन, कसैलाई थाहा छैन। किन्नेसँगै बुझौं भन्ने तपाईंको राय।|I think we should ask the customers.|I think we should write this down.|I think we should try a new idea.
+d: Okay, let's begin. Any questions so far? | ल, सुरु गरौं। अहिलेसम्म केही प्रश्न छ?
+d: Yes. When do we have to finish this? | छ। यो कहिलेसम्म सक्नुपर्ने हो?
+d: By the end of the month. Is that possible? | महिनाको अन्त्यसम्म। हुन्छ होला?
+d: I think so, but we need more people. | होला जस्तो छ, तर अझै मान्छे चाहिन्छ।
+d: Good point. I'll talk to the manager. | ठीक कुरा। म manager सँग कुरा गर्छु।
+d: Thank you. I'll send you the list today. | धन्यवाद। म आजै list पठाउँछु।
+
+# Boss सँग बिदा माग्दा
+p: May I + क्रिया?
+e: Boss वा ठूलो मान्छेसँग अनुमति माग्न May I … ? सबैभन्दा विनम्र हुन्छ। कारण पनि सँगै भन्ने: because my mother is sick.
+take a day off=एक दिन बिदा लिनु | I need to take a day off on Friday. | मलाई शुक्रबार एक दिन बिदा लिनु छ। | May I *take a day off*? | म एक दिन बिदा लिन सक्छु? | I need to see the dentist on Friday. | मलाई शुक्रबार दाँतको doctor लाई देखाउनु छ। | I took two days off last month. | मैले गत महिना दुई दिन बिदा लिएँ।
+leave early today=आज चाँडै निस्कनु | I have to leave early today. | म आज चाँडै निस्कनुपर्छ। | May I *leave early today*? | म आज चाँडै निस्कन सक्छु? | I have to stay late today. | म आज अबेरसम्म बस्नुपर्छ। | She left early to pick up her son. | उनी छोरालाई लिन चाँडै निस्किन्।
+go to my village=आफ्नो गाउँ जानु | I want to go to my village for a week. | म एक हप्ता गाउँ जान चाहन्छु। | May I *go to my village* next week? | म अर्को हप्ता गाउँ जान सक्छु? | I want to stay with my family for a week. | म एक हप्ता परिवारसँग बस्न चाहन्छु। | My village is ten hours by bus. | मेरो गाउँ bus मा दस घण्टा लाग्छ।
+work from home=घरबाटै काम गर्नु | Many people work from home now. | अचेल धेरै मान्छे घरबाटै काम गर्छन्। | May I *work from home* tomorrow? | म भोलि घरबाटै काम गर्न सक्छु? | Many people learn from home now. | अचेल धेरै मान्छे घरबाटै सिक्छन्। | I can't work from home without internet. | internet बिना घरबाट काम गर्न सकिँदैन।
+change my shift=shift फेर्नु | I asked him to change my shift. | मैले उहाँलाई shift फेरिदिन भनेँ। | May I *change my shift*? | म shift फेर्न सक्छु? | I asked him to sign my form. | मैले उहाँलाई फारममा सही गरिदिन भनेँ। | I'm on the night shift this week. | यो हप्ता मेरो राति shift छ।
+start again on Monday=सोमबारदेखि फेरि सुरु गर्नु | He is better and can start again on Monday. | उसलाई ठीक भयो, सोमबारदेखि फेरि सुरु गर्न सक्छ। | May I *start again on Monday*? | म सोमबारदेखि फेरि सुरु गर्न सक्छु? | He is better and can come home on Monday. | उसलाई ठीक भयो, सोमबार घर आउन सक्छ। | School starts again next Monday. | school अर्को सोमबारदेखि फेरि खुल्छ।
+q: दिउँसो छोरा बिरामी भयो भनेर school बाट phone आयो।|May I leave early today?|May I start again on Monday?|May I change my shift?
+q: Bus बन्द छ, office पुग्न सकिँदैन, तर घरमा laptop र internet छ।|May I work from home tomorrow?|May I take a day off?|May I go to my village next week?
+d: Come in. What is it? | आऊ। के काम पर्‍यो?
+d: Sir, I need three days off next week. | sir, मलाई अर्को हप्ता तीन दिन बिदा चाहियो।
+d: Next week? We are very busy. Why? | अर्को हप्ता? काम धेरै छ त। किन?
+d: My sister is getting married. | मेरी बहिनीको बिहे छ।
+d: Congratulations! Who will do your work? | बधाई छ! तिम्रो काम कसले गर्छ त?
+d: Ramesh will help. I'll finish the big jobs first. | रमेशले सघाउँछ। ठूला काम म पहिल्यै सक्छु।
+
+# तलबको कुरा
+p: When will I + क्रिया?
+e: कहिले पाइन्छ वा कहिले हुन्छ भनेर सोध्न When will I … ? भन्ने। तलबको कुरा शान्त भएर, सिधा सोध्दा हुन्छ।
+get my salary=तलब पाउनु | I get my salary on the first. | म एक गते तलब पाउँछु। | When will I *get my salary*? | म तलब कहिले पाउँछु? | I get my phone bill on the first. | मेरो phone को bill एक गते आउँछ। | My salary is late this month. | यो महिना मेरो तलब ढिलो भयो।
+get a raise=तलब बढ्नु | Work hard and you will get a raise. | मेहनत गर, तलब बढ्छ। | When will I *get a raise*? | मेरो तलब कहिले बढ्छ? | Work hard and you will learn fast. | मेहनत गर, छिटो सिक्छौ। | She got a raise after one year. | एक वर्षपछि उनको तलब बढ्यो।
+be paid for overtime=overtime को पैसा पाउनु | You should be paid for overtime. | तपाईंले overtime को पैसा पाउनुपर्छ। | When will I *be paid for overtime*? | overtime को पैसा कहिले पाइन्छ? | You should be told about the rules. | तपाईंलाई नियम बताइनुपर्छ। | I did ten hours of overtime. | मैले दस घण्टा overtime गरेँ।
+see my payslip=तलबको पर्ची हेर्नु | I want to see my payslip, please. | म तलबको पर्ची हेर्न चाहन्छु। | When will I *see my payslip*? | तलबको पर्ची कहिले हेर्न पाइन्छ? | I want to see my contract, please. | म आफ्नो contract हेर्न चाहन्छु। | There is a mistake in my payslip. | मेरो तलबको पर्चीमा गल्ती छ।
+get the bonus=bonus पाउनु | Everyone will get the bonus in October. | सबैले असोजमा bonus पाउँछन्। | When will I *get the bonus*? | म bonus कहिले पाउँछु? | Everyone will get a new uniform in October. | सबैले असोजमा नयाँ uniform पाउँछन्। | The bonus is one month's salary. | bonus एक महिनाको तलब बराबर हो।
+get my money=आफ्नो पैसा पाउनु | I will get my money tomorrow. | म भोलि आफ्नो पैसा पाउँछु। | When will I *get my money*? | मेरो पैसा कहिले पाइन्छ? | I will get my answer tomorrow. | म भोलि जवाफ पाउँछु। | Half of my money goes to rent. | मेरो आधा पैसा भाडामै जान्छ।
+q: राति अबेरसम्म थप काम गर्नुभयो, त्यसको पैसा आएको छैन।|When will I be paid for overtime?|When will I get a raise?|When will I see my payslip?
+q: दुई वर्षदेखि उही तलब छ, काम भने बढ्यो।|When will I get a raise?|When will I get my salary?|When will I get the bonus?
+d: Hello. You wanted to talk to me? | नमस्ते। मसँग कुरा गर्नु थियो रे?
+d: Yes. I think there is a mistake in my salary. | हजुर। मेरो तलबमा गल्ती भएको जस्तो छ।
+d: Really? What is wrong? | हो र? के मिलेन?
+d: I worked six extra hours, but they are not here. | मैले छ घण्टा थप काम गरेँ, तर यहाँ छैन।
+d: Let me check. You're right, I'm sorry. | म हेर्छु। ठीक भन्नुभयो, माफ गर्नुहोस्।
+d: When will I get the money? | त्यो पैसा कहिले पाइन्छ?
+
+# Interview मा
+p: I'm good at + क्रिया-ing
+e: आफूलाई राम्ररी आउने काम भन्न I'm good at पछि ing भएको क्रिया राख्ने। Interview मा यसपछि एउटा सानो उदाहरण पनि दिने।
+work in a team=team मा काम गर्नु | Here we all work in a team. | यहाँ हामी सबै team मा काम गर्छौं। | I'm good at *working in a team*. | म team मा राम्ररी काम गर्न सक्छु। | Here we all speak English. | यहाँ हामी सबै English बोल्छौं। | I have never worked in a team. | मैले कहिल्यै team मा काम गरेको छैन।
+solve problems=समस्या सुल्झाउनु | I like to solve problems myself. | मलाई आफैं समस्या सुल्झाउन मन पर्छ। | I'm good at *solving problems*. | म समस्या राम्ररी सुल्झाउन सक्छु। | I like to fix things myself. | मलाई आफैं सामान बनाउन मन पर्छ। | We solved the problem together. | हामीले मिलेर समस्या सुल्झायौं।
+talk to customers=ग्राहकसँग कुरा गर्नु | You will talk to customers all day. | तपाईंले दिनभरि ग्राहकसँग कुरा गर्नुपर्छ। | I'm good at *talking to customers*. | म ग्राहकसँग राम्ररी कुरा गर्न सक्छु। | You will stand on your feet all day. | तपाईं दिनभरि उभिनुपर्छ। | I talked to forty customers today. | मैले आज चालीस जना ग्राहकसँग कुरा गरेँ।
+learn new things=नयाँ कुरा सिक्नु | I want to learn new things here. | म यहाँ नयाँ कुरा सिक्न चाहन्छु। | I'm good at *learning new things*. | म नयाँ कुरा छिटो सिक्न सक्छु। | I want to meet new people here. | म यहाँ नयाँ मान्छे भेट्न चाहन्छु। | I learned a lot in my last job. | अघिल्लो जागिरमा मैले धेरै कुरा सिकेँ।
+use a computer=computer चलाउनु | Can you use a computer? | तपाईं computer चलाउन सक्नुहुन्छ? | I'm good at *using a computer*. | म computer राम्ररी चलाउन सक्छु। | Can you drive a van? | तपाईं van चलाउन सक्नुहुन्छ? | I use a computer at work. | म काममा computer चलाउँछु।
+manage my time=समय मिलाउनु | I manage my time with a list. | म list बनाएर समय मिलाउँछु। | I'm good at *managing my time*. | म समय राम्ररी मिलाउन सक्छु। | I plan my week with a list. | म list बनाएर हप्ताको योजना गर्छु। | I'm never late for work. | म काममा कहिल्यै ढिलो हुन्नँ।
+q: Manager ले सोधे: हाम्रो पसलमा दिनभरि मान्छे आउँछन्, सक्नुहुन्छ?|I'm good at talking to customers.|I'm good at using a computer.|I'm good at managing my time.
+q: Manager ले सोधे: यो काम तपाईंलाई नौलो छ, कसरी गर्नुहुन्छ?|I'm good at learning new things.|I'm good at working in a team.|I'm good at talking to customers.
+d: Please sit down. Tell me about yourself. | बस्नुहोस्। आफ्नो बारेमा भन्नुहोस्।
+d: Thank you. I worked in a hotel for two years. | धन्यवाद। मैले दुई वर्ष hotel मा काम गरेँ।
+d: Why do you want this job? | यो काम किन गर्न चाहनुहुन्छ?
+d: I like working with people, and I want to learn. | मलाई मान्छेसँग काम गर्न मन पर्छ, अनि म सिक्न चाहन्छु।
+d: When can you start? | कहिलेदेखि सुरु गर्न सक्नुहुन्छ?
+d: I can start next Monday. | म अर्को सोमबारदेखि सुरु गर्न सक्छु।

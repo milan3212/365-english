@@ -2,5 +2,5 @@
 का=ka, की=ki, भी=bhi, ही=hi, जी=ji, सी=si, सा=sa, था=tha, थी=thi, दी=di, ली=li, पी=pi, खा=kha, जा=ja, ला=la, या=ya
 यह=yeh, वह=woh, वे=ve, में=mein, मैंने=maine, नहीं=nahin, गई=gayi, आई=aayi, लगाई=lagaayi, चाय=chai, रुपये=rupaye, दोपहर=dopahar, जन्मदिन=janamdin, असफल=asafal
 इंतज़ार=intezaar, तनख़्वाह=tankhwaah, आवाज़=aawaaz, दरवाज़ा=darwaaza, दरवाज़े=darwaaze, चावल=chaawal, सवाल=sawaal, जवाब=jawaab, वाला=waala, वाली=waali, वाले=waale, वापस=waapas, हवा=hawa
-नियमों=niyamon, गाँव=gaanv, हम=hum, हमने=humne, हमसे=humse, हमें=humein, रोओ=ro-o, धोओ=dho-o, धोऊँ=dho-oon, धोऊँगा=dho-oonga, राम=Ram, हरि=Hari, भारत=Bharat, नेपाल=Nepal, शिमला=Shimla
+नियमों=niyamon, गाँव=gaanv, हम=hum, हमने=humne, हमसे=humse, हमें=humein, सोओ=so-o, रमेश=Ramesh, रोओ=ro-o, धोओ=dho-o, धोऊँ=dho-oon, धोऊँगा=dho-oonga, राम=Ram, हरि=Hari, भारत=Bharat, नेपाल=Nepal, शिमला=Shimla
 टिकट=ticket, सीट=seat, गेट=gate, बैग=bag, कप=cup, बस=bus, प्लेट=plate, प्लेटें=plates, मिनट=minute, पुलिस=police, लाइन=line, गिलास=glass, सीमेंट=cement, बोतल=bottle, बोतलों=bottles
