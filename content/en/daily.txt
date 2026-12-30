@@ -199,8 +199,8 @@ q: The baby is crying. It must be hungry.
 q: Your daughter is in bed and wants to hear something.
 
 # Talking about the weather
-p: Behtar hoga ki tum … lo
-e: "Behtar hoga ki" means "it will be better if". Then give the advice: behtar hoga ki tum chhaata le lo, you'd better take an umbrella.
+p: Behtar hoga ki tum …o
+e: "Behtar hoga ki" means "it will be better if". Then give the advice: behtar hoga ki tum chhaata le jaao, you'd better take an umbrella.
 q: Your friend is going out and the sky is black.
 q: Your washing is on the roof and it starts to rain.
 
@@ -337,8 +337,8 @@ q: The owner asks why you didn't answer at nine. You had the lock in your hand.
 q: A customer wants milk for less money, but the rules don't allow it.
 
 # Care work
-p: Main aapki … ne mein madad karta hoon
-e: "Main aapki … ne mein madad karta hoon" means "let me help you …". Use "aap" with older people. A woman says "karti hoon".
+p: … ne mein main aapki madad karta hoon
+e: "… ne mein main aapki madad karta hoon" means "let me help you …". Use "aap" with older people. A woman says "karti hoon".
 q: The old man is lying in bed and breakfast is ready.
 q: Her hands shake and she can't hold the spoon.
 
@@ -367,8 +367,8 @@ q: A man falls on the street and does not wake up.
 q: There is a fire upstairs and the alarm is ringing.
 
 # Phone and internet problems
-p: Kya tumne … kar dekha?
-e: "Kya tumne … kar dekha?" means "have you tried …ing?" "Dekha" (saw) after another verb means trying it out: band karke dekha? did you try turning it off?
+p: Kya tumne … karke dekha?
+e: "Kya tumne … karke dekha?" means "have you tried …ing?" "Dekha" (saw) after another verb means trying it out: band karke dekha? did you try turning it off?
 q: Your friend's phone says there is no space left.
 q: There is no internet at your friend's home for two days, but the box looks fine.
 
