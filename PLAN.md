@@ -2,13 +2,6 @@
 
 हरेक दिन माथिबाट एउटा पाठ बनाउने: नेपाली `content/daily.txt` को अन्त्यमा, हिन्दी `content/hi/daily.txt` को अन्त्यमा, English टिपोट `content/en/daily.txt` को अन्त्यमा। बनेपछि त्यो line यहाँबाट हटाएर तल "भइसकेको" मा राख्ने।
 
-- [ ] गाउँ र खेतको काम (plant rice, water the field, feed the cows, cut the grass, carry firewood, sell the milk)
-- [ ] साथीलाई सम्झाउँदा (listen to me, take a deep breath, try again, talk about it, get some sleep, call me anytime)
-- [ ] विदेश जाने तयारी (apply for a visa, get a passport, pack my bags, learn the language, book the ticket, say goodbye to everyone)
-- [ ] नयाँ सहरमा (use the metro, buy a SIM card, ask for directions, find a cheap room, meet other people, visit a museum)
-- [ ] पुलिस र कागजपत्र (show my papers, answer the officer, fill in the report, wait outside, make a copy, get a stamp)
-- [ ] पढाइ र कक्षा (go to class, do my homework, ask the teacher, take the test, read the page, learn new words)
-- [ ] आफ्नो सपना (open a shop, buy a house, help my family, speak good English, travel the world, never give up)
 
 ## भइसकेको
 
@@ -57,3 +50,10 @@
 - 2026-12-30: आपतकालमा (call an ambulance, leave the building, stop the car, get out of the water, take her to hospital, tell everyone)
 - 2026-12-30: Internet र phone बिग्रिँदा (restart the phone, change the password, update the app, delete some photos, use another charger, call the company)
 - 2026-12-30: Online किनमेल (search for shoes, add it to the cart, type my address, pay online, track my order, send it back)
+- 2026-12-30: गाउँ र खेतको काम (plant rice, feed the cows, water the field, cut the grass, carry firewood, sell vegetables)
+- 2026-12-30: साथीलाई सम्झाउँदा (tell me about it, take a deep breath, try again next year, talk to your parents, get some rest, stay with us)
+- 2026-12-30: विदेश जाने तयारी (work abroad, apply for a visa, learn the language, book my ticket, read the contract, stay for two years)
+- 2026-12-30: नयाँ सहरमा (get to the city centre, use the metro, get a SIM card, find a cheap room, meet new people, see the old town)
+- 2026-12-30: पुलिस र कागजपत्र (fill in the report, renew my visa, get a stamp, make a copy, report a lost passport, contact my embassy)
+- 2026-12-30: पढाइ र कक्षा (remember new words, speak in class, do the homework, understand the teacher, pass the exam, find time to study)
+- 2026-12-30: आफ्नो सपना (open my own shop, build a house, speak without fear, travel the world, make my family proud, give jobs to others)

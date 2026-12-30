@@ -6,7 +6,7 @@ q: You want to know when your friend takes a shower.
 
 # Tea and breakfast
 p: … na hai? / … na chaahte hain?
-e: To offer something, use the verb with "na hai?" or, more politely, "na chaahte hain?". To accept: "haan, dijiye". To refuse: "nahin, dhanyavaad".
+e: To offer something, use the verb with "na hai?" or, more politely, "na chaahte hain?". To accept: "haan, deejiye". To refuse: "nahin, dhanyavaad".
 q: Guests have come to your home and you want to offer tea.
 q: A friend asks when you have breakfast.
 
@@ -194,7 +194,7 @@ q: You want to know how your son is doing in class.
 
 # At home with the baby
 p: Mujhe … ne do
-e: "Mujhe … ne do" means "let me …": karna (to do), mujhe karne do. To someone you respect, say "dijiye" in place of "do".
+e: "Mujhe … ne do" means "let me …": karna (to do), mujhe karne do. To someone you respect, say "deejiye" in place of "do".
 q: The baby is crying. It must be hungry.
 q: Your daughter is in bed and wants to hear something.
 
@@ -289,8 +289,8 @@ q: You worked extra hours at night, but that money has not come.
 q: You have had the same pay for two years, but more and more work.
 
 # At a job interview
-p: Main … ne mein achha hoon
-e: "Main … ne mein achha hoon" means "I'm good at …ing". A woman says "achhi hoon".
+p: Main … ne mein accha hoon
+e: "Main … ne mein accha hoon" means "I'm good at …ing". A woman says "acchi hoon".
 q: The job is in a busy shop. The manager asks what you can do.
 q: The manager says: you have never done this work before.
 
@@ -377,3 +377,45 @@ p: … na aasaan hai
 e: "Aasaan" means "easy" and "mushkil" means "hard". Put the verb ending in -na first: online khareedna aasaan hai, it's easy to buy online.
 q: Your mother asks how you know where your parcel is now.
 q: The parcel comes, but it does not look like what you ordered.
+
+# Village and farm work
+p: Hum pehle … te the
+e: "Pehle" means "before" and "… te the" means "used to …": hum pehle gaanv mein rehte the, we used to live in a village.
+q: A friend asks how your family made a fire before you had gas.
+q: It has not rained for weeks and the plants are dying.
+
+# Comforting a friend
+p: Tum … kyon nahin … te?
+e: "Kyon nahin" means "why not". "Tum … kyon nahin lete?" is soft advice, like "why don't you …?" To a woman say "leti" or "karti".
+q: Your friend is in a panic and breathes very fast.
+q: Your friend failed the exam and thinks everything is over.
+
+# Getting ready to go abroad
+p: Maine … ne ka faisla kiya hai
+e: "Faisla" means "decision". "Maine … ne ka faisla kiya hai" means "I've decided to …" and is the same for a man and a woman.
+q: An agent tells your friend to sign fast without looking. Warn your friend.
+q: Your mother asks how long you will be away.
+
+# In a new city
+p: … ne ka sabse accha tareeka kya hai?
+e: "Sabse accha" means "the best" and "tareeka" means "way". Put the verb ending in -ne plus "ka" before it.
+q: Your phone has no internet in the new country and you want to call home.
+q: The hotel costs too much and you will be here for two months.
+
+# Police and papers
+p: Kya aap bata sakte hain ki … kaise …oon?
+e: "Bata sakte hain" means "can you tell". Then ask how: kya aap bata sakte hain ki main form kaise bharoon? It is polite and right for any office.
+q: You are abroad and your passport is gone. Ask at the police station.
+q: There is a big problem and you need help from your own country.
+
+# Class and study
+p: Mujhe … na mushkil lagta hai
+e: "Mushkil lagta hai" means "it feels hard". Put the verb ending in -na before it: mujhe bolna mushkil lagta hai, I find it hard to speak.
+q: The teacher asks why you are so quiet. You are shy in front of others.
+q: You learn a word today and it is gone tomorrow. Tell a friend.
+
+# Talking about your dreams
+p: Ek din main … oonga
+e: "Ek din" means "one day". "Ek din main … oonga" tells your dream: ek din main dukaan kholoonga. A woman says "oongi".
+q: A friend asks if you will always work in someone else's shop. You have a dream.
+q: A friend says: I will never learn this language. Give him courage.

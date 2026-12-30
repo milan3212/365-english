@@ -1131,3 +1131,129 @@ d: I'm at the front gate. | म अगाडिको गेटमा छु।
 d: Okay, I'm coming down. Can I pay in cash? | हुन्छ, म ओर्लिँदैछु। नगद दिए हुन्छ?
 d: Yes. It's nine hundred rupees. | हुन्छ। नौ सय रुपैयाँ भयो।
 d: Here you are. Can I open it first? | लिनुहोस्। पहिले खोलेर हेर्न मिल्छ?
+
+# गाउँ र खेतको काम
+p: We used to + क्रिया
+e: पहिले गर्थ्यौं, अहिले गर्दैनौं भन्ने कुरामा We used to … भन्ने। बाल्यकाल र गाउँको कुरा सुनाउन साह्रै काम लाग्छ।
+plant rice=धान रोप्नु | We plant rice in June. | हामी असारमा धान रोप्छौं। | We used to *plant rice*. | हामी पहिले धान रोप्थ्यौं। | We plant potatoes in October. | हामी कात्तिकमा आलु रोप्छौं। | The whole village planted rice together. | गाउँभरिले सँगै धान रोप्यो।
+feed the cows=गाईलाई घाँस दिनु | My father feeds the cows at five, and I feed the cows at night. | बुबा पाँच बजे गाईलाई घाँस दिनुहुन्छ, म राति दिन्छु। | We used to *feed the cows*. | हामी पहिले गाईलाई घाँस दिन्थ्यौं। | My father milks the cows at five, and I clean the shed at night. | बुबा पाँच बजे गाई दुहुनुहुन्छ, म राति गोठ सफा गर्छु। | The cow gives six litres of milk. | गाईले छ litre दूध दिन्छ।
+water the field=खेतमा पानी लगाउनु | It's dry, we must water the field. | सुक्खा छ, खेतमा पानी लगाउनुपर्छ। | We used to *water the field*. | हामी पहिले खेतमा पानी लगाउँथ्यौं। | It's dry, we must wait for the rain. | सुक्खा छ, पानी पर्ने बेला पर्खनुपर्छ। | There is no water in the field. | खेतमा पानी छैन।
+cut the grass=घाँस काट्नु | They cut the grass early in the morning. | उनीहरू बिहानै घाँस काट्छन्। | We used to *cut the grass*. | हामी पहिले घाँस काट्थ्यौं। | They open the shop early in the morning. | उनीहरू बिहानै पसल खोल्छन्। | Be careful with that knife. | त्यो हँसिया होस गरेर चलाऊ।
+carry firewood=दाउरा बोक्नु | Women carry firewood from the forest. | महिलाहरू जङ्गलबाट दाउरा बोक्छन्। | We used to *carry firewood*. | हामी पहिले दाउरा बोक्थ्यौं। | Women bring water from the river. | महिलाहरू खोलाबाट पानी ल्याउँछन्। | Now we cook with gas. | अहिले हामी gas मा पकाउँछौं।
+sell vegetables=तरकारी बेच्नु | I sell vegetables at the market. | म बजारमा तरकारी बेच्छु। | We used to *sell vegetables*. | हामी पहिले तरकारी बेच्थ्यौं। | I sell milk to the hotel. | म hotel लाई दूध बेच्छु। | We grow our own vegetables. | हामी आफ्नै तरकारी फलाउँछौं।
+q: विदेशी साथीले सोध्यो: gas नहुँदा खाना कसरी पकाउँथ्यौ?|We used to carry firewood.|We used to sell vegetables.|We used to feed the cows.
+q: धेरै दिनदेखि पानी परेको छैन, बिरुवा ओइलायो।|It's dry, we must water the field.|They cut the grass early in the morning.|We plant rice in June.
+d: Where did you grow up? | तपाईं कहाँ हुर्कनुभयो?
+d: In a small village in the hills. | पहाडको सानो गाउँमा।
+d: What did your family do there? | त्यहाँ परिवारले के गर्थ्यो?
+d: We used to grow rice and keep cows. | धान लगाउँथ्यौं अनि गाई पाल्थ्यौं।
+d: Do you miss the village? | गाउँको याद आउँछ?
+d: Yes, very much. The air is so clean there. | धेरै आउँछ। त्यहाँको हावा कति सफा छ।
+
+# साथीलाई सम्झाउँदा
+p: Why don't you + क्रिया?
+e: दुःखी साथीलाई नरम सल्लाह दिन Why don't you … ? भन्ने। पहिले सुन्ने, अनि मात्र सल्लाह दिने।
+tell me about it=मलाई त्यो कुरा भन्नु | You look sad, tell me about it. | तिमी दुःखी देखिन्छौ, के भयो भन न। | Why don't you *tell me about it*? | मलाई किन नभनेको, भन न? | You look sad, come for a walk. | तिमी दुःखी देखिन्छौ, हिँड घुम्न जाऔं। | I'm here for you. | म तिम्रो साथमा छु।
+take a deep breath=लामो सास फेर्नु | Sit down and take a deep breath. | बस, अनि लामो सास फेर। | Why don't you *take a deep breath*? | एक पटक लामो सास फेर न? | Sit down and drink some water. | बस, अनि पानी पिऊ। | Slowly. Everything is okay. | बिस्तारै। सबै ठीक छ।
+try again next year=अर्को वर्ष फेरि कोसिस गर्नु | You can try again next year. | तिमी अर्को वर्ष फेरि कोसिस गर्न सक्छौ। | Why don't you *try again next year*? | अर्को वर्ष फेरि कोसिस गर न? | You can start again tomorrow. | तिमी भोलि फेरि सुरु गर्न सक्छौ। | I failed two times too. | म पनि दुई पटक fail भएको हुँ।
+talk to your parents=बुबाआमासँग कुरा गर्नु | It helps to talk to your parents. | बुबाआमासँग कुरा गर्दा मन हलुका हुन्छ। | Why don't you *talk to your parents*? | बुबाआमासँग कुरा गर न? | It helps to write in a diary. | diary मा लेख्दा मन हलुका हुन्छ। | They will understand you. | उहाँहरूले तिमीलाई बुझ्नुहुन्छ।
+get some rest=अलि आराम गर्नु | You worked all night, get some rest. | तिमीले रातभरि काम गर्‍यौ, अलि आराम गर। | Why don't you *get some rest*? | अलि आराम गर न? | You worked all night, eat something. | तिमीले रातभरि काम गर्‍यौ, केही खाऊ। | You'll feel better in the morning. | बिहानसम्म मन हलुका हुन्छ।
+stay with us=हामीसँग बस्नु | You can stay with us for a few days. | तिमी केही दिन हामीसँग बस्न सक्छौ। | Why don't you *stay with us* tonight? | आज राति हामीसँगै बस न? | You can use my room for a few days. | तिमी केही दिन मेरो कोठामा बस्न सक्छौ। | Call me any time, day or night. | दिन होस् कि रात, जहिले पनि phone गर।
+q: साथी आत्तिएको छ, छिटो-छिटो सास फेर्दैछ।|Sit down and take a deep breath.|You can try again next year.|You can stay with us for a few days.
+q: साथी परीक्षामा fail भयो, सबै सकियो भन्छ।|You can try again next year.|You worked all night, get some rest.|It helps to talk to your parents.
+d: Hey, you're very quiet today. What's wrong? | ए, आज किन चुपचाप? के भयो?
+d: I lost my job yesterday. | हिजो मेरो जागिर गयो।
+d: Oh no, I'm so sorry. That's hard. | ओहो, नराम्रो लाग्यो। साह्रै गाह्रो कुरा हो।
+d: I don't know how to tell my family. | परिवारलाई कसरी भन्ने थाहा छैन।
+d: They love you. They will understand. | उहाँहरू तिमीलाई माया गर्नुहुन्छ। बुझ्नुहुन्छ।
+d: Thank you for listening. I feel a little better. | सुनिदिएकोमा धन्यवाद। अलि हलुका भयो।
+
+# विदेश जाने तयारी
+p: I've decided to + क्रिया
+e: निर्णय गरिसकेको कुरा भन्न I've decided to … भन्ने। I've भनेको I have को छोटो रूप हो।
+work abroad=विदेशमा काम गर्नु | Many of my friends work abroad. | मेरा धेरै साथी विदेशमा काम गर्छन्। | I've decided to *work abroad*. | मैले विदेशमा काम गर्ने निर्णय गरेँ। | Many of my friends study here. | मेरा धेरै साथी यहीँ पढ्छन्। | He worked abroad for six years. | उसले छ वर्ष विदेशमा काम गर्‍यो।
+apply for a visa=visa को लागि निवेदन दिनु | You need a photo to apply for a visa. | visa को निवेदन दिन photo चाहिन्छ। | I've decided to *apply for a visa*. | मैले visa को लागि निवेदन दिने निर्णय गरेँ। | You need a photo to open an account. | खाता खोल्न photo चाहिन्छ। | My visa came after two months. | दुई महिनापछि मेरो visa आयो।
+learn the language=त्यहाँको भाषा सिक्नु | Learn the language before you go. | जानुअघि त्यहाँको भाषा सिक्नुहोस्। | I've decided to *learn the language*. | मैले त्यहाँको भाषा सिक्ने निर्णय गरेँ। | Learn the rules before you go. | जानुअघि त्यहाँको नियम सिक्नुहोस्। | A few words can open many doors. | दुई-चार शब्दले पनि धेरै काम सजिलो बनाउँछ।
+book my ticket=ticket बुक गर्नु | I will book my ticket this week. | म यो हप्ता ticket बुक गर्छु। | I've decided to *book my ticket*. | मैले ticket बुक गर्ने निर्णय गरेँ। | I will pack my bags this week. | म यो हप्ता झोला मिलाउँछु। | My flight is on the ninth of March. | मेरो उडान मार्च नौमा छ।
+read the contract=contract पढ्नु | Always read the contract before you sign. | सही गर्नुअघि सधैं contract पढ्नुहोस्। | I've decided to *read the contract* again. | मैले फेरि contract पढ्ने निर्णय गरेँ। | Always check the salary before you sign. | सही गर्नुअघि सधैं तलब हेर्नुहोस्। | Never give your passport to a stranger. | नचिनेकालाई कहिल्यै passport नदिनुहोस्।
+stay for two years=दुई वर्ष बस्नु | I can only stay for two years. | म दुई वर्ष मात्र बस्न सक्छु। | I've decided to *stay for two years*. | मैले दुई वर्ष बस्ने निर्णय गरेँ। | I can only take one bag. | म एउटा झोला मात्र लैजान सक्छु। | I will miss my family a lot. | मलाई परिवारको धेरै याद आउनेछ।
+q: Agent ले भन्यो: यहाँ सही गर्नुहोस्, पढ्नु पर्दैन। साथीलाई के भन्ने?|Always read the contract before you sign.|I will book my ticket this week.|Many of my friends work abroad.
+q: आमाले सोध्नुभयो: उता कति समय बस्छौ?|I've decided to stay for two years.|I've decided to apply for a visa.|I've decided to learn the language.
+d: I heard you're going abroad. Is it true? | तिमी विदेश जाँदैछौ रे। साँच्चै हो?
+d: Yes. I'm leaving next month. | हो। अर्को महिना जाँदैछु।
+d: Wow! What will you do there? | ओहो! त्यहाँ के काम गर्छौ?
+d: I got a job in a hotel. | hotel मा काम पाएँ।
+d: Are you scared? | डर लागेको छ?
+d: A little, but I'm learning the language. | अलिकति, तर भाषा सिक्दैछु।
+
+# नयाँ सहरमा
+p: What's the best way to + क्रिया?
+e: सबैभन्दा राम्रो उपाय वा बाटो सोध्न What's the best way to … ? भन्ने। नयाँ ठाउँमा त्यहीँका मान्छेलाई सोध्नु सबैभन्दा छिटो हुन्छ।
+get to the city centre=सहरको बीचमा पुग्नु | It takes an hour to get to the city centre. | सहरको बीचमा पुग्न एक घण्टा लाग्छ। | What's the best way to *get to the city centre*? | सहरको बीचमा पुग्ने सबैभन्दा राम्रो उपाय के हो? | It takes an hour to walk around the lake. | ताल वरिपरि घुम्न एक घण्टा लाग्छ। | The city centre is always busy. | सहरको बीचमा सधैं भीड हुन्छ।
+use the metro=metro चढ्नु | Tourists use the metro a lot. | पर्यटकहरू metro धेरै चढ्छन्। | What's the best way to *use the metro*? | metro चढ्ने सबैभन्दा राम्रो उपाय के हो? | Tourists take photos a lot. | पर्यटकहरू photo धेरै खिच्छन्। | The metro is faster than the bus. | metro bus भन्दा छिटो छ।
+get a SIM card=SIM card लिनु | I need to get a SIM card today. | मैले आज SIM card लिनु छ। | What's the best way to *get a SIM card*? | SIM card लिने सबैभन्दा राम्रो उपाय के हो? | I need to get a map today. | मैले आज map लिनु छ। | You need your passport for a SIM card. | SIM card लिन passport चाहिन्छ।
+find a cheap room=सस्तो कोठा भेट्नु | It's not easy to find a cheap room. | सस्तो कोठा भेट्न सजिलो छैन। | What's the best way to *find a cheap room*? | सस्तो कोठा भेट्ने सबैभन्दा राम्रो उपाय के हो? | It's not easy to find a good job. | राम्रो काम भेट्न सजिलो छैन। | Rooms near the station cost more. | station नजिकका कोठा महँगा हुन्छन्।
+meet new people=नयाँ मान्छे भेट्नु | You can meet new people at the temple. | मन्दिरमा नयाँ मान्छे भेट्न सकिन्छ। | What's the best way to *meet new people*? | नयाँ मान्छे भेट्ने सबैभन्दा राम्रो उपाय के हो? | You can eat free food at the temple. | मन्दिरमा नि:शुल्क खाना खान पाइन्छ। | There are many Nepalis in this city. | यो सहरमा धेरै नेपाली छन्।
+see the old town=पुरानो सहर हेर्नु | We walked for hours to see the old town. | पुरानो सहर हेर्न हामी घण्टौं हिँड्यौं। | What's the best way to *see the old town*? | पुरानो सहर हेर्ने सबैभन्दा राम्रो उपाय के हो? | We waited for hours to see the king's house. | राजाको घर हेर्न हामीले घण्टौं पर्ख्यौं। | The old town has small streets. | पुरानो सहरका गल्ली साना छन्।
+q: Phone मा internet छैन, घरमा खबर गर्नु छ।|I need to get a SIM card today.|Tourists use the metro a lot.|It's not easy to find a cheap room.
+q: Hotel महँगो छ, दुई महिना बस्नु छ।|What's the best way to find a cheap room?|What's the best way to see the old town?|What's the best way to get to the city centre?
+d: You look lost. Can I help you? | बाटो बिराउनुभयो कि? सघाऊँ?
+d: Yes, please. How do I get to the museum? | हजुर। museum कसरी पुगिन्छ?
+d: Take the metro, line two. Get off at the third stop. | metro चढ्नुहोस्, line दुई। तेस्रो stop मा ओर्लनुहोस्।
+d: Where can I buy a ticket? | ticket कहाँ किन्न पाइन्छ?
+d: From the machine over there. It takes cards. | त्यहाँको machine बाट। card चल्छ।
+d: Thank you so much. This city is beautiful. | धेरै धन्यवाद। यो सहर साह्रै राम्रो छ।
+
+# पुलिस र कागजपत्र
+p: Could you tell me how to + क्रिया?
+e: कार्यालयमा विनम्र भएर तरिका सोध्न Could you tell me how to … ? भन्ने। नबुझे Could you speak slowly, please? भन्न नलजाउने।
+fill in the report=report भर्नु | You must fill in the report today. | तपाईंले आजै report भर्नुपर्छ। | Could you tell me how to *fill in the report*? | report कसरी भर्ने, भनिदिनुहुन्छ? | You must bring your ID today. | तपाईंले आजै ID ल्याउनुपर्छ। | I filled in the report in English. | मैले English मा report भरेँ।
+renew my visa=visa थप्नु | I have to renew my visa in June. | मैले June मा visa थप्नुपर्छ। | Could you tell me how to *renew my visa*? | visa कसरी थप्ने, भनिदिनुहुन्छ? | I have to take an exam in June. | मैले June मा परीक्षा दिनुपर्छ। | My visa ends next week. | मेरो visa अर्को हप्ता सकिन्छ।
+get a stamp=छाप लगाउनु | Go to window four to get a stamp. | छाप लगाउन चार number झ्यालमा जानुहोस्। | Could you tell me how to *get a stamp*? | छाप कसरी लगाउने, भनिदिनुहुन्छ? | Go to window four to pay the fee. | शुल्क तिर्न चार number झ्यालमा जानुहोस्। | This paper has no stamp. | यो कागजमा छाप छैन।
+make a copy=photocopy गर्नु | I need to make a copy of this page. | मलाई यो पानाको photocopy चाहियो। | Could you tell me how to *make a copy* here? | यहाँ photocopy कसरी गर्ने, भनिदिनुहुन्छ? | I need to take a photo of this page. | मलाई यो पानाको photo खिच्नु छ। | Keep one copy at home. | एउटा copy घरमै राख्नुहोस्।
+report a lost passport=passport हरायो भनेर खबर गर्नु | Go to the police to report a lost passport. | passport हरायो भने पुलिसलाई खबर गर्नुहोस्। | Could you tell me how to *report a lost passport*? | passport हराएको खबर कसरी गर्ने, भनिदिनुहुन्छ? | Go to the police to report a stolen bike. | bike चोरी भयो भने पुलिसलाई खबर गर्नुहोस्। | I lost my passport on the train. | मेरो passport रेलमा हरायो।
+contact my embassy=आफ्नो दूतावासमा खबर गर्नु | I want to contact my embassy, please. | म आफ्नो दूतावासमा खबर गर्न चाहन्छु। | Could you tell me how to *contact my embassy*? | दूतावासमा कसरी खबर गर्ने, भनिदिनुहुन्छ? | I want to call my family, please. | म आफ्नो परिवारलाई phone गर्न चाहन्छु। | The embassy opens at nine. | दूतावास नौ बजे खुल्छ।
+q: विदेशमा भएको झोलासँगै passport पनि हरायो। पुलिसकहाँ पुगेर सोध्ने।|Could you tell me how to report a lost passport?|Could you tell me how to make a copy here?|Could you tell me how to get a stamp?
+q: Office मा कुरा मिलेन, आफ्नो देशको सरकारी मान्छेसँग कुरा गर्नु छ।|I want to contact my embassy, please.|I need to make a copy of this page.|You must fill in the report today.
+d: Good morning. May I see your papers? | नमस्ते। तपाईंको कागजपत्र हेरूँ?
+d: Of course, officer. Here is my passport. | हुन्छ sir। यो मेरो passport हो।
+d: Where do you live? | तपाईं कहाँ बस्नुहुन्छ?
+d: Near the station. I work in a restaurant. | station नजिक। म restaurant मा काम गर्छु।
+d: Everything is fine. Have a good day. | सबै ठीक छ। दिन शुभ रहोस्।
+d: Thank you, officer. You too. | धन्यवाद sir। तपाईंको पनि।
+
+# पढाइ र कक्षा
+p: I find it hard to + क्रिया
+e: आफूलाई गाह्रो लाग्ने कुरा teacher लाई भन्न I find it hard to … भन्ने। सजिलो लागे I find it easy to … हुन्छ।
+remember new words=नयाँ शब्द सम्झनु | I write notes to remember new words. | म नयाँ शब्द सम्झन टिप्छु। | I find it hard to *remember new words*. | मलाई नयाँ शब्द सम्झन गाह्रो लाग्छ। | I write notes to plan my day. | म दिनको योजना गर्न टिप्छु। | I learn five words a day. | म दिनको पाँच शब्द सिक्छु।
+speak in class=कक्षामा बोल्नु | We must speak in class every day. | हामीले हरेक दिन कक्षामा बोल्नुपर्छ। | I find it hard to *speak in class*. | मलाई कक्षामा बोल्न गाह्रो लाग्छ। | We must read in class every day. | हामीले हरेक दिन कक्षामा पढ्नुपर्छ। | Don't be shy, just speak. | नलजाऊ, बोल मात्र।
+do the homework=गृहकार्य गर्नु | I do the homework after dinner. | म खाना खाएपछि गृहकार्य गर्छु। | I find it hard to *do the homework*. | मलाई गृहकार्य गर्न गाह्रो लाग्छ। | I call my friends after dinner. | म खाना खाएपछि साथीहरूलाई phone गर्छु। | I forgot to bring my homework. | मैले गृहकार्य ल्याउन बिर्सेँ।
+understand the teacher=teacher को कुरा बुझ्नु | I can understand the teacher now. | अब म teacher को कुरा बुझ्छु। | I find it hard to *understand the teacher*. | मलाई teacher को कुरा बुझ्न गाह्रो लाग्छ। | I can read the newspaper now. | अब म पत्रिका पढ्न सक्छु। | The teacher speaks very fast. | teacher साह्रै छिटो बोल्नुहुन्छ।
+pass the exam=परीक्षा पास गर्नु | Study a little every day to pass the exam. | परीक्षा पास गर्न दिनदिनै अलिअलि पढ। | I find it hard to *pass the exam*. | मलाई परीक्षा पास गर्न गाह्रो लाग्छ। | Walk a little every day to stay healthy. | स्वस्थ रहन दिनदिनै अलिअलि हिँड। | She passed the exam with good marks. | उनले राम्रो अङ्क ल्याएर परीक्षा पास गरिन्।
+find time to study=पढ्ने समय निकाल्नु | Even busy people can find time to study. | व्यस्त मान्छेले पनि पढ्ने समय निकाल्न सक्छन्। | I find it hard to *find time to study*. | मलाई पढ्ने समय निकाल्न गाह्रो लाग्छ। | Even busy people can learn a language. | व्यस्त मान्छेले पनि भाषा सिक्न सक्छन्। | Ten minutes a day is enough. | दिनको दस मिनेट भए पुग्छ।
+q: Teacher ले सोध्नुभयो: किन चुप लागेको? सबैका अगाडि लाज लाग्छ।|I find it hard to speak in class.|I find it hard to do the homework.|I find it hard to pass the exam.
+q: आज सिकेको शब्द भोलि बिर्सिन्छ, साथीसँग गुनासो गर्ने।|I find it hard to remember new words.|I find it hard to find time to study.|I find it hard to understand the teacher.
+d: Open your books, please. Any questions? | किताब खोल्नुहोस्। केही प्रश्न छ?
+d: Yes. What does this word mean? | छ। यो शब्दको अर्थ के हो?
+d: Good question. It means very big. | राम्रो प्रश्न। यसको अर्थ धेरै ठूलो भन्ने हो।
+d: Can you say it again, please? | फेरि एक पटक भनिदिनुहुन्छ?
+d: Of course. Now you say it. | हुन्छ। अब तपाईं भन्नुहोस्।
+d: Thank you. I will write it in my notebook. | धन्यवाद। म यो कापीमा लेख्छु।
+
+# आफ्नो सपना
+p: One day, I will + क्रिया
+e: भविष्यको सपना भन्न One day, I will … भन्ने। ठूलो स्वरमा भन्नुहोस्, यो वाक्य आफ्नै लागि पनि हो।
+open my own shop=आफ्नै पसल खोल्नु | I'm saving money to open my own shop. | आफ्नै पसल खोल्न पैसा बचाउँदैछु। | One day, I will *open my own shop*. | एक दिन म आफ्नै पसल खोल्छु। | I'm saving money to buy a car. | गाडी किन्न पैसा बचाउँदैछु। | He opened a shop in our street. | उसले हाम्रो गल्लीमा पसल खोल्यो।
+build a house=घर बनाउनु | It takes years to build a house. | घर बनाउन वर्षौं लाग्छ। | One day, I will *build a house* for my parents. | एक दिन म बुबाआमाको लागि घर बनाउँछु। | It takes years to become a doctor. | doctor बन्न वर्षौं लाग्छ। | We built this house ourselves. | यो घर हामी आफैंले बनाएका हौं।
+speak without fear=नडराई बोल्नु | You can speak without fear too. | तपाईं पनि नडराई बोल्न सक्नुहुन्छ। | One day, I will *speak without fear*. | एक दिन म नडराई बोल्छु। | You can write a book too. | तपाईं पनि किताब लेख्न सक्नुहुन्छ। | I speak better every day. | म दिनदिनै अझ राम्रो बोल्दैछु।
+travel the world=संसार घुम्नु | Not everyone can travel the world. | सबैले संसार घुम्न पाउँदैनन्। | One day, I will *travel the world*. | एक दिन म संसार घुम्छु। | Not everyone can cook this well. | सबैले यति मीठो पकाउन सक्दैनन्। | I have never seen the sea. | मैले समुद्र कहिल्यै देखेको छैन।
+make my family proud=परिवारको शिर ठाडो पार्नु | I work hard to make my family proud. | परिवारको शिर ठाडो पार्न म मेहनत गर्छु। | One day, I will *make my family proud*. | एक दिन म परिवारको शिर ठाडो पार्छु। | I work hard to pay the bills. | bill तिर्न म मेहनत गर्छु। | My mother is proud of me. | आमा मसँग गर्व गर्नुहुन्छ।
+give jobs to others=अरूलाई काम दिनु | Good companies give jobs to others. | राम्रा company ले अरूलाई काम दिन्छन्। | One day, I will *give jobs to others*. | एक दिन म अरूलाई काम दिन्छु। | Good friends give time to others. | राम्रा साथीले अरूलाई समय दिन्छन्। | Never give up on your dream. | आफ्नो सपना कहिल्यै नछोड्नुहोस्।
+q: साथीले भन्यो: सधैं अर्काकै पसलमा काम गर्ने? तपाईंको आफ्नै सोच छ।|One day, I will open my own shop.|One day, I will travel the world.|One day, I will speak without fear.
+q: साथी भन्छ: मबाट भाषा सिकिँदैन। हिम्मत दिने।|You can speak without fear too.|Not everyone can travel the world.|It takes years to build a house.
+d: What do you want to do in five years? | पाँच वर्षपछि के गर्न चाहन्छौ?
+d: I want to open a small restaurant. | एउटा सानो restaurant खोल्न चाहन्छु।
+d: That's a great dream. Do you have a plan? | राम्रो सपना हो। योजना छ?
+d: Yes. I save money and learn something new every day. | छ। पैसा बचाउँछु, अनि दिनदिनै नयाँ कुरा सिक्छु।
+d: I will be your first customer. | म तिम्रो पहिलो ग्राहक बन्छु।
+d: Thank you, my friend. We can do it! | धन्यवाद साथी। हामी गर्न सक्छौं!
