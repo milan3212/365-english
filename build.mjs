@@ -82,7 +82,7 @@ const MACH = MROWS.map(machNe), HMACH = MROWS.map(machHi);
 
 // ---------- "Learn Hindi": the Hindi lessons turned around. Hindi in English letters is what is learned, the English sentence is its meaning. content/en/ holds the notes in English ----------
 const EX = Object.fromEntries([...read('en/roman.txt').matchAll(/([^\s,=]+)=([^,\n]+)/g)].map(m => [m[1].normalize('NFC'), m[2].trim()])), DV = {};
-const inHi = t => { const h = t.replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\s+([।?!,])/g, '$1').trim(), o = roman(h, EX); if (NE.test(o)) bad.push(`roman.mjs: "${h}" English अक्षरमा भएन`); DV[o] = h; return o }, low = t => t[0].toLowerCase() + t.slice(1);
+const inHi = t => { const h = t.replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\s+([।?!,])/g, '$1').trim(), o = roman(h, EX); if (NE.test(o)) bad.push(`roman.mjs: "${h}" English अक्षरमा भएन`); DV[o] = h; return o }, low = t => /^[A-Z]{2}/.test(t) ? t : t[0].toLowerCase() + t.slice(1);
 const turn = (base, hi, f) => pairUp(base, f, (o, L, at) => {
   const m = take(L), h = hi[base.indexOf(o)], q = m.q || []; if (!m.p || !m.e || q.length !== 2) { bad.push(`${at}: p:, e: र 2 q: चाहिन्छ`); return o }
   const w = h.w.map(x => { const k = inHi(x[1]), z = [low(k), x[0]]; DV[z[0]] = DV[k]; for (const i of [2, 4, 6, 8]) z.push(inHi(x[i + 1]), bare(x[i])); return z });
